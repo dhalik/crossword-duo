@@ -413,13 +413,16 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
         matching = [t for t in templates if t["name"].lower() == template_name.lower()]
         tmpl = matching[0] if matching else random.choice(templates)
     else:
-        # Prefer 4-theme-slot templates first
-        themed_tmpls = [t for t in templates if t["name"] in ("Classic Quartet", "Grand Quartet")]
+        # Use proven fast symmetric 15x15 templates
+        themed_tmpls = [t for t in templates if t["name"] in ("What a show!", "Fruit Loops", "Ohio")]
         tmpl = random.choice(themed_tmpls) if themed_tmpls else random.choice(templates)
 
     black_cells = tmpl["black_cells"]
     slots = extract_slots(black_cells)
-    theme_slot_indices = [i for i, s in enumerate(slots) if s["dir"] == "across" and s["len"] >= 10]
+    # Grab up to 4 long Across theme slots (len >= 8), sorted longest-first
+    cand_theme = [i for i, s in enumerate(slots) if s["dir"] == "across" and s["len"] >= 8]
+    cand_theme.sort(key=lambda i: -slots[i]["len"])
+    theme_slot_indices = sorted(cand_theme[:4])
     theme_lengths = [slots[i]["len"] for i in theme_slot_indices]
 
     print(f"[1/4] Selected template '{tmpl['name']}' ({len(slots)} slots, theme slots: {theme_lengths})")
@@ -450,20 +453,34 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
     else:
         print("[2/4] Running themeless 15x15 generation...")
 
-    # Stage 3: CSP Solve (with retries, falling back to themeless if seed words are too constrained)
-    print("[3/4] Running 15x15 CSP solver (MRV + forward checking)...")
+    # Stage 3: CSP Solve (progressive fallback: all theme seeds -> top 2 longest seeds -> themeless)
+    print("[3/4] Running 15x15 CSP solver (MRV + forward checking + 3-tier scoring)...")
     solution = None
     t0 = time.time()
+    # Sort seed indices by length descending so fallback keeps the biggest marquee theme entries
+    longest_seed_keys = sorted(seed_assignments.keys(), key=lambda i: -slots[i]["len"])
     for attempt in range(1, max_attempts + 1):
-        seeds = seed_assignments if attempt <= 4 else {}
-        t3_budget = 8 if attempt <= 2 else (16 if attempt <= 4 else 25)
-        if attempt == 5 and seed_assignments:
-            print("      Seed entries too constrained; retrying themeless...")
-            theme_title = "Weekend Themeless"
-            theme_clues = {}
+        if attempt <= 2:
+            seeds = seed_assignments
+            t_lim = 8.0
+        elif attempt <= 4 and len(longest_seed_keys) > 2:
+            seeds = {k: seed_assignments[k] for k in longest_seed_keys[:2]}
+            t_lim = 12.0
+            if attempt == 3:
+                print(f"      Relaxing to top 2 marquee theme entries: {list(seeds.values())}...")
+        elif attempt <= 5:
+            seeds = {k: seed_assignments[k] for k in longest_seed_keys[:2]} if longest_seed_keys else {}
+            t_lim = 15.0
+        else:
+            seeds = {}
+            t_lim = 15.0
+            if seed_assignments:
+                print("      Seed entries too constrained; retrying themeless...")
+                theme_title = "Weekend Themeless"
+                theme_clues = {}
         solver = CrosswordCSPSolver(
             slots, all_by_len, tier1_by_len, tier2_by_len,
-            seed_assignments=seeds, time_limit=12.0, max_tier3=t3_budget
+            seed_assignments=seeds, time_limit=t_lim, max_tier3=999
         )
         res = solver.solve()
         elapsed = time.time() - t0
