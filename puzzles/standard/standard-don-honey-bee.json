@@ -1,0 +1,615 @@
+{
+  "id": "standard-don-honey-bee",
+  "title": "Bee Ball",
+  "author": "Samuel A. Donaldson",
+  "type": "standard",
+  "difficulty": "Medium",
+  "rating": 4.9,
+  "size": {
+    "cols": 15,
+    "rows": 15
+  },
+  "grid": [
+    "S",
+    "W",
+    "A",
+    "R",
+    "M",
+    ".",
+    "A",
+    "T",
+    "A",
+    "D",
+    ".",
+    "P",
+    "A",
+    "S",
+    "T",
+    "O",
+    "H",
+    "G",
+    "E",
+    "E",
+    ".",
+    "R",
+    "O",
+    "U",
+    "E",
+    ".",
+    "A",
+    "R",
+    "L",
+    "O",
+    "F",
+    "I",
+    "R",
+    "S",
+    "T",
+    "I",
+    "M",
+    "P",
+    "R",
+    "E",
+    "S",
+    "S",
+    "I",
+    "O",
+    "N",
+    "A",
+    "G",
+    "I",
+    "L",
+    "I",
+    "T",
+    "Y",
+    ".",
+    "O",
+    "P",
+    "U",
+    "S",
+    "D",
+    "E",
+    "I",
+    ".",
+    ".",
+    ".",
+    "I",
+    "N",
+    "S",
+    ".",
+    "G",
+    "R",
+    "E",
+    "E",
+    "K",
+    ".",
+    ".",
+    ".",
+    "B",
+    "R",
+    "I",
+    "D",
+    "G",
+    "E",
+    "L",
+    "O",
+    "A",
+    "N",
+    ".",
+    "E",
+    "R",
+    "S",
+    "T",
+    "R",
+    "U",
+    "N",
+    "E",
+    ".",
+    "L",
+    "E",
+    "K",
+    ".",
+    ".",
+    ".",
+    "Y",
+    "E",
+    "A",
+    "R",
+    "A",
+    "B",
+    "S",
+    ".",
+    ".",
+    "F",
+    "O",
+    "A",
+    "M",
+    "S",
+    ".",
+    ".",
+    "N",
+    "B",
+    "A",
+    "S",
+    "L",
+    "E",
+    "W",
+    ".",
+    ".",
+    ".",
+    "P",
+    "U",
+    "P",
+    ".",
+    "A",
+    "A",
+    "R",
+    "P",
+    "S",
+    "E",
+    "T",
+    "H",
+    ".",
+    "B",
+    "R",
+    "U",
+    "S",
+    "H",
+    "P",
+    "I",
+    "L",
+    "E",
+    "S",
+    ".",
+    ".",
+    ".",
+    "I",
+    "M",
+    "O",
+    "U",
+    "T",
+    ".",
+    "E",
+    "R",
+    "R",
+    ".",
+    ".",
+    ".",
+    "D",
+    "A",
+    "Y",
+    "S",
+    "I",
+    "N",
+    "N",
+    ".",
+    "C",
+    "R",
+    "A",
+    "C",
+    "K",
+    "U",
+    "P",
+    "Y",
+    "O",
+    "U",
+    "K",
+    "N",
+    "O",
+    "W",
+    "T",
+    "H",
+    "E",
+    "D",
+    "R",
+    "I",
+    "L",
+    "L",
+    "A",
+    "N",
+    "K",
+    "A",
+    ".",
+    "B",
+    "A",
+    "R",
+    "E",
+    ".",
+    "A",
+    "E",
+    "T",
+    "N",
+    "A",
+    "N",
+    "E",
+    "S",
+    "S",
+    ".",
+    "O",
+    "Y",
+    "E",
+    "Z",
+    ".",
+    "S",
+    "W",
+    "E",
+    "A",
+    "T"
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Bee ball?",
+        "dir": "across"
+      },
+      {
+        "num": 6,
+        "text": "Somewhat",
+        "dir": "across"
+      },
+      {
+        "num": 10,
+        "text": "Historian's focus",
+        "dir": "across"
+      },
+      {
+        "num": 14,
+        "text": "Sarcastic \"Amazing!\"",
+        "dir": "across"
+      },
+      {
+        "num": 15,
+        "text": "Hedonistic sort",
+        "dir": "across"
+      },
+      {
+        "num": 16,
+        "text": "Janis's spouse in the comics",
+        "dir": "across"
+      },
+      {
+        "num": 17,
+        "text": "The new dentist wanted to make a good ...",
+        "dir": "across"
+      },
+      {
+        "num": 20,
+        "text": "Gymnast's asset",
+        "dir": "across"
+      },
+      {
+        "num": 21,
+        "text": "Secret group in \"The Da Vinci Code\"",
+        "dir": "across"
+      },
+      {
+        "num": 22,
+        "text": "Important contacts",
+        "dir": "across"
+      },
+      {
+        "num": 23,
+        "text": "Kind of cross or yogurt",
+        "dir": "across"
+      },
+      {
+        "num": 24,
+        "text": "The dentist helped the patient afford the visit with a ...",
+        "dir": "across"
+      },
+      {
+        "num": 28,
+        "text": "Previously, previously",
+        "dir": "across"
+      },
+      {
+        "num": 32,
+        "text": "Mystical character",
+        "dir": "across"
+      },
+      {
+        "num": 33,
+        "text": "Albanian currency",
+        "dir": "across"
+      },
+      {
+        "num": 34,
+        "text": "Info on a wine label",
+        "dir": "across"
+      },
+      {
+        "num": 35,
+        "text": "Target of crunches",
+        "dir": "across"
+      },
+      {
+        "num": 36,
+        "text": "Heads for the bar?",
+        "dir": "across"
+      },
+      {
+        "num": 39,
+        "text": "Org. that prohibits traveling",
+        "dir": "across"
+      },
+      {
+        "num": 40,
+        "text": "Dispatched, as a dragon",
+        "dir": "across"
+      },
+      {
+        "num": 42,
+        "text": "Young sea lion",
+        "dir": "across"
+      },
+      {
+        "num": 43,
+        "text": "Big D.C. lobby",
+        "dir": "across"
+      },
+      {
+        "num": 44,
+        "text": "Rogen of \"Sausage Party\"",
+        "dir": "across"
+      },
+      {
+        "num": 45,
+        "text": "The dentist sorted all the bristled instruments into ...",
+        "dir": "across"
+      },
+      {
+        "num": 48,
+        "text": "\"Too rich for my blood\"",
+        "dir": "across"
+      },
+      {
+        "num": 50,
+        "text": "Flub",
+        "dir": "across"
+      },
+      {
+        "num": 51,
+        "text": "Super 8 alternative",
+        "dir": "across"
+      },
+      {
+        "num": 54,
+        "text": "Burst out laughing",
+        "dir": "across"
+      },
+      {
+        "num": 58,
+        "text": "When it was time for the filling, the dentist asked for, well, ...",
+        "dir": "across"
+      },
+      {
+        "num": 60,
+        "text": "\"Diana\" singer Paul",
+        "dir": "across"
+      },
+      {
+        "num": 61,
+        "text": "Like Mother Hubbard's cupboard",
+        "dir": "across"
+      },
+      {
+        "num": 62,
+        "text": "Insurance giant",
+        "dir": "across"
+      },
+      {
+        "num": 63,
+        "text": "Capone's nemesis",
+        "dir": "across"
+      },
+      {
+        "num": 64,
+        "text": "Call in court",
+        "dir": "across"
+      },
+      {
+        "num": 65,
+        "text": "A workout works one up",
+        "dir": "across"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Loose change \"collector\"",
+        "dir": "down"
+      },
+      {
+        "num": 2,
+        "text": "Fillmore's party",
+        "dir": "down"
+      },
+      {
+        "num": 3,
+        "text": "Prefix with cultural",
+        "dir": "down"
+      },
+      {
+        "num": 4,
+        "text": "Decline again",
+        "dir": "down"
+      },
+      {
+        "num": 5,
+        "text": "Parceling (out)",
+        "dir": "down"
+      },
+      {
+        "num": 6,
+        "text": "___ ant",
+        "dir": "down"
+      },
+      {
+        "num": 7,
+        "text": "Word after carrot or muffin",
+        "dir": "down"
+      },
+      {
+        "num": 8,
+        "text": "Night light up north",
+        "dir": "down"
+      },
+      {
+        "num": 9,
+        "text": "Intensify",
+        "dir": "down"
+      },
+      {
+        "num": 10,
+        "text": "It'll open many doors",
+        "dir": "down"
+      },
+      {
+        "num": 11,
+        "text": "Like much of Arizona",
+        "dir": "down"
+      },
+      {
+        "num": 12,
+        "text": "Plum used to flavor gin",
+        "dir": "down"
+      },
+      {
+        "num": 13,
+        "text": "Singer Tennille",
+        "dir": "down"
+      },
+      {
+        "num": 18,
+        "text": "By ___ (alone)",
+        "dir": "down"
+      },
+      {
+        "num": 19,
+        "text": "Good name for a plaintiff?",
+        "dir": "down"
+      },
+      {
+        "num": 23,
+        "text": "Die",
+        "dir": "down"
+      },
+      {
+        "num": 24,
+        "text": "Pentagon V.I.P.s",
+        "dir": "down"
+      },
+      {
+        "num": 25,
+        "text": "Belarussian money",
+        "dir": "down"
+      },
+      {
+        "num": 26,
+        "text": "Atlas extra",
+        "dir": "down"
+      },
+      {
+        "num": 27,
+        "text": "Barack Obama, astrologically",
+        "dir": "down"
+      },
+      {
+        "num": 29,
+        "text": "Kidney-related",
+        "dir": "down"
+      },
+      {
+        "num": 30,
+        "text": "Buffalo pro",
+        "dir": "down"
+      },
+      {
+        "num": 31,
+        "text": "Bunkers",
+        "dir": "down"
+      },
+      {
+        "num": 37,
+        "text": "M M M",
+        "dir": "down"
+      },
+      {
+        "num": 38,
+        "text": "Shape of the world",
+        "dir": "down"
+      },
+      {
+        "num": 41,
+        "text": "Friskies rival",
+        "dir": "down"
+      },
+      {
+        "num": 43,
+        "text": "All plane attendants in attendance",
+        "dir": "down"
+      },
+      {
+        "num": 45,
+        "text": "Congo ape",
+        "dir": "down"
+      },
+      {
+        "num": 46,
+        "text": "Where fashions debut",
+        "dir": "down"
+      },
+      {
+        "num": 47,
+        "text": "Some luxury bags",
+        "dir": "down"
+      },
+      {
+        "num": 49,
+        "text": "Short amount of time?",
+        "dir": "down"
+      },
+      {
+        "num": 51,
+        "text": "Cannon on screen",
+        "dir": "down"
+      },
+      {
+        "num": 52,
+        "text": "Best of the best",
+        "dir": "down"
+      },
+      {
+        "num": 53,
+        "text": "Big laughs",
+        "dir": "down"
+      },
+      {
+        "num": 54,
+        "text": "Word in some French restaurant names",
+        "dir": "down"
+      },
+      {
+        "num": 55,
+        "text": "Franklin's flier",
+        "dir": "down"
+      },
+      {
+        "num": 56,
+        "text": "What's got the upper hand?",
+        "dir": "down"
+      },
+      {
+        "num": 57,
+        "text": "Surveyor's map",
+        "dir": "down"
+      },
+      {
+        "num": 59,
+        "text": "Numero after due",
+        "dir": "down"
+      }
+    ]
+  }
+}

@@ -51,7 +51,8 @@
         "col": 1,
         "len": 3,
         "answer": "CAM",
-        "text": "Rotating engine piece, or video feed briefly"
+        "text": "Rotating engine piece, or video feed briefly",
+        "dir": "across"
       },
       {
         "num": 4,
@@ -59,7 +60,8 @@
         "col": 0,
         "len": 5,
         "answer": "MASON",
-        "text": "Bricklayer, or jar with a two-part lid"
+        "text": "Bricklayer, or jar with a two-part lid",
+        "dir": "across"
       },
       {
         "num": 5,
@@ -67,7 +69,8 @@
         "col": 0,
         "len": 5,
         "answer": "IRISH",
-        "text": "Like Dubliners and shamrocks"
+        "text": "Like Dubliners and shamrocks",
+        "dir": "across"
       },
       {
         "num": 6,
@@ -75,7 +78,8 @@
         "col": 0,
         "len": 5,
         "answer": "NODES",
-        "text": "Network intersection points"
+        "text": "Network intersection points",
+        "dir": "across"
       },
       {
         "num": 7,
@@ -83,7 +87,8 @@
         "col": 1,
         "len": 3,
         "answer": "LES",
-        "text": "___ Paul (iconic Gibson electric guitar)"
+        "text": "___ Paul (iconic Gibson electric guitar)",
+        "dir": "across"
       }
     ],
     "down": [
@@ -93,7 +98,8 @@
         "col": 0,
         "len": 3,
         "answer": "MIN",
-        "text": "Sixty secs."
+        "text": "Sixty secs.",
+        "dir": "down"
       },
       {
         "num": 2,
@@ -101,7 +107,8 @@
         "col": 1,
         "len": 5,
         "answer": "CAROL",
-        "text": "Festive holiday song"
+        "text": "Festive holiday song",
+        "dir": "down"
       },
       {
         "num": 3,
@@ -109,7 +116,8 @@
         "col": 2,
         "len": 5,
         "answer": "ASIDE",
-        "text": "Whispered remark intended for the audience"
+        "text": "Whispered remark intended for the audience",
+        "dir": "down"
       },
       {
         "num": 4,
@@ -117,7 +125,8 @@
         "col": 3,
         "len": 5,
         "answer": "MOSES",
-        "text": "Biblical leader who parted the Red Sea"
+        "text": "Biblical leader who parted the Red Sea",
+        "dir": "down"
       },
       {
         "num": 5,
@@ -125,7 +134,8 @@
         "col": 4,
         "len": 3,
         "answer": "NHS",
-        "text": "U.K. healthcare system, for short"
+        "text": "U.K. healthcare system, for short",
+        "dir": "down"
       }
     ]
   }

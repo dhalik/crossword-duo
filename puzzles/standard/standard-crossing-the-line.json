@@ -1,0 +1,615 @@
+{
+  "id": "standard-crossing-the-line",
+  "title": "Crossing the Line",
+  "author": "David Alfred Bywaters",
+  "type": "standard",
+  "difficulty": "Medium",
+  "rating": 4.8,
+  "size": {
+    "cols": 15,
+    "rows": 15
+  },
+  "grid": [
+    "A",
+    "R",
+    "M",
+    "O",
+    "R",
+    ".",
+    "S",
+    "L",
+    "O",
+    "B",
+    ".",
+    ".",
+    "R",
+    "A",
+    "H",
+    "S",
+    "O",
+    "A",
+    "M",
+    "I",
+    ".",
+    "P",
+    "A",
+    "P",
+    "A",
+    ".",
+    "S",
+    "O",
+    "L",
+    "O",
+    "S",
+    "T",
+    "R",
+    "A",
+    "P",
+    ".",
+    "A",
+    "M",
+    "E",
+    "N",
+    ".",
+    "M",
+    "O",
+    "T",
+    "T",
+    ".",
+    "H",
+    "A",
+    "R",
+    "O",
+    "L",
+    "D",
+    "A",
+    "N",
+    "D",
+    "K",
+    "U",
+    "M",
+    "A",
+    "R",
+    ".",
+    ".",
+    ".",
+    ".",
+    "S",
+    "E",
+    "E",
+    ".",
+    "B",
+    "A",
+    "E",
+    ".",
+    "B",
+    "I",
+    "O",
+    "P",
+    "R",
+    "A",
+    "E",
+    "T",
+    "O",
+    "R",
+    "I",
+    "A",
+    "N",
+    "G",
+    "U",
+    "A",
+    "R",
+    "D",
+    "B",
+    "I",
+    "B",
+    "L",
+    "E",
+    ".",
+    ".",
+    "C",
+    "R",
+    "A",
+    "S",
+    "H",
+    ".",
+    ".",
+    ".",
+    "J",
+    "O",
+    "E",
+    "L",
+    ".",
+    "S",
+    "W",
+    "I",
+    "S",
+    "S",
+    ".",
+    "H",
+    "O",
+    "O",
+    "P",
+    ".",
+    ".",
+    ".",
+    "E",
+    "A",
+    "T",
+    "E",
+    "N",
+    ".",
+    ".",
+    "S",
+    "U",
+    "N",
+    "U",
+    "P",
+    "F",
+    "O",
+    "U",
+    "N",
+    "D",
+    "I",
+    "N",
+    "G",
+    "F",
+    "A",
+    "T",
+    "H",
+    "E",
+    "R",
+    "S",
+    "E",
+    "M",
+    "S",
+    ".",
+    "A",
+    "L",
+    "T",
+    ".",
+    "L",
+    "I",
+    "P",
+    ".",
+    ".",
+    ".",
+    ".",
+    "L",
+    "E",
+    "N",
+    "D",
+    "M",
+    "E",
+    "Y",
+    "O",
+    "U",
+    "R",
+    "E",
+    "A",
+    "R",
+    "S",
+    ".",
+    "O",
+    "L",
+    "A",
+    "Y",
+    ".",
+    "T",
+    "A",
+    "T",
+    "I",
+    ".",
+    "T",
+    "R",
+    "A",
+    "I",
+    "L",
+    "N",
+    "E",
+    "V",
+    "E",
+    ".",
+    "T",
+    "R",
+    "O",
+    "D",
+    ".",
+    "E",
+    "L",
+    "I",
+    "Z",
+    "A",
+    "S",
+    "T",
+    "Y",
+    ".",
+    ".",
+    "O",
+    "D",
+    "E",
+    "S",
+    ".",
+    "R",
+    "O",
+    "L",
+    "E",
+    "X"
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Exoskeleton, e.g.",
+        "dir": "across"
+      },
+      {
+        "num": 6,
+        "text": "One who's slow to pick things up?",
+        "dir": "across"
+      },
+      {
+        "num": 10,
+        "text": "When repeated, zealous",
+        "dir": "across"
+      },
+      {
+        "num": 13,
+        "text": "\"Likewise\"",
+        "dir": "across"
+      },
+      {
+        "num": 14,
+        "text": "Leader of the Smurfs",
+        "dir": "across"
+      },
+      {
+        "num": 15,
+        "text": "Jam session highlight",
+        "dir": "across"
+      },
+      {
+        "num": 16,
+        "text": "Gym bag attachment",
+        "dir": "across"
+      },
+      {
+        "num": 17,
+        "text": "\"You can say that again!\"",
+        "dir": "across"
+      },
+      {
+        "num": 18,
+        "text": "Seneca Falls orator Lucretia",
+        "dir": "across"
+      },
+      {
+        "num": 19,
+        "text": "Friends who go to White Castle in a 2004 film",
+        "dir": "across"
+      },
+      {
+        "num": 22,
+        "text": "\"Didn't I tell you?\"",
+        "dir": "across"
+      },
+      {
+        "num": 23,
+        "text": "Main squeeze, in modern lingo",
+        "dir": "across"
+      },
+      {
+        "num": 24,
+        "text": "Class teaching about DNA",
+        "dir": "across"
+      },
+      {
+        "num": 25,
+        "text": "Romans who protected the emperor",
+        "dir": "across"
+      },
+      {
+        "num": 31,
+        "text": "See 33-Across",
+        "dir": "across"
+      },
+      {
+        "num": 32,
+        "text": "Go to bed, informally",
+        "dir": "across"
+      },
+      {
+        "num": 33,
+        "text": "Follower of Hosea in the 31-Across",
+        "dir": "across"
+      },
+      {
+        "num": 34,
+        "text": "Cheese choice",
+        "dir": "across"
+      },
+      {
+        "num": 36,
+        "text": "Its diameter is roughly twice that of a basketball",
+        "dir": "across"
+      },
+      {
+        "num": 40,
+        "text": "No longer on one's plate, say",
+        "dir": "across"
+      },
+      {
+        "num": 42,
+        "text": "Bedtime for a vampire",
+        "dir": "across"
+      },
+      {
+        "num": 43,
+        "text": "Countrymen who met in Philadelphia in 1787",
+        "dir": "across"
+      },
+      {
+        "num": 48,
+        "text": "Ambulance letters",
+        "dir": "across"
+      },
+      {
+        "num": 49,
+        "text": "___-rock",
+        "dir": "across"
+      },
+      {
+        "num": 50,
+        "text": "Freshness",
+        "dir": "across"
+      },
+      {
+        "num": 51,
+        "text": "Shakespearean entreaty appropriate for 19-, 25- and 43-Across?",
+        "dir": "across"
+      },
+      {
+        "num": 57,
+        "text": "Nivea rival",
+        "dir": "across"
+      },
+      {
+        "num": 58,
+        "text": "Jacques who played Monsieur Hulot",
+        "dir": "across"
+      },
+      {
+        "num": 59,
+        "text": "Scout's route",
+        "dir": "across"
+      },
+      {
+        "num": 61,
+        "text": "Campbell of \"House of Cards\"",
+        "dir": "across"
+      },
+      {
+        "num": 62,
+        "text": "Walked heavily",
+        "dir": "across"
+      },
+      {
+        "num": 63,
+        "text": "Lady of \"My Fair Lady\"",
+        "dir": "across"
+      },
+      {
+        "num": 64,
+        "text": "Where hogs go hog-wild?",
+        "dir": "across"
+      },
+      {
+        "num": 65,
+        "text": "Sapphic works",
+        "dir": "across"
+      },
+      {
+        "num": 66,
+        "text": "Luxury brand with a crown logo",
+        "dir": "across"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Buffoon",
+        "dir": "down"
+      },
+      {
+        "num": 2,
+        "text": "Kind of I.R.A.",
+        "dir": "down"
+      },
+      {
+        "num": 3,
+        "text": "Rooney ___, 2016 Oscar nominee for \"Carol\"",
+        "dir": "down"
+      },
+      {
+        "num": 4,
+        "text": "Mosque of ___ (Jerusalem shrine)",
+        "dir": "down"
+      },
+      {
+        "num": 5,
+        "text": "Clever comeback",
+        "dir": "down"
+      },
+      {
+        "num": 6,
+        "text": "James who voiced Ultron in \"Avengers: Age of Ultron\"",
+        "dir": "down"
+      },
+      {
+        "num": 7,
+        "text": "Prayer wheel turner",
+        "dir": "down"
+      },
+      {
+        "num": 8,
+        "text": "Places where spirits flow freely",
+        "dir": "down"
+      },
+      {
+        "num": 9,
+        "text": "Headwear for some rockers",
+        "dir": "down"
+      },
+      {
+        "num": 10,
+        "text": "Automated floor cleaner",
+        "dir": "down"
+      },
+      {
+        "num": 11,
+        "text": "Brightest star in the Eagle constellation",
+        "dir": "down"
+      },
+      {
+        "num": 12,
+        "text": "Vehicle in a drag race",
+        "dir": "down"
+      },
+      {
+        "num": 15,
+        "text": "Dallas sch.",
+        "dir": "down"
+      },
+      {
+        "num": 20,
+        "text": "Passionate, outgoing sort, astrologically",
+        "dir": "down"
+      },
+      {
+        "num": 21,
+        "text": "Beer blast purchases",
+        "dir": "down"
+      },
+      {
+        "num": 25,
+        "text": "Basic lunch sandwich, informally",
+        "dir": "down"
+      },
+      {
+        "num": 26,
+        "text": "Brazilian-themed Vegas hotel",
+        "dir": "down"
+      },
+      {
+        "num": 27,
+        "text": "Japanese P.M. Shinzo ___",
+        "dir": "down"
+      },
+      {
+        "num": 28,
+        "text": "Page in a Hollywood film",
+        "dir": "down"
+      },
+      {
+        "num": 29,
+        "text": "Cake coating",
+        "dir": "down"
+      },
+      {
+        "num": 30,
+        "text": "\"Ri-i-i-ight ...\"",
+        "dir": "down"
+      },
+      {
+        "num": 34,
+        "text": "Certain high heel",
+        "dir": "down"
+      },
+      {
+        "num": 35,
+        "text": "Hit a home run, in baseball lingo",
+        "dir": "down"
+      },
+      {
+        "num": 37,
+        "text": "Number of emails sent by Warren Buffett in his entire life",
+        "dir": "down"
+      },
+      {
+        "num": 38,
+        "text": "Dickens's \"___ Mutual Friend\"",
+        "dir": "down"
+      },
+      {
+        "num": 39,
+        "text": "And another thing, on a letter",
+        "dir": "down"
+      },
+      {
+        "num": 41,
+        "text": "Police dispatcher's \"A\"",
+        "dir": "down"
+      },
+      {
+        "num": 42,
+        "text": "Noted gatekeeper",
+        "dir": "down"
+      },
+      {
+        "num": 43,
+        "text": "Mug shot subjects",
+        "dir": "down"
+      },
+      {
+        "num": 44,
+        "text": "\"Western\" or \"Spanish\" dish",
+        "dir": "down"
+      },
+      {
+        "num": 45,
+        "text": "\"Not for self but for country\" sloganeer",
+        "dir": "down"
+      },
+      {
+        "num": 46,
+        "text": "What doctors recommend that sick people get a lot of",
+        "dir": "down"
+      },
+      {
+        "num": 47,
+        "text": "It's mostly nitrogen",
+        "dir": "down"
+      },
+      {
+        "num": 52,
+        "text": "Clairol product",
+        "dir": "down"
+      },
+      {
+        "num": 53,
+        "text": "Great Plains tribe",
+        "dir": "down"
+      },
+      {
+        "num": 54,
+        "text": "Janis's partner in the comics",
+        "dir": "down"
+      },
+      {
+        "num": 55,
+        "text": "Billiards cushion",
+        "dir": "down"
+      },
+      {
+        "num": 56,
+        "text": "Carry-on concern",
+        "dir": "down"
+      },
+      {
+        "num": 60,
+        "text": "Not really enforcing the rules",
+        "dir": "down"
+      }
+    ]
+  }
+}

@@ -15,18 +15,18 @@
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <style>
     :root {
-      --bg: #121316;
-      --card-bg: #1c1e24;
-      --accent: #ff6b4a;
+      --bg: #0b0f19;
+      --card-bg: #151c2c;
+      --accent: #2563eb;
       --accent-across: #3b82f6;
       --accent-down: #10b981;
-      --text: #f3f4f6;
-      --text-muted: #9ca3af;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
       --cell-bg: #ffffff;
-      --cell-black: #111827;
+      --cell-black: #0f172a;
       --cell-selected: #fef08a;
-      --cell-highlight: #e0f2fe;
-      --border: #374151;
+      --cell-highlight: #dbeafe;
+      --border: #26334d;
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -408,51 +408,56 @@
 
   <!-- LOBBY VIEW -->
   <div id="lobby-view">
-    <div class="card" style="border: 1px solid var(--accent); background: #1a1e29;">
-      <div style="display: flex; justify-content: space-between; align-items: baseline;">
-        <h2 style="color: var(--accent); margin-bottom: 4px;">🎮 Play Solo</h2>
-        <span style="font-size: 0.75rem; background: #252d40; color: #93c5fd; padding: 2px 8px; border-radius: 4px; font-weight: 600;">1 Player</span>
+    <!-- HERO: Today's Mini -->
+    <div class="card" style="border: 1px solid #3b82f6; background: #131b2e; padding: 24px;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;">
+        <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: #60a5fa; font-weight: 700;" id="hero-date-label">Today's Mini</span>
+        <span style="font-size: 0.75rem; color: var(--text-muted);">5x5</span>
       </div>
-      <p style="margin-bottom: 12px;">Solve at your own pace with all Across & Down clues.</p>
+      <h2 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;" id="hero-puzzle-title">Daily Mini</h2>
+      <p style="margin-bottom: 20px; font-size: 0.9rem; color: #94a3b8;">A quick, fresh 5x5 bite to start your day. Play solo or pass crosses with a partner.</p>
       
-      <div style="margin-bottom: 12px;">
-        <label style="font-size: 0.8rem; color: var(--text-muted); display: block; margin-bottom: 4px;">Choose Puzzle Type:</label>
-        <select id="puzzle-selector" class="input-code" style="text-align: left; letter-spacing: normal; font-size: 0.95rem; padding: 10px; cursor: pointer; margin-bottom: 0;">
-          <option value="mini">Daily Mini (5x5)</option>
+      <button id="btn-play-today" class="btn btn-primary" style="font-size: 1.05rem; padding: 14px; width: 100%; font-weight: 600;">Play Today's Puzzle</button>
+    </div>
+
+    <!-- CO-OP SECTION -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;">
+        <h3 style="margin: 0; font-size: 1.1rem; font-weight: 600;">Two-Player Co-Op</h3>
+        <span style="font-size: 0.75rem; color: var(--text-muted);">Live Sync</span>
+      </div>
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">One player receives Across clues, the other Down. Swap anytime.</p>
+      
+      <div id="host-start-panel" style="display: flex; gap: 8px;">
+        <button id="btn-create-room" class="btn btn-secondary" style="flex: 1;">Host Room</button>
+      </div>
+
+      <div id="host-code-panel" style="display: none; text-align: center; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border);">
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Share this room code with your partner:</p>
+        <div id="room-code-val" class="room-code-display">----</div>
+        <p style="margin-top: 8px; font-size: 0.8rem; color: #60a5fa;">Waiting for partner to connect...</p>
+      </div>
+
+      <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);">
+        <label style="font-size: 0.8rem; color: var(--text-muted); display: block; margin-bottom: 6px;">Or join a friend's room:</label>
+        <div style="display: flex; gap: 8px;">
+          <input type="text" id="join-room-code" class="input-code" maxlength="4" placeholder="CODE" style="margin-bottom: 0; text-transform: uppercase;">
+          <button id="btn-join-room" class="btn btn-secondary" style="white-space: nowrap;">Join</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ARCHIVE / ALL PUZZLES -->
+    <div class="card" style="background: #111827;">
+      <h3 style="margin: 0 0 6px 0; font-size: 1.05rem; font-weight: 600;">Puzzle Archive</h3>
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">Browse past Minis or solve standard 15x15 puzzles.</p>
+      <div style="display: flex; gap: 8px;">
+        <select id="puzzle-selector" class="input-code" style="text-align: left; letter-spacing: normal; font-size: 0.9rem; padding: 10px; margin-bottom: 0; flex: 1;">
+          <option value="mini">Random Mini (5x5)</option>
           <option value="standard">Standard Full (15x15)</option>
         </select>
+        <button id="btn-solo-play" class="btn btn-secondary" style="white-space: nowrap;">Load</button>
       </div>
-
-      <button id="btn-solo-play" class="btn btn-primary" style="font-size: 1.05rem; padding: 14px;">▶ Play Solo Now</button>
-    </div>
-
-    <div style="display: flex; align-items: center; text-align: center; margin: 16px 0; color: var(--text-muted); font-size: 0.8rem; font-weight: 600;">
-      <div style="flex: 1; border-bottom: 1px solid var(--border);"></div>
-      <span style="padding: 0 10px;">OR PLAY TOGETHER</span>
-      <div style="flex: 1; border-bottom: 1px solid var(--border);"></div>
-    </div>
-
-    <div class="card">
-      <div style="display: flex; justify-content: space-between; align-items: baseline;">
-        <h2 style="margin-bottom: 4px;">🤝 Host Co-Op Game</h2>
-        <span style="font-size: 0.75rem; background: #374151; color: #e5e7eb; padding: 2px 8px; border-radius: 4px; font-weight: 600;">2 Players</span>
-      </div>
-      <p>Host gets <b>Across</b> clues, partner gets <b>Down</b> clues. You can swap anytime!</p>
-      <div id="host-start-panel">
-        <button id="btn-create-room" class="btn btn-secondary">Start 2-Player Room</button>
-      </div>
-      <div id="host-code-panel" style="display: none; text-align: center;">
-        <p>Tell your partner this 4-letter room code:</p>
-        <div id="room-code-val" class="room-code-display">----</div>
-        <p style="margin-top: 12px; font-size: 0.8rem; color: var(--accent);">Waiting for partner to connect...</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>Join Partner's Room</h2>
-      <p>Enter the 4-letter code from your partner's screen:</p>
-      <input type="text" id="join-room-code" class="input-code" maxlength="4" placeholder="CODE">
-      <button id="btn-join-room" class="btn btn-secondary">Join Room</button>
     </div>
   </div>
 
@@ -518,7 +523,7 @@
         <button class="kb-key" data-key="L">L</button>
       </div>
       <div class="kb-row">
-        <button class="kb-key action-key" id="kb-dir">⟳ DIR</button>
+        <button class="kb-key action-key" id="kb-dir" style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.5px;">SWAP</button>
         <button class="kb-key" data-key="Z">Z</button>
         <button class="kb-key" data-key="X">X</button>
         <button class="kb-key" data-key="C">C</button>
@@ -534,9 +539,10 @@
   <!-- Win Modal -->
   <div id="win-modal">
     <div class="win-box">
-      <h1>🎉 SOLVED!</h1>
-      <p>Incredible teamwork! You and your partner finished the puzzle together.</p>
-      <button id="btn-win-restart" class="btn btn-primary" onclick="location.reload()">Play Another</button>
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: #60a5fa; font-weight: 700; margin-bottom: 8px;">Completed</div>
+      <h1 style="margin: 0 0 12px 0; font-size: 1.8rem; font-weight: 700;">Puzzle Solved</h1>
+      <p style="color: #94a3b8; font-size: 0.95rem; margin-bottom: 24px;">Clean finish. Every cross is verified.</p>
+      <button id="btn-win-restart" class="btn btn-primary" onclick="location.reload()" style="padding: 12px 24px;">Return to Menu</button>
     </div>
   </div>
 
@@ -685,21 +691,60 @@
       .then(res => res.json())
       .then(list => {
         puzzleManifest = list;
+        const todayMini = list.find(p => p.type === 'mini');
+        if (todayMini) {
+          const titleEl = document.getElementById('hero-puzzle-title');
+          if (titleEl) titleEl.textContent = todayMini.title;
+        }
+
+        // Populate Archive Selector dynamically from manifest
+        const selector = document.getElementById('puzzle-selector');
+        if (selector && list.length > 0) {
+          selector.innerHTML = '';
+          list.forEach(p => {
+            const opt = document.createElement('option');
+            opt.value = p.id;
+            const ratingText = p.rating ? ` · ${p.rating}★` : '';
+            opt.textContent = `[${p.type.toUpperCase()}] ${p.title}${ratingText}`;
+            selector.appendChild(opt);
+          });
+        }
       })
       .catch(e => console.log('Loaded without external manifest:', e));
 
-    async function pickAndLoadPuzzle(type) {
+    const dateOptions = { weekday: 'short', month: 'short', day: 'numeric' };
+    const todayStr = new Date().toLocaleDateString('en-US', dateOptions);
+    const heroDateEl = document.getElementById('hero-date-label');
+    if (heroDateEl) heroDateEl.textContent = `Today's Mini · ${todayStr}`;
+
+    async function pickAndLoadPuzzle(puzzleIdOrType) {
       if (puzzleManifest.length > 0) {
-        const matching = puzzleManifest.filter(p => p.type === type);
-        const choice = matching.length > 0 ? matching[Math.floor(Math.random() * matching.length)] : puzzleManifest[0];
+        let choice = puzzleManifest.find(p => p.id === puzzleIdOrType);
+        if (!choice) {
+          const matching = puzzleManifest.filter(p => p.type === puzzleIdOrType);
+          choice = matching.length > 0 ? matching[0] : puzzleManifest[0];
+        }
         try {
           const res = await fetch('./' + choice.path + '?t=' + Date.now());
-          return await res.json();
+          const data = await res.json();
+          normalizePuzzle(data);
+          return data;
         } catch (e) {
           console.error('Failed to load puzzle file:', e);
         }
       }
+      normalizePuzzle(NYT_MINI_PUZZLE);
       return NYT_MINI_PUZZLE;
+    }
+
+    function normalizePuzzle(p) {
+      if (!p || !p.clues) return;
+      if (p.clues.across) {
+        p.clues.across.forEach(c => { c.dir = 'across'; });
+      }
+      if (p.clues.down) {
+        p.clues.down.forEach(c => { c.dir = 'down'; });
+      }
     }
 
     // PeerJS instance & connection
@@ -743,11 +788,11 @@
       return code;
     }
 
-    // Host Game
+    // Host Game (Defaults to Today's Mini)
     document.getElementById('btn-create-room').onclick = async () => {
-      const selectedType = document.getElementById('puzzle-selector').value;
+      const selectedId = document.getElementById('puzzle-selector').value || 'mini';
       statusBadge.textContent = 'Loading puzzle...';
-      puzzle = await pickAndLoadPuzzle(selectedType);
+      puzzle = await pickAndLoadPuzzle(selectedId);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
 
       const roomCode = generateRoomCode();
@@ -802,11 +847,23 @@
       });
     };
 
-    // Play Solo
+    // Play Today's Mini
+    const btnPlayToday = document.getElementById('btn-play-today');
+    if (btnPlayToday) {
+      btnPlayToday.onclick = async () => {
+        statusBadge.textContent = 'Loading today...';
+        puzzle = await pickAndLoadPuzzle('mini');
+        currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
+        userRole = 'all';
+        launchGame('all');
+      };
+    }
+
+    // Play Solo from Archive
     document.getElementById('btn-solo-play').onclick = async () => {
-      const selectedType = document.getElementById('puzzle-selector').value;
+      const selectedId = document.getElementById('puzzle-selector').value;
       statusBadge.textContent = 'Loading puzzle...';
-      puzzle = await pickAndLoadPuzzle(selectedType);
+      puzzle = await pickAndLoadPuzzle(selectedId);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
       userRole = 'all';
       launchGame('all');
@@ -855,6 +912,7 @@
       } else if (msg.type === 'INIT') {
         userRole = msg.guestRole;
         puzzle = msg.puzzle;
+        normalizePuzzle(puzzle);
         currentLetters = msg.letters;
         launchGame(userRole);
       } else if (msg.type === 'CELL_UPDATE') {
@@ -1067,10 +1125,13 @@
     // Clue List Items are built once; we update their completed class in-place
     function initClueList() {
       clueListEl.innerHTML = '';
+      const acrossClues = (puzzle.clues && puzzle.clues.across ? puzzle.clues.across : []).map(c => ({...c, dir: c.dir || 'across'}));
+      const downClues = (puzzle.clues && puzzle.clues.down ? puzzle.clues.down : []).map(c => ({...c, dir: c.dir || 'down'}));
+
       let cluesToDisplay = [];
-      if (userRole === 'across') cluesToDisplay = puzzle.clues.across;
-      else if (userRole === 'down') cluesToDisplay = puzzle.clues.down;
-      else cluesToDisplay = [...puzzle.clues.across, ...puzzle.clues.down];
+      if (userRole === 'across') cluesToDisplay = acrossClues;
+      else if (userRole === 'down') cluesToDisplay = downClues;
+      else cluesToDisplay = [...acrossClues, ...downClues];
 
       cluesToDisplay.forEach(clue => {
         const item = document.createElement('div');
@@ -1091,10 +1152,13 @@
     }
 
     function updateClueListProgress() {
+      const acrossClues = (puzzle.clues && puzzle.clues.across ? puzzle.clues.across : []).map(c => ({...c, dir: c.dir || 'across'}));
+      const downClues = (puzzle.clues && puzzle.clues.down ? puzzle.clues.down : []).map(c => ({...c, dir: c.dir || 'down'}));
+
       let cluesToDisplay = [];
-      if (userRole === 'across') cluesToDisplay = puzzle.clues.across;
-      else if (userRole === 'down') cluesToDisplay = puzzle.clues.down;
-      else cluesToDisplay = [...puzzle.clues.across, ...puzzle.clues.down];
+      if (userRole === 'across') cluesToDisplay = acrossClues;
+      else if (userRole === 'down') cluesToDisplay = downClues;
+      else cluesToDisplay = [...acrossClues, ...downClues];
 
       let filledCount = 0;
       cluesToDisplay.forEach(clue => {

@@ -1,0 +1,625 @@
+{
+  "id": "standard-high-school-drama",
+  "title": "High School Drama",
+  "author": "Todd Gross",
+  "type": "standard",
+  "difficulty": "Medium",
+  "rating": 4.8,
+  "size": {
+    "cols": 15,
+    "rows": 15
+  },
+  "grid": [
+    "E",
+    "D",
+    "A",
+    "M",
+    ".",
+    "J",
+    "A",
+    "B",
+    ".",
+    "F",
+    "S",
+    "T",
+    "O",
+    "P",
+    "S",
+    "N",
+    "I",
+    "L",
+    "E",
+    ".",
+    "E",
+    "M",
+    "U",
+    ".",
+    "O",
+    "N",
+    "H",
+    "I",
+    "R",
+    "E",
+    "D",
+    "A",
+    "G",
+    "N",
+    "A",
+    "B",
+    "I",
+    "T",
+    ".",
+    "L",
+    "A",
+    "Y",
+    "L",
+    "O",
+    "W",
+    "S",
+    "L",
+    "A",
+    "T",
+    "E",
+    ".",
+    "S",
+    "T",
+    "R",
+    "I",
+    "P",
+    ".",
+    "H",
+    "S",
+    "N",
+    ".",
+    ".",
+    ".",
+    "H",
+    "O",
+    "R",
+    "S",
+    "E",
+    "H",
+    "O",
+    "C",
+    "K",
+    "E",
+    "Y",
+    ".",
+    "C",
+    "O",
+    "R",
+    "O",
+    "N",
+    "A",
+    ".",
+    ".",
+    "O",
+    "S",
+    "H",
+    "E",
+    "A",
+    ".",
+    ".",
+    "H",
+    "A",
+    "U",
+    "L",
+    ".",
+    "S",
+    "C",
+    "A",
+    "M",
+    ".",
+    "A",
+    "N",
+    "T",
+    "I",
+    "C",
+    "A",
+    "T",
+    "M",
+    ".",
+    "S",
+    "H",
+    "A",
+    "Z",
+    "B",
+    "O",
+    "T",
+    ".",
+    "E",
+    "C",
+    "O",
+    "P",
+    "H",
+    "O",
+    "N",
+    "Y",
+    ".",
+    "N",
+    "O",
+    "I",
+    "R",
+    ".",
+    "G",
+    "R",
+    "E",
+    "G",
+    ".",
+    ".",
+    "R",
+    "I",
+    "C",
+    "C",
+    "I",
+    ".",
+    ".",
+    "A",
+    "B",
+    "A",
+    "S",
+    "E",
+    "S",
+    ".",
+    "O",
+    "H",
+    "B",
+    "A",
+    "R",
+    "N",
+    "A",
+    "C",
+    "L",
+    "E",
+    "S",
+    ".",
+    ".",
+    ".",
+    "S",
+    "K",
+    "A",
+    ".",
+    "M",
+    "O",
+    "G",
+    "U",
+    "L",
+    ".",
+    "N",
+    "B",
+    "C",
+    "T",
+    "V",
+    "P",
+    "A",
+    "S",
+    "S",
+    "O",
+    "N",
+    ".",
+    "J",
+    "E",
+    "E",
+    "Z",
+    "A",
+    "L",
+    "O",
+    "O",
+    "A",
+    "P",
+    "I",
+    "A",
+    "R",
+    "Y",
+    ".",
+    "U",
+    "R",
+    "L",
+    ".",
+    "G",
+    "I",
+    "R",
+    "L",
+    "M",
+    "I",
+    "T",
+    "T",
+    "E",
+    "N",
+    ".",
+    "S",
+    "K",
+    "I",
+    ".",
+    "S",
+    "P",
+    "I",
+    "T"
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Sweet-curd cheese",
+        "dir": "across"
+      },
+      {
+        "num": 5,
+        "text": "Start of a one-two punch",
+        "dir": "across"
+      },
+      {
+        "num": 8,
+        "text": "S.L.R. settings",
+        "dir": "across"
+      },
+      {
+        "num": 14,
+        "text": "River that turned to blood in Exodus",
+        "dir": "across"
+      },
+      {
+        "num": 15,
+        "text": "Bird with a potent kick",
+        "dir": "across"
+      },
+      {
+        "num": 16,
+        "text": "Available for rental, in Britain",
+        "dir": "across"
+      },
+      {
+        "num": 17,
+        "text": "\"@#$!\" from Deputy Dawg",
+        "dir": "across"
+      },
+      {
+        "num": 19,
+        "text": "Hid from the cops, say",
+        "dir": "across"
+      },
+      {
+        "num": 20,
+        "text": "Blue-gray shade",
+        "dir": "across"
+      },
+      {
+        "num": 21,
+        "text": "\"Blondie\" or \"Dilbert\"",
+        "dir": "across"
+      },
+      {
+        "num": 23,
+        "text": "QVC competitor",
+        "dir": "across"
+      },
+      {
+        "num": 24,
+        "text": "\"@#$!\" from Colonel Sherman Potter",
+        "dir": "across"
+      },
+      {
+        "num": 27,
+        "text": "Cinco de Mayo beer",
+        "dir": "across"
+      },
+      {
+        "num": 30,
+        "text": "Milo of \"The Verdict\"",
+        "dir": "across"
+      },
+      {
+        "num": 31,
+        "text": "Burglar's take",
+        "dir": "across"
+      },
+      {
+        "num": 32,
+        "text": "Robocall from the I.R.S., e.g.",
+        "dir": "across"
+      },
+      {
+        "num": 35,
+        "text": "Like Marx Brothers comedies",
+        "dir": "across"
+      },
+      {
+        "num": 38,
+        "text": "Place for quick cash, for short",
+        "dir": "across"
+      },
+      {
+        "num": 39,
+        "text": "\"@#$!\" from Mork",
+        "dir": "across"
+      },
+      {
+        "num": 41,
+        "text": "Prefix with freak or friendly",
+        "dir": "across"
+      },
+      {
+        "num": 42,
+        "text": "Bogus",
+        "dir": "across"
+      },
+      {
+        "num": 44,
+        "text": "Dark film genre, informally",
+        "dir": "across"
+      },
+      {
+        "num": 45,
+        "text": "Golfer Norman a.k.a. the Great White Shark",
+        "dir": "across"
+      },
+      {
+        "num": 46,
+        "text": "Christina who played Lizzie Borden",
+        "dir": "across"
+      },
+      {
+        "num": 48,
+        "text": "Takes down a notch",
+        "dir": "across"
+      },
+      {
+        "num": 50,
+        "text": "\"@#$!\" from SpongeBob SquarePants",
+        "dir": "across"
+      },
+      {
+        "num": 53,
+        "text": "Reggae forerunner",
+        "dir": "across"
+      },
+      {
+        "num": 54,
+        "text": "Business bigwig",
+        "dir": "across"
+      },
+      {
+        "num": 55,
+        "text": "\"The Voice\" airer",
+        "dir": "across"
+      },
+      {
+        "num": 59,
+        "text": "Hand down, as a family business",
+        "dir": "across"
+      },
+      {
+        "num": 61,
+        "text": "\"@#$!\" from Frank on \"Everybody Loves Raymond\"",
+        "dir": "across"
+      },
+      {
+        "num": 63,
+        "text": "Abode that's abuzz",
+        "dir": "across"
+      },
+      {
+        "num": 64,
+        "text": "WWW bookmark",
+        "dir": "across"
+      },
+      {
+        "num": 65,
+        "text": "Former Little League star Mo'ne Davis, e.g.",
+        "dir": "across"
+      },
+      {
+        "num": 66,
+        "text": "Snowsuit attachment",
+        "dir": "across"
+      },
+      {
+        "num": 67,
+        "text": "Schuss, say",
+        "dir": "across"
+      },
+      {
+        "num": 68,
+        "text": "Polish's partner",
+        "dir": "across"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Breaks off",
+        "dir": "down"
+      },
+      {
+        "num": 2,
+        "text": "Competitor of Ivory and Coast",
+        "dir": "down"
+      },
+      {
+        "num": 3,
+        "text": "Bit of birdbath gunk",
+        "dir": "down"
+      },
+      {
+        "num": 4,
+        "text": "Flavoring in Kool cigarettes",
+        "dir": "down"
+      },
+      {
+        "num": 5,
+        "text": "One of the Bushes",
+        "dir": "down"
+      },
+      {
+        "num": 6,
+        "text": "Out of whack",
+        "dir": "down"
+      },
+      {
+        "num": 7,
+        "text": "Montana city that consolidated with Silver Bow County",
+        "dir": "down"
+      },
+      {
+        "num": 8,
+        "text": "Books with large pages",
+        "dir": "down"
+      },
+      {
+        "num": 9,
+        "text": "Most-downloaded app of 2016",
+        "dir": "down"
+      },
+      {
+        "num": 10,
+        "text": "Possessive pronoun in the Lord's Prayer",
+        "dir": "down"
+      },
+      {
+        "num": 11,
+        "text": "Some portable room warmers",
+        "dir": "down"
+      },
+      {
+        "num": 12,
+        "text": "Like dull-as-dishwater writing",
+        "dir": "down"
+      },
+      {
+        "num": 13,
+        "text": "Stitched together",
+        "dir": "down"
+      },
+      {
+        "num": 18,
+        "text": "MTV's \"___ Flux\"",
+        "dir": "down"
+      },
+      {
+        "num": 22,
+        "text": "Diamonds, in plane geometry",
+        "dir": "down"
+      },
+      {
+        "num": 25,
+        "text": "Devil-may-care",
+        "dir": "down"
+      },
+      {
+        "num": 26,
+        "text": "Baseball's Griffey",
+        "dir": "down"
+      },
+      {
+        "num": 27,
+        "text": "\"Cheerio\" sayer",
+        "dir": "down"
+      },
+      {
+        "num": 28,
+        "text": "Words from the witness stand",
+        "dir": "down"
+      },
+      {
+        "num": 29,
+        "text": "\"According to the grapevine ...\"",
+        "dir": "down"
+      },
+      {
+        "num": 33,
+        "text": "Making, as a wicker chair",
+        "dir": "down"
+      },
+      {
+        "num": 34,
+        "text": "Kind of dye with vivid colors",
+        "dir": "down"
+      },
+      {
+        "num": 36,
+        "text": "Frozen drink brand",
+        "dir": "down"
+      },
+      {
+        "num": 37,
+        "text": "Gear parts",
+        "dir": "down"
+      },
+      {
+        "num": 39,
+        "text": "Tree that sheds its bark",
+        "dir": "down"
+      },
+      {
+        "num": 40,
+        "text": "___ fixation (Freud topic)",
+        "dir": "down"
+      },
+      {
+        "num": 43,
+        "text": "Pen tip",
+        "dir": "down"
+      },
+      {
+        "num": 45,
+        "text": "Long-winded sorts",
+        "dir": "down"
+      },
+      {
+        "num": 47,
+        "text": "Hume of \"Cocoon\"",
+        "dir": "down"
+      },
+      {
+        "num": 49,
+        "text": "Auto pioneer Karl",
+        "dir": "down"
+      },
+      {
+        "num": 50,
+        "text": "Giraffe's cousin",
+        "dir": "down"
+      },
+      {
+        "num": 51,
+        "text": "How prime rib may be served",
+        "dir": "down"
+      },
+      {
+        "num": 52,
+        "text": "Uriah Heep's profession",
+        "dir": "down"
+      },
+      {
+        "num": 53,
+        "text": "Much-maligned food",
+        "dir": "down"
+      },
+      {
+        "num": 56,
+        "text": "Hair holder",
+        "dir": "down"
+      },
+      {
+        "num": 57,
+        "text": "Spelling or Amos",
+        "dir": "down"
+      },
+      {
+        "num": 58,
+        "text": "Chevy plug-in car",
+        "dir": "down"
+      },
+      {
+        "num": 60,
+        "text": "Took a load off",
+        "dir": "down"
+      },
+      {
+        "num": 62,
+        "text": "Manning of the gridiron",
+        "dir": "down"
+      }
+    ]
+  }
+}

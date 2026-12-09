@@ -51,7 +51,8 @@
         "col": 1,
         "len": 3,
         "answer": "APP",
-        "text": "Smartphone download"
+        "text": "Smartphone download",
+        "dir": "across"
       },
       {
         "num": 4,
@@ -59,7 +60,8 @@
         "col": 0,
         "len": 5,
         "answer": "ADELE",
-        "text": "'Rolling in the Deep' singer"
+        "text": "'Rolling in the Deep' singer",
+        "dir": "across"
       },
       {
         "num": 5,
@@ -67,7 +69,8 @@
         "col": 0,
         "len": 5,
         "answer": "LOTUS",
-        "text": "Sacred water lily"
+        "text": "Sacred water lily",
+        "dir": "across"
       },
       {
         "num": 6,
@@ -75,7 +78,8 @@
         "col": 0,
         "len": 5,
         "answer": "TRACT",
-        "text": "Parcel of land"
+        "text": "Parcel of land",
+        "dir": "across"
       },
       {
         "num": 7,
@@ -83,7 +87,8 @@
         "col": 1,
         "len": 3,
         "answer": "ELK",
-        "text": "Large antlered beast"
+        "text": "Large antlered beast",
+        "dir": "across"
       }
     ],
     "down": [
@@ -93,7 +98,8 @@
         "col": 0,
         "len": 3,
         "answer": "ALT",
-        "text": "Keyboard shortcut key"
+        "text": "Keyboard shortcut key",
+        "dir": "down"
       },
       {
         "num": 2,
@@ -101,7 +107,8 @@
         "col": 1,
         "len": 5,
         "answer": "ADORE",
-        "text": "Love deeply"
+        "text": "Love deeply",
+        "dir": "down"
       },
       {
         "num": 3,
@@ -109,7 +116,8 @@
         "col": 2,
         "len": 5,
         "answer": "PETAL",
-        "text": "Flower part"
+        "text": "Flower part",
+        "dir": "down"
       },
       {
         "num": 4,
@@ -117,7 +125,8 @@
         "col": 3,
         "len": 5,
         "answer": "PLUCK",
-        "text": "Courage or pull a guitar string"
+        "text": "Courage or pull a guitar string",
+        "dir": "down"
       },
       {
         "num": 5,
@@ -125,7 +134,8 @@
         "col": 4,
         "len": 3,
         "answer": "EST",
-        "text": "Winter clock setting in NYC"
+        "text": "Winter clock setting in NYC",
+        "dir": "down"
       }
     ]
   }
