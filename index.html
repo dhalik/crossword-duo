@@ -66,6 +66,92 @@
     .status-badge.connected { background: #065f46; color: #6ee7b7; }
     .status-badge.connecting { background: #854d0e; color: #fde047; }
 
+    /* Archive Tabs & Calendar Grid */
+    .archive-tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .archive-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      color: #94a3b8;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .archive-tab:hover { color: #f8fafc; background: #1e293b; }
+    .archive-tab.active {
+      color: #60a5fa;
+      background: #1e293b;
+      border-color: #3b82f6;
+    }
+    .archive-grid {
+      display: grid;
+      gap: 8px;
+      max-height: 280px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .archive-item-card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 10px 14px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.15s ease;
+    }
+    .archive-item-card:hover {
+      border-color: #3b82f6;
+      background: #131d35;
+      transform: translateY(-1px);
+    }
+    .archive-item-card.completed {
+      border-left: 3px solid #10b981;
+    }
+    .archive-item-info {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .archive-item-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #f1f5f9;
+    }
+    .archive-item-sub {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .archive-item-badge {
+      font-size: 0.7rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #1e293b;
+      color: #94a3b8;
+    }
+    .archive-item-badge.mini { color: #38bdf8; background: #0c4a6e; }
+    .archive-item-badge.standard { color: #c084fc; background: #581c87; }
+    .archive-item-status {
+      font-size: 0.8rem;
+      color: #60a5fa;
+      font-weight: 600;
+    }
+    .archive-item-status.done {
+      color: #10b981;
+    }
+
     /* Lobby Card */
     #lobby-view {
       width: 100%;
@@ -493,15 +579,20 @@
     <!-- PUZZLE ARCHIVE SECTION -->
     <div class="card">
       <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
-        <div class="section-title" style="margin-bottom: 0;">Puzzle Archive</div>
-        <span style="font-size: 0.75rem; color: var(--text-muted);" id="archive-count">Loading...</span>
+        <div class="section-title" style="margin-bottom: 0;">Archive & Past Puzzles</div>
+        <span style="font-size: 0.75rem; color: var(--text-muted);" id="archive-count">10 Puzzles</span>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="archive-tabs">
+        <button id="tab-all" class="archive-tab active" onclick="switchArchiveTab('all')">All</button>
+        <button id="tab-minis" class="archive-tab" onclick="switchArchiveTab('mini')">Minis</button>
+        <button id="tab-standards" class="archive-tab" onclick="switchArchiveTab('standard')">15x15 Standards</button>
       </div>
       
-      <div style="display: flex; flex-direction: column; gap: 8px;">
-        <select id="puzzle-selector" style="width: 100%; padding: 10px 12px; background: #0b0f19; color: var(--text-main); border: 1px solid var(--border); border-radius: 8px; font-size: 0.85rem;">
-          <option value="mini-2026-12-09">Today's Mini · 5x5</option>
-        </select>
-        <button id="btn-solo-play" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Play Selected Puzzle</button>
+      <!-- Interactive Puzzle Catalog Grid -->
+      <div id="archive-catalog" class="archive-grid">
+        <div style="text-align: center; padding: 20px; color: var(--text-muted); font-size: 0.85rem;">Loading archive...</div>
       </div>
     </div>
   </div>
@@ -766,6 +857,101 @@
     let activeDirection = 'across'; // 'across' or 'down'
 
     // Fetch puzzle manifest (lightweight index)
+    let currentArchiveTab = 'all';
+
+    function getSolvedHistory() {
+      try {
+        return JSON.parse(localStorage.getItem('crossword_duo_solved') || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function markPuzzleSolvedInStorage(id, timeSec) {
+      try {
+        const history = getSolvedHistory();
+        history[id] = {
+          solvedAt: Date.now(),
+          timeSec: timeSec
+        };
+        localStorage.setItem('crossword_duo_solved', JSON.stringify(history));
+      } catch (e) {}
+    }
+
+    function renderArchiveCatalog() {
+      const catalog = document.getElementById('archive-catalog');
+      if (!catalog || !puzzleManifest) return;
+
+      const countEl = document.getElementById('archive-count');
+      if (countEl) countEl.textContent = `${puzzleManifest.length} Puzzles`;
+
+      let filtered = puzzleManifest;
+      if (currentArchiveTab === 'mini') {
+        filtered = puzzleManifest.filter(p => p.type === 'mini');
+      } else if (currentArchiveTab === 'standard') {
+        filtered = puzzleManifest.filter(p => p.type === 'standard');
+      }
+
+      if (filtered.length === 0) {
+        catalog.innerHTML = `<div style="text-align: center; padding: 20px; color: var(--text-muted); font-size: 0.85rem;">No puzzles in this category.</div>`;
+        return;
+      }
+
+      const solved = getSolvedHistory();
+      catalog.innerHTML = '';
+
+      filtered.forEach(p => {
+        const card = document.createElement('div');
+        const isCompleted = !!solved[p.id];
+        card.className = `archive-item-card ${isCompleted ? 'completed' : ''}`;
+        
+        let metaDateOrAuthor = '';
+        if (p.date) {
+          metaDateOrAuthor = `<span style="color: #60a5fa;">📅 ${p.date}</span>`;
+        } else if (p.author) {
+          metaDateOrAuthor = `<span>by ${p.author.trim()}</span>`;
+        }
+
+        const sizeLabel = p.size ? `${p.size.rows}×${p.size.cols}` : (p.type === 'mini' ? '5×5' : '15×15');
+        const ratingStr = p.rating ? ` · ${p.rating}★` : '';
+
+        card.innerHTML = `
+          <div class="archive-item-info">
+            <div class="archive-item-title">${p.title}</div>
+            <div class="archive-item-sub">
+              <span class="archive-item-badge ${p.type}">${p.type === 'mini' ? 'Mini' : 'Standard'}</span>
+              <span>${sizeLabel}${ratingStr}</span>
+              ${metaDateOrAuthor}
+            </div>
+          </div>
+          <div class="archive-item-status ${isCompleted ? 'done' : ''}">
+            ${isCompleted ? '✓ Solved' : 'Play →'}
+          </div>
+        `;
+
+        card.onclick = async () => {
+          card.style.opacity = '0.6';
+          card.style.pointerEvents = 'none';
+          puzzle = await pickAndLoadPuzzle(p.id);
+          currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
+          userRole = 'all';
+          launchGame('all');
+          card.style.opacity = '1';
+          card.style.pointerEvents = 'auto';
+        };
+
+        catalog.appendChild(card);
+      });
+    }
+
+    function switchArchiveTab(tab) {
+      currentArchiveTab = tab;
+      document.querySelectorAll('.archive-tab').forEach(el => el.classList.remove('active'));
+      const activeBtn = document.getElementById(`tab-${tab === 'all' ? 'all' : tab + 's'}`);
+      if (activeBtn) activeBtn.classList.add('active');
+      renderArchiveCatalog();
+    }
+
     fetch('puzzles/manifest.json?t=' + Date.now())
       .then(res => res.json())
       .then(list => {
@@ -776,18 +962,7 @@
           if (titleEl) titleEl.textContent = todayMini.title;
         }
 
-        // Populate Archive Selector dynamically from manifest
-        const selector = document.getElementById('puzzle-selector');
-        if (selector && list.length > 0) {
-          selector.innerHTML = '';
-          list.forEach(p => {
-            const opt = document.createElement('option');
-            opt.value = p.id;
-            const ratingText = p.rating ? ` · ${p.rating}★` : '';
-            opt.textContent = `[${p.type.toUpperCase()}] ${p.title}${ratingText}`;
-            selector.appendChild(opt);
-          });
-        }
+        renderArchiveCatalog();
       })
       .catch(e => console.log('Loaded without external manifest:', e));
 
@@ -885,7 +1060,7 @@
 
     // Host Game (Defaults to Today's Mini)
     document.getElementById('btn-create-room').onclick = async () => {
-      const selectedId = document.getElementById('puzzle-selector').value || 'mini';
+      const selectedId = 'mini';
       statusBadge.style.display = 'inline-block';
       statusBadge.textContent = 'Loading puzzle...';
       puzzle = await pickAndLoadPuzzle(selectedId);
@@ -959,19 +1134,7 @@
       };
     }
 
-    // Play Solo from Archive
-    document.getElementById('btn-solo-play').onclick = async () => {
-      const selectedId = document.getElementById('puzzle-selector').value;
-      const btn = document.getElementById('btn-solo-play');
-      btn.textContent = 'Loading...';
-      btn.disabled = true;
-      puzzle = await pickAndLoadPuzzle(selectedId);
-      currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
-      userRole = 'all';
-      launchGame('all');
-      btn.textContent = 'Load';
-      btn.disabled = false;
-    };
+
 
     function setupConnectionHandlers() {
       conn.on('open', () => {
@@ -1070,6 +1233,9 @@
       
       statusBadge.style.display = 'none';
       statusBadge.textContent = 'Offline';
+
+      // Refresh archive cards to reflect newly solved puzzles
+      renderArchiveCatalog();
     }
 
     const btnExit = document.getElementById('btn-exit-game');
@@ -1635,6 +1801,11 @@
       const formatted = formatTime(totalSolveSeconds);
       const timeValEl = document.getElementById('win-time-val');
       if (timeValEl) timeValEl.textContent = formatted;
+
+      // Mark solved in localStorage for archive checklist
+      if (puzzle && puzzle.id) {
+        markPuzzleSolvedInStorage(puzzle.id, totalSolveSeconds);
+      }
 
       const puzTitle = (puzzle && puzzle.title) ? puzzle.title : "Today's Puzzle";
       const winTitle = document.getElementById('win-title');
