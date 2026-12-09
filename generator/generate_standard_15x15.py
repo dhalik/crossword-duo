@@ -32,7 +32,7 @@ FALLBACK_THEMES = {
     (15, 15): [
         {
             "title": "Double Feature",
-            "entries": ["WINWINSITUATION", "FIFTYFIFTYODDSX"],  # validated below
+            "entries": ["WINWINSITUATION", "ALLORNOTHINGBET"],
             "clues": {}
         },
         {
