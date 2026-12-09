@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Crossword Duo - Across / Down P2P</title>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#ff6b4a">
   <!-- PeerJS for effortless WebRTC DataChannel signaling + STUN -->
@@ -562,7 +565,7 @@
     let activeDirection = 'across'; // 'across' or 'down'
 
     // Fetch bundled 15x15 PUZ collection
-    fetch('./puzzles.json')
+    fetch('./puzzles.json?t=' + Date.now())
       .then(res => res.json())
       .then(list => {
         standardPuzzles = list;
@@ -1001,22 +1004,45 @@
       }
     }
 
-    // Advance cell after typing
+    // Advance cell after typing: skip black cells AND already filled letters
     function advanceCell() {
       const clue = getActiveClue();
       if (!clue) return;
 
       if (clue.dir === 'across') {
-        let nextC = selectedCell.c + 1;
-        while (nextC < clue.col + clue.len && isBlackCell(selectedCell.r, nextC)) nextC++;
-        if (nextC < clue.col + clue.len) {
-          selectCell(selectedCell.r, nextC);
+        // First look for the next unfilled cell in this clue
+        let targetC = null;
+        for (let c = selectedCell.c + 1; c < clue.col + clue.len; c++) {
+          if (!isBlackCell(selectedCell.r, c) && currentLetters[selectedCell.r][c] === '') {
+            targetC = c;
+            break;
+          }
+        }
+        // If all remaining are filled, just move to the very next cell if available
+        if (targetC === null) {
+          let nextC = selectedCell.c + 1;
+          while (nextC < clue.col + clue.len && isBlackCell(selectedCell.r, nextC)) nextC++;
+          if (nextC < clue.col + clue.len) targetC = nextC;
+        }
+        if (targetC !== null) {
+          selectCell(selectedCell.r, targetC);
         }
       } else {
-        let nextR = selectedCell.r + 1;
-        while (nextR < clue.row + clue.len && isBlackCell(nextR, selectedCell.c)) nextR++;
-        if (nextR < clue.row + clue.len) {
-          selectCell(nextR, selectedCell.c);
+        // Down direction
+        let targetR = null;
+        for (let r = selectedCell.r + 1; r < clue.row + clue.len; r++) {
+          if (!isBlackCell(r, selectedCell.c) && currentLetters[r][selectedCell.c] === '') {
+            targetR = r;
+            break;
+          }
+        }
+        if (targetR === null) {
+          let nextR = selectedCell.r + 1;
+          while (nextR < clue.row + clue.len && isBlackCell(nextR, selectedCell.c)) nextR++;
+          if (nextR < clue.row + clue.len) targetR = nextR;
+        }
+        if (targetR !== null) {
+          selectCell(targetR, selectedCell.c);
         }
       }
     }
@@ -1027,6 +1053,12 @@
 
       if (clue.dir === 'across') {
         let prevC = selectedCell.c - 1;
+        while (prevC >= clue.col && (isBlackCell(selectedCell.r, prevC) || currentLetters[selectedCell.r][prevC] === '')) {
+          // If we found an empty cell before, let user land on it
+          if (!isBlackCell(selectedCell.r, prevC)) break;
+          prevC--;
+        }
+        if (prevC < clue.col) prevC = selectedCell.c - 1;
         while (prevC >= clue.col && isBlackCell(selectedCell.r, prevC)) prevC--;
         if (prevC >= clue.col) {
           selectCell(selectedCell.r, prevC);
