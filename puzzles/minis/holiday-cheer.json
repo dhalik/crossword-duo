@@ -1,0 +1,115 @@
+{
+  "id": "mini-holiday-cheer",
+  "title": "Holiday Cheer",
+  "type": "mini",
+  "difficulty": "Easy",
+  "rating": 4.9,
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [".", "Y", "E", "S", "."],
+    ["S", "A", "N", "T", "A"],
+    ["A", "C", "T", "O", "R"],
+    ["W", "H", "E", "R", "E"],
+    [".", "T", "R", "Y", "."]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "YES",
+        "text": "Nod of agreement or thumbs-up",
+        "dir": "across"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "SANTA",
+        "text": "Jolly chimney visitor on Christmas Eve",
+        "dir": "across"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "ACTOR",
+        "text": "Performer on stage or screen",
+        "dir": "across"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "WHERE",
+        "text": "\"___ did you go?\"",
+        "dir": "across"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "TRY",
+        "text": "Make an honest attempt",
+        "dir": "across"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "SAW",
+        "text": "Carpentry tool with sharp teeth",
+        "dir": "down"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "YACHT",
+        "text": "Luxurious pleasure vessel at sea",
+        "dir": "down"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "ENTER",
+        "text": "Key pressed to submit, or walk through a door",
+        "dir": "down"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "STORY",
+        "text": "Bedtime tale or building level",
+        "dir": "down"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ARE",
+        "text": "\"We ___ the champions!\"",
+        "dir": "down"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}

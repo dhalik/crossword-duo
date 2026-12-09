@@ -1,5 +1,33 @@
 [
   {
+    "id": "mini-holiday-cheer",
+    "title": "Holiday Cheer",
+    "date": "2026-12-11",
+    "type": "mini",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/holiday-cheer.json",
+    "author": "Crossword Duo"
+  },
+  {
+    "id": "mini-fresh-start",
+    "title": "Fresh Start",
+    "date": "2026-12-10",
+    "type": "mini",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/fresh-start.json",
+    "author": "Crossword Duo"
+  },
+  {
     "id": "mini-2026-12-09",
     "title": "Wednesday Sprint",
     "date": "2026-12-09",

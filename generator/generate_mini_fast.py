@@ -139,15 +139,10 @@ def generate_mini_puzzle(max_seconds=15):
     return None
 
 if __name__ == '__main__':
-    puz = generate_mini_puzzle()
+    puz = generate_mini_puzzle(max_seconds=5)
     if puz:
-        print("--- GENERATED HIGH-QUALITY 5x5 MINI ---")
-        print("Everyday Common Word Score:", puz['common_ratio'])
+        print("Score:", puz['common_ratio'])
         for r in puz['grid']:
             print("  " + " ".join(r))
-        print("\nAcross:")
-        for c in puz['across']:
-            print(f"  {c['num']}-Across: {c['answer']}")
-        print("\nDown:")
-        for c in puz['down']:
-            print(f"  {c['num']}-Down:   {c['answer']}")
+        print("Across:", [c['answer'] for c in puz['across']])
+        print("Down:  ", [c['answer'] for c in puz['down']])

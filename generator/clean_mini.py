@@ -3,11 +3,11 @@ import random
 import time
 import re
 
-def generate_clean_mini():
+def generate_clean_mini(max_seconds=15):
     with open('/opt/data/crossword-p2p/generator/everyday_words.json', 'r') as f:
         data = json.load(f)
 
-    # 100% everyday words only (No Scrabble-only obscure jargon)
+    # 100% everyday words only
     words_4 = set(data['4'])
     words_5 = set(data['5'])
 
