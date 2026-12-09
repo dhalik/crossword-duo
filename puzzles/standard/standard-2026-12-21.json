@@ -1,0 +1,1123 @@
+{
+  "id": "standard-2026-12-21",
+  "title": "Clockwork",
+  "author": "Crossword Duo",
+  "date": "2026-12-21",
+  "type": "standard",
+  "difficulty": "Medium",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      10
+    ]
+  ],
+  "grid": [
+    [
+      "O",
+      "R",
+      "C",
+      "A",
+      ".",
+      "A",
+      "T",
+      "B",
+      "A",
+      "Y",
+      ".",
+      "L",
+      "B",
+      "A",
+      "R"
+    ],
+    [
+      "G",
+      "I",
+      "R",
+      "L",
+      ".",
+      "S",
+      "H",
+      "A",
+      "V",
+      "E",
+      ".",
+      "O",
+      "R",
+      "S",
+      "O"
+    ],
+    [
+      "S",
+      "O",
+      "U",
+      "L",
+      ".",
+      "S",
+      "I",
+      "L",
+      "O",
+      "S",
+      ".",
+      "A",
+      "A",
+      "H",
+      "S"
+    ],
+    [
+      ".",
+      ".",
+      "S",
+      "E",
+      "C",
+      "O",
+      "N",
+      "D",
+      "C",
+      "H",
+      "A",
+      "N",
+      "C",
+      "E",
+      "S"
+    ],
+    [
+      "S",
+      "C",
+      "A",
+      "L",
+      "A",
+      "R",
+      ".",
+      "S",
+      "E",
+      "I",
+      "S",
+      ".",
+      "E",
+      "S",
+      "I"
+    ],
+    [
+      "I",
+      "N",
+      "D",
+      "E",
+      "P",
+      "T",
+      "H",
+      ".",
+      "T",
+      "V",
+      "A",
+      "D",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "T",
+      "O",
+      "E",
+      ".",
+      ".",
+      "S",
+      "M",
+      "H",
+      ".",
+      "A",
+      "N",
+      "N",
+      "I",
+      "K",
+      "A"
+    ],
+    [
+      "A",
+      "T",
+      "R",
+      "I",
+      "A",
+      ".",
+      "M",
+      "I",
+      "A",
+      ".",
+      "A",
+      "D",
+      "L",
+      "A",
+      "I"
+    ],
+    [
+      "R",
+      "E",
+      "S",
+      "E",
+      "N",
+      "T",
+      ".",
+      "P",
+      "S",
+      "T",
+      ".",
+      ".",
+      "L",
+      "I",
+      "D"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "L",
+      "G",
+      "B",
+      "T",
+      ".",
+      "H",
+      "O",
+      "S",
+      "A",
+      "N",
+      "N",
+      "A"
+    ],
+    [
+      "I",
+      "S",
+      "A",
+      ".",
+      "S",
+      "T",
+      "O",
+      "W",
+      ".",
+      "T",
+      "U",
+      "R",
+      "E",
+      "E",
+      "N"
+    ],
+    [
+      "M",
+      "I",
+      "N",
+      "U",
+      "T",
+      "E",
+      "D",
+      "E",
+      "T",
+      "A",
+      "I",
+      "L",
+      "S",
+      ".",
+      "."
+    ],
+    [
+      "O",
+      "N",
+      "T",
+      "V",
+      ".",
+      "S",
+      "A",
+      "M",
+      "U",
+      "S",
+      ".",
+      "E",
+      "S",
+      "A",
+      "S"
+    ],
+    [
+      "L",
+      "A",
+      "S",
+      "E",
+      ".",
+      "T",
+      "T",
+      "E",
+      "S",
+      "T",
+      ".",
+      "E",
+      "E",
+      "L",
+      "S"
+    ],
+    [
+      "D",
+      "I",
+      "Y",
+      "A",
+      ".",
+      "S",
+      "E",
+      "T",
+      "H",
+      "E",
+      ".",
+      "N",
+      "S",
+      "F",
+      "W"
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Sea mammal with distinct tuxedo markings",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ORCA"
+      },
+      {
+        "num": 5,
+        "text": "Held off at a safe distance",
+        "row": 0,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "ATBAY"
+      },
+      {
+        "num": 10,
+        "text": "Right-angled metal bracket",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "LBAR"
+      },
+      {
+        "num": 14,
+        "text": "Word before \"power\" or \"boss\"",
+        "row": 1,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "GIRL"
+      },
+      {
+        "num": 15,
+        "text": "Five o'clock shadow remover",
+        "row": 1,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "SHAVE"
+      },
+      {
+        "num": 16,
+        "text": "Give or take",
+        "row": 1,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ORSO"
+      },
+      {
+        "num": 17,
+        "text": "Pixar film about a jazz pianist",
+        "row": 2,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "SOUL"
+      },
+      {
+        "num": 18,
+        "text": "Towering farm storage cylinders",
+        "row": 2,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "SILOS"
+      },
+      {
+        "num": 19,
+        "text": "Sounds of post-massage relaxation",
+        "row": 2,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "AAHS"
+      },
+      {
+        "num": 20,
+        "text": "Do-overs granted by a generous clockmaker?",
+        "row": 3,
+        "col": 2,
+        "len": 13,
+        "dir": "across",
+        "answer": "SECONDCHANCES"
+      },
+      {
+        "num": 23,
+        "text": "Physical quantity lacking direction",
+        "row": 4,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "SCALAR"
+      },
+      {
+        "num": 25,
+        "text": "Half of twelve, in Toledo",
+        "row": 4,
+        "col": 7,
+        "len": 4,
+        "dir": "across",
+        "answer": "SEIS"
+      },
+      {
+        "num": 26,
+        "text": "Epidural steroid injection, for short",
+        "row": 4,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "ESI"
+      },
+      {
+        "num": 27,
+        "text": "Exhaustive and comprehensive",
+        "row": 5,
+        "col": 0,
+        "len": 7,
+        "dir": "across",
+        "answer": "INDEPTH"
+      },
+      {
+        "num": 29,
+        "text": "Commercial during prime-time",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "TVAD"
+      },
+      {
+        "num": 31,
+        "text": "Piggy that went to market",
+        "row": 6,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "TOE"
+      },
+      {
+        "num": 32,
+        "text": "Text reaction to sheer foolishness",
+        "row": 6,
+        "col": 5,
+        "len": 3,
+        "dir": "across",
+        "answer": "SMH"
+      },
+      {
+        "num": 34,
+        "text": "LPGA great S\u00f6renstam",
+        "row": 6,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "ANNIKA"
+      },
+      {
+        "num": 38,
+        "text": "Airy spaces in malls and hearts",
+        "row": 7,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "ATRIA"
+      },
+      {
+        "num": 41,
+        "text": "\"Paper Planes\" musician",
+        "row": 7,
+        "col": 6,
+        "len": 3,
+        "dir": "across",
+        "answer": "MIA"
+      },
+      {
+        "num": 43,
+        "text": "Politician Stevenson who lost twice to Ike",
+        "row": 7,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ADLAI"
+      },
+      {
+        "num": 44,
+        "text": "Begrudge or harbor bitterness toward",
+        "row": 8,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "RESENT"
+      },
+      {
+        "num": 46,
+        "text": "Winter clock setting in Seattle: Abbr.",
+        "row": 8,
+        "col": 7,
+        "len": 3,
+        "dir": "across",
+        "answer": "PST"
+      },
+      {
+        "num": 48,
+        "text": "Tupperware piece that mysteriously goes missing",
+        "row": 8,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "LID"
+      },
+      {
+        "num": 49,
+        "text": "Pride community initialism often ending in Q+",
+        "row": 9,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "LGBT"
+      },
+      {
+        "num": 51,
+        "text": "Joyous cry in church or Broadway's \"Superstar\"",
+        "row": 9,
+        "col": 8,
+        "len": 7,
+        "dir": "across",
+        "answer": "HOSANNA"
+      },
+      {
+        "num": 54,
+        "text": "\"Life ___ highway\"",
+        "row": 10,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "ISA"
+      },
+      {
+        "num": 57,
+        "text": "Pack away in an overhead bin",
+        "row": 10,
+        "col": 4,
+        "len": 4,
+        "dir": "across",
+        "answer": "STOW"
+      },
+      {
+        "num": 59,
+        "text": "Deep, lidded dish for serving bisque",
+        "row": 10,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "TUREEN"
+      },
+      {
+        "num": 60,
+        "text": "Tiny specs reviewed by a precise watchmaker?",
+        "row": 11,
+        "col": 0,
+        "len": 13,
+        "dir": "across",
+        "answer": "MINUTEDETAILS"
+      },
+      {
+        "num": 63,
+        "text": "Airing on the tube",
+        "row": 12,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ONTV"
+      },
+      {
+        "num": 64,
+        "text": "Aran who wears the Power Suit in \"Metroid\"",
+        "row": 12,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "SAMUS"
+      },
+      {
+        "num": 65,
+        "text": "Those ones, in Tijuana",
+        "row": 12,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ESAS"
+      },
+      {
+        "num": 68,
+        "text": "Cut or etch with concentrated light",
+        "row": 13,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "LASE"
+      },
+      {
+        "num": 69,
+        "text": "Statistical check comparing two group means",
+        "row": 13,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "TTEST"
+      },
+      {
+        "num": 70,
+        "text": "Slippery, snakelike swimmers",
+        "row": 13,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "EELS"
+      },
+      {
+        "num": 71,
+        "text": "Clay oil lamp lit during Diwali",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "DIYA"
+      },
+      {
+        "num": 72,
+        "text": "Toni Morrison heroine haunted by \"Beloved\"",
+        "row": 14,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "SETHE"
+      },
+      {
+        "num": 73,
+        "text": "Discretion tag on a spicy Reddit post",
+        "row": 14,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "NSFW"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Pioneers in the scene, slangily",
+        "row": 0,
+        "col": 0,
+        "len": 3,
+        "dir": "down",
+        "answer": "OGS"
+      },
+      {
+        "num": 2,
+        "text": "Carnival hot spot, for short",
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "dir": "down",
+        "answer": "RIO"
+      },
+      {
+        "num": 3,
+        "text": "Zealous campaigners for a cause",
+        "row": 0,
+        "col": 2,
+        "len": 9,
+        "dir": "down",
+        "answer": "CRUSADERS"
+      },
+      {
+        "num": 4,
+        "text": "Alternative form of a gene",
+        "row": 0,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "ALLELE"
+      },
+      {
+        "num": 5,
+        "text": "Classifies into various types",
+        "row": 0,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "ASSORTS"
+      },
+      {
+        "num": 6,
+        "text": "Like a dime or skim milk",
+        "row": 0,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "THIN"
+      },
+      {
+        "num": 7,
+        "text": "Develops a shiny dome, perhaps",
+        "row": 0,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "BALDS"
+      },
+      {
+        "num": 8,
+        "text": "Shorebird known for its upturned bill",
+        "row": 0,
+        "col": 8,
+        "len": 6,
+        "dir": "down",
+        "answer": "AVOCET"
+      },
+      {
+        "num": 9,
+        "text": "School for Talmudic study",
+        "row": 0,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "YESHIVA"
+      },
+      {
+        "num": 10,
+        "text": "Temporary cash advance",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "LOAN"
+      },
+      {
+        "num": 11,
+        "text": "Prepare oneself, as for impact",
+        "row": 0,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "BRACE"
+      },
+      {
+        "num": 12,
+        "text": "Fire pit remains",
+        "row": 0,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "ASHES"
+      },
+      {
+        "num": 13,
+        "text": "Martini's partner in vermouth",
+        "row": 0,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "ROSSI"
+      },
+      {
+        "num": 21,
+        "text": "Lie, in modern slang",
+        "row": 3,
+        "col": 4,
+        "len": 3,
+        "dir": "down",
+        "answer": "CAP"
+      },
+      {
+        "num": 22,
+        "text": "Warrior II or child's pose, e.g.",
+        "row": 3,
+        "col": 10,
+        "len": 5,
+        "dir": "down",
+        "answer": "ASANA"
+      },
+      {
+        "num": 23,
+        "text": "Strings heard on \"Norwegian Wood\"",
+        "row": 4,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "SITAR"
+      },
+      {
+        "num": 24,
+        "text": "Slang for a hundred-dollar bill",
+        "row": 4,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "CNOTE"
+      },
+      {
+        "num": 28,
+        "text": "Sound of contemplative doubt",
+        "row": 5,
+        "col": 6,
+        "len": 3,
+        "dir": "down",
+        "answer": "HMM"
+      },
+      {
+        "num": 30,
+        "text": "Campaign with a dungeon master, briefly",
+        "row": 5,
+        "col": 11,
+        "len": 3,
+        "dir": "down",
+        "answer": "DND"
+      },
+      {
+        "num": 33,
+        "text": "Trendy and fashionable",
+        "row": 6,
+        "col": 7,
+        "len": 3,
+        "dir": "down",
+        "answer": "HIP"
+      },
+      {
+        "num": 35,
+        "text": "Reasons for taking sick days",
+        "row": 6,
+        "col": 12,
+        "len": 9,
+        "dir": "down",
+        "answer": "ILLNESSES"
+      },
+      {
+        "num": 36,
+        "text": "Virginia senator Tim on the 2016 ticket",
+        "row": 6,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "KAINE"
+      },
+      {
+        "num": 37,
+        "text": "Carrie's furniture maker ex on \"SATC\"",
+        "row": 6,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "AIDAN"
+      },
+      {
+        "num": 39,
+        "text": "Nonbinary French pronoun",
+        "row": 7,
+        "col": 3,
+        "len": 3,
+        "dir": "down",
+        "answer": "IEL"
+      },
+      {
+        "num": 40,
+        "text": "Emo band inspiration",
+        "row": 7,
+        "col": 4,
+        "len": 5,
+        "dir": "down",
+        "answer": "ANGST"
+      },
+      {
+        "num": 42,
+        "text": "Trainer who finally caught 'em all in 2022",
+        "row": 7,
+        "col": 8,
+        "len": 3,
+        "dir": "down",
+        "answer": "ASH"
+      },
+      {
+        "num": 45,
+        "text": "Routine skin pricks for healthcare workers",
+        "row": 8,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "TBTESTS"
+      },
+      {
+        "num": 47,
+        "text": "Recipe directive like \"salt as you wish\"",
+        "row": 8,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "TOTASTE"
+      },
+      {
+        "num": 50,
+        "text": "So far, or as yet",
+        "row": 9,
+        "col": 6,
+        "len": 6,
+        "dir": "down",
+        "answer": "TODATE"
+      },
+      {
+        "num": 52,
+        "text": "Fashion designer Anna",
+        "row": 9,
+        "col": 10,
+        "len": 3,
+        "dir": "down",
+        "answer": "SUI"
+      },
+      {
+        "num": 53,
+        "text": "Sorkin who voiced the original Harley Quinn",
+        "row": 9,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "ARLEEN"
+      },
+      {
+        "num": 54,
+        "text": "Groan upon realizing \"Shrek\" debuted in 2001",
+        "row": 10,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "IMOLD"
+      },
+      {
+        "num": 55,
+        "text": "Peninsula between the Gulfs of Suez and Aqaba",
+        "row": 10,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "SINAI"
+      },
+      {
+        "num": 56,
+        "text": "Unable to sit still",
+        "row": 10,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "ANTSY"
+      },
+      {
+        "num": 58,
+        "text": "\"How ___\" (classic rom-com backstory setup)",
+        "row": 10,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "WEMET"
+      },
+      {
+        "num": 61,
+        "text": "Eye layer that includes the iris",
+        "row": 11,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "UVEA"
+      },
+      {
+        "num": 62,
+        "text": "Rear end, playfully",
+        "row": 11,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "TUSH"
+      },
+      {
+        "num": 66,
+        "text": "Melmac sitcom alien with a taste for cats",
+        "row": 12,
+        "col": 13,
+        "len": 3,
+        "dir": "down",
+        "answer": "ALF"
+      },
+      {
+        "num": 67,
+        "text": "Seattle-to-San Diego compass heading: Abbr.",
+        "row": 12,
+        "col": 14,
+        "len": 3,
+        "dir": "down",
+        "answer": "SSW"
+      }
+    ]
+  }
+}

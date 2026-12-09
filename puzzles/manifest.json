@@ -219,5 +219,18 @@
       "cols": 15
     },
     "path": "puzzles/standard/standard-2026-12-20.json"
+  },
+  {
+    "id": "standard-2026-12-21",
+    "title": "Clockwork",
+    "author": "Crossword Duo",
+    "date": "2026-12-21",
+    "type": "standard",
+    "difficulty": "Medium",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/standard-2026-12-21.json"
   }
 ]
