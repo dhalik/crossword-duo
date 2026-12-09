@@ -1,0 +1,132 @@
+{
+  "id": "mini-flower-power",
+  "title": "Flower Power (Mini 5x5)",
+  "type": "mini",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "A",
+      "P",
+      "P",
+      "."
+    ],
+    [
+      "A",
+      "D",
+      "E",
+      "L",
+      "E"
+    ],
+    [
+      "L",
+      "O",
+      "T",
+      "U",
+      "S"
+    ],
+    [
+      "T",
+      "R",
+      "A",
+      "C",
+      "T"
+    ],
+    [
+      ".",
+      "E",
+      "L",
+      "K",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "APP",
+        "text": "Smartphone download"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "ADELE",
+        "text": "'Rolling in the Deep' singer"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "LOTUS",
+        "text": "Sacred water lily"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "TRACT",
+        "text": "Parcel of land"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ELK",
+        "text": "Large antlered beast"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "ALT",
+        "text": "Keyboard shortcut key"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "ADORE",
+        "text": "Love deeply"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "PETAL",
+        "text": "Flower part"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "PLUCK",
+        "text": "Courage or pull a guitar string"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "EST",
+        "text": "Winter clock setting in NYC"
+      }
+    ]
+  }
+}

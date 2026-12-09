@@ -1,0 +1,878 @@
+{
+  "title": "Great Abs!",
+  "author": "Richard Strong Bowen",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      9
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      9
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "They're on the staff",
+        "row": 0,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "CLEFS"
+      },
+      {
+        "num": 6,
+        "text": "\"Old Deuteronomy\" musical",
+        "row": 0,
+        "col": 6,
+        "len": 4,
+        "dir": "across",
+        "answer": "CATS"
+      },
+      {
+        "num": 10,
+        "text": "Makes a mistake, say.",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ERRS"
+      },
+      {
+        "num": 14,
+        "text": "Home of a Philly footballer?",
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "EYRIE"
+      },
+      {
+        "num": 15,
+        "text": "Reed instrument",
+        "row": 1,
+        "col": 6,
+        "len": 4,
+        "dir": "across",
+        "answer": "OBOE"
+      },
+      {
+        "num": 16,
+        "text": "Clarification result",
+        "row": 1,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "GHEE"
+      },
+      {
+        "num": 17,
+        "text": "Annoyed",
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "IRATE"
+      },
+      {
+        "num": 18,
+        "text": "It's on the staff",
+        "row": 2,
+        "col": 6,
+        "len": 4,
+        "dir": "across",
+        "answer": "NOTE"
+      },
+      {
+        "num": 19,
+        "text": "Prom attire",
+        "row": 2,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "GOWN"
+      },
+      {
+        "num": 20,
+        "text": "Yogurt drink",
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "LASSI"
+      },
+      {
+        "num": 21,
+        "text": "Puerto Rican oatmeal drink",
+        "row": 3,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "AVENA"
+      },
+      {
+        "num": 23,
+        "text": "Find a remainder",
+        "row": 3,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "MOD"
+      },
+      {
+        "num": 24,
+        "text": "\"Got it _____\" : \"Good guess!\"",
+        "row": 4,
+        "col": 3,
+        "len": 5,
+        "dir": "across",
+        "answer": "INONE"
+      },
+      {
+        "num": 26,
+        "text": "Word with crossing",
+        "row": 4,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ZEBRA"
+      },
+      {
+        "num": 28,
+        "text": "Banjoesque",
+        "row": 5,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "TWANGY"
+      },
+      {
+        "num": 31,
+        "text": "Yogurt sauce",
+        "row": 5,
+        "col": 7,
+        "len": 8,
+        "dir": "across",
+        "answer": "TZATZIKI"
+      },
+      {
+        "num": 34,
+        "text": "Unagi",
+        "row": 6,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "EEL"
+      },
+      {
+        "num": 35,
+        "text": "Texas beer town",
+        "row": 6,
+        "col": 6,
+        "len": 6,
+        "dir": "across",
+        "answer": "SHINER"
+      },
+      {
+        "num": 36,
+        "text": "How early life formed",
+        "row": 7,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "ABIOGENETICALLY"
+      },
+      {
+        "num": 43,
+        "text": "Doesn't stop",
+        "row": 8,
+        "col": 3,
+        "len": 6,
+        "dir": "across",
+        "answer": "ALLOWS"
+      },
+      {
+        "num": 44,
+        "text": "Something made of (38-Down), maybe",
+        "row": 8,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "EYE"
+      },
+      {
+        "num": 45,
+        "text": "Aversion",
+        "row": 9,
+        "col": 0,
+        "len": 8,
+        "dir": "across",
+        "answer": "DISTASTE"
+      },
+      {
+        "num": 48,
+        "text": "Lets off",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "ABATES"
+      },
+      {
+        "num": 51,
+        "text": "Collect, as capital",
+        "row": 10,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "AMASS"
+      },
+      {
+        "num": 52,
+        "text": "Number one dad??",
+        "row": 10,
+        "col": 7,
+        "len": 5,
+        "dir": "across",
+        "answer": "ABBOT"
+      },
+      {
+        "num": 54,
+        "text": "Julius or Ethel, e.g.",
+        "row": 11,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "SPY"
+      },
+      {
+        "num": 55,
+        "text": "Man (?) pulled by (45-Down)",
+        "row": 11,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "SANTA"
+      },
+      {
+        "num": 58,
+        "text": "Versatile",
+        "row": 11,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "DOALL"
+      },
+      {
+        "num": 62,
+        "text": "\"____ risen!\"",
+        "row": 12,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "HEIS"
+      },
+      {
+        "num": 64,
+        "text": "Physicist famous for his atomic model",
+        "row": 12,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "BOHR"
+      },
+      {
+        "num": 65,
+        "text": "Costly counter contents",
+        "row": 12,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "INLAY"
+      },
+      {
+        "num": 66,
+        "text": "\"The Simpsons\" teacher",
+        "row": 13,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "EDNA"
+      },
+      {
+        "num": 67,
+        "text": "Doubled word in Taylor Swift's anti-reconciliation anthem",
+        "row": 13,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "EVER"
+      },
+      {
+        "num": 68,
+        "text": "\"Stop\", to a lawyer",
+        "row": 13,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "CEASE"
+      },
+      {
+        "num": 69,
+        "text": "The rules, to a Pvt.",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "REGS"
+      },
+      {
+        "num": 70,
+        "text": "Truth partner",
+        "row": 14,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "DARE"
+      },
+      {
+        "num": 71,
+        "text": "Curves",
+        "row": 14,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ESSES"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Round up, to a software eng.",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "CEIL"
+      },
+      {
+        "num": 2,
+        "text": "Draco neighbor",
+        "row": 0,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "LYRA"
+      },
+      {
+        "num": 3,
+        "text": "Ages",
+        "row": 0,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "ERAS"
+      },
+      {
+        "num": 4,
+        "text": "Is popular",
+        "row": 0,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "FITSIN"
+      },
+      {
+        "num": 5,
+        "text": "It's believing",
+        "row": 0,
+        "col": 4,
+        "len": 6,
+        "dir": "down",
+        "answer": "SEEING"
+      },
+      {
+        "num": 6,
+        "text": "Redheaded funnyman",
+        "row": 0,
+        "col": 6,
+        "len": 5,
+        "dir": "down",
+        "answer": "CONAN"
+      },
+      {
+        "num": 7,
+        "text": "Well, as a pilot?",
+        "row": 0,
+        "col": 7,
+        "len": 15,
+        "dir": "down",
+        "answer": "ABOVETHEWEATHER"
+      },
+      {
+        "num": 8,
+        "text": "NPR fan's bag",
+        "row": 0,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "TOTE"
+      },
+      {
+        "num": 9,
+        "text": "Observed",
+        "row": 0,
+        "col": 9,
+        "len": 4,
+        "dir": "down",
+        "answer": "SEEN"
+      },
+      {
+        "num": 10,
+        "text": "Encourage (with \"on\")",
+        "row": 0,
+        "col": 11,
+        "len": 3,
+        "dir": "down",
+        "answer": "EGG"
+      },
+      {
+        "num": 11,
+        "text": "Some quadilaterals",
+        "row": 0,
+        "col": 12,
+        "len": 6,
+        "dir": "down",
+        "answer": "RHOMBI"
+      },
+      {
+        "num": 12,
+        "text": "Do again",
+        "row": 0,
+        "col": 13,
+        "len": 6,
+        "dir": "down",
+        "answer": "REWORK"
+      },
+      {
+        "num": 13,
+        "text": "Japanese city",
+        "row": 0,
+        "col": 14,
+        "len": 6,
+        "dir": "down",
+        "answer": "SENDAI"
+      },
+      {
+        "num": 22,
+        "text": "Ancient Mexico City inhabitant",
+        "row": 3,
+        "col": 10,
+        "len": 5,
+        "dir": "down",
+        "answer": "AZTEC"
+      },
+      {
+        "num": 25,
+        "text": "\"Hey!\"",
+        "row": 4,
+        "col": 5,
+        "len": 2,
+        "dir": "down",
+        "answer": "OY"
+      },
+      {
+        "num": 27,
+        "text": "Journalist Klein",
+        "row": 4,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "EZRA"
+      },
+      {
+        "num": 28,
+        "text": "Latte variety",
+        "row": 5,
+        "col": 0,
+        "len": 3,
+        "dir": "down",
+        "answer": "TEA"
+      },
+      {
+        "num": 29,
+        "text": "Berners-Lee invention",
+        "row": 5,
+        "col": 1,
+        "len": 3,
+        "dir": "down",
+        "answer": "WEB"
+      },
+      {
+        "num": 30,
+        "text": "Boxer Laila",
+        "row": 5,
+        "col": 2,
+        "len": 3,
+        "dir": "down",
+        "answer": "ALI"
+      },
+      {
+        "num": 32,
+        "text": "Teenaged diffidence sources",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "ZITS"
+      },
+      {
+        "num": 33,
+        "text": "Feminist icon DiFranco",
+        "row": 5,
+        "col": 9,
+        "len": 3,
+        "dir": "down",
+        "answer": "ANI"
+      },
+      {
+        "num": 35,
+        "text": "Nasal stuff",
+        "row": 6,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "SNOT"
+      },
+      {
+        "num": 37,
+        "text": "Stable staple",
+        "row": 7,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "OATS"
+      },
+      {
+        "num": 38,
+        "text": "Material for a (44-Across), maybe",
+        "row": 7,
+        "col": 4,
+        "len": 5,
+        "dir": "down",
+        "answer": "GLASS"
+      },
+      {
+        "num": 39,
+        "text": "They follow kays",
+        "row": 7,
+        "col": 5,
+        "len": 3,
+        "dir": "down",
+        "answer": "ELS"
+      },
+      {
+        "num": 40,
+        "text": "An ignored play, in table tennis",
+        "row": 7,
+        "col": 12,
+        "len": 3,
+        "dir": "down",
+        "answer": "LET"
+      },
+      {
+        "num": 41,
+        "text": "It's basic",
+        "row": 7,
+        "col": 13,
+        "len": 3,
+        "dir": "down",
+        "answer": "LYE"
+      },
+      {
+        "num": 42,
+        "text": "British progressive rock band",
+        "row": 7,
+        "col": 14,
+        "len": 3,
+        "dir": "down",
+        "answer": "YES"
+      },
+      {
+        "num": 45,
+        "text": "Cupid's colleague",
+        "row": 9,
+        "col": 0,
+        "len": 6,
+        "dir": "down",
+        "answer": "DASHER"
+      },
+      {
+        "num": 46,
+        "text": "Get in the way",
+        "row": 9,
+        "col": 1,
+        "len": 6,
+        "dir": "down",
+        "answer": "IMPEDE"
+      },
+      {
+        "num": 47,
+        "text": "Adage",
+        "row": 9,
+        "col": 2,
+        "len": 6,
+        "dir": "down",
+        "answer": "SAYING"
+      },
+      {
+        "num": 48,
+        "text": "This puzzle's thematic prefix",
+        "row": 9,
+        "col": 9,
+        "len": 2,
+        "dir": "down",
+        "answer": "AB"
+      },
+      {
+        "num": 49,
+        "text": "It's ripped, sometimes",
+        "row": 9,
+        "col": 10,
+        "len": 6,
+        "dir": "down",
+        "answer": "BODICE"
+      },
+      {
+        "num": 50,
+        "text": "Makes up for",
+        "row": 9,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "ATONES"
+      },
+      {
+        "num": 53,
+        "text": "Rail",
+        "row": 10,
+        "col": 8,
+        "len": 5,
+        "dir": "down",
+        "answer": "BARRE"
+      },
+      {
+        "num": 56,
+        "text": "\"The time for honest folks to be ____ is in the morning, if I reason right\" (John Godfrey Saxe poem)",
+        "row": 11,
+        "col": 5,
+        "len": 4,
+        "dir": "down",
+        "answer": "ABED"
+      },
+      {
+        "num": 57,
+        "text": "It's just south of Wash.",
+        "row": 11,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "NOVA"
+      },
+      {
+        "num": 59,
+        "text": "Unhappy exclamation",
+        "row": 11,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "ALAS"
+      },
+      {
+        "num": 60,
+        "text": "Be coherent?",
+        "row": 11,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "LASE"
+      },
+      {
+        "num": 61,
+        "text": "More than one (41-Down)",
+        "row": 11,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "LYES"
+      },
+      {
+        "num": 63,
+        "text": "North-Carolina-based analytics software maker",
+        "row": 12,
+        "col": 3,
+        "len": 3,
+        "dir": "down",
+        "answer": "SAS"
+      }
+    ]
+  }
+}

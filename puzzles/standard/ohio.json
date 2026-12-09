@@ -1,0 +1,892 @@
+{
+  "title": "Ohio",
+  "author": "Rob Sale and Richard Strong Bowen",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      9
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      9
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Contempt",
+        "row": 0,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "SCORN"
+      },
+      {
+        "num": 6,
+        "text": "Cajun cooking powder",
+        "row": 0,
+        "col": 6,
+        "len": 4,
+        "dir": "across",
+        "answer": "FILE"
+      },
+      {
+        "num": 10,
+        "text": "New Zealand mountains, with \"southern\"",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ALPS"
+      },
+      {
+        "num": 14,
+        "text": "\"I do not think I ought to listen to you / Yet, mercy should _____ our stern resentment...\" -- Pirates of Penzance",
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "ALLOY"
+      },
+      {
+        "num": 15,
+        "text": "Tips, often.",
+        "row": 1,
+        "col": 6,
+        "len": 4,
+        "dir": "across",
+        "answer": "ONES"
+      },
+      {
+        "num": 16,
+        "text": "The Big Easy, briefly",
+        "row": 1,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "NOLA"
+      },
+      {
+        "num": 17,
+        "text": "How to arrive in Ohio via Greyhound?",
+        "row": 2,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "COLUMBUSSTATION"
+      },
+      {
+        "num": 20,
+        "text": "Not a hen?",
+        "row": 3,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "STAG"
+      },
+      {
+        "num": 21,
+        "text": "Left of space",
+        "row": 3,
+        "col": 5,
+        "len": 3,
+        "dir": "across",
+        "answer": "ALT"
+      },
+      {
+        "num": 22,
+        "text": "Lets",
+        "row": 3,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "RENTS"
+      },
+      {
+        "num": 23,
+        "text": "Baltimorean term of endearment",
+        "row": 4,
+        "col": 3,
+        "len": 3,
+        "dir": "across",
+        "answer": "HON"
+      },
+      {
+        "num": 25,
+        "text": "Couple?",
+        "row": 4,
+        "col": 7,
+        "len": 4,
+        "dir": "across",
+        "answer": "ITEM"
+      },
+      {
+        "num": 28,
+        "text": "Deprive",
+        "row": 5,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "STARVE"
+      },
+      {
+        "num": 31,
+        "text": "TV display type (with O- or Q-)",
+        "row": 5,
+        "col": 7,
+        "len": 3,
+        "dir": "across",
+        "answer": "LED"
+      },
+      {
+        "num": 32,
+        "text": "Word with 'hard' or 'mountain'",
+        "row": 5,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "PASS"
+      },
+      {
+        "num": 36,
+        "text": "Comedian Lang",
+        "row": 6,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "ARTIE"
+      },
+      {
+        "num": 37,
+        "text": "Brotherhood for RZA and GZA",
+        "row": 6,
+        "col": 6,
+        "len": 4,
+        "dir": "across",
+        "answer": "CLAN"
+      },
+      {
+        "num": 38,
+        "text": "Sub soprano",
+        "row": 6,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ALTO"
+      },
+      {
+        "num": 39,
+        "text": "Sinatra wife Ava",
+        "row": 7,
+        "col": 0,
+        "len": 7,
+        "dir": "across",
+        "answer": "GARDNER"
+      },
+      {
+        "num": 41,
+        "text": "More emotional",
+        "row": 7,
+        "col": 8,
+        "len": 7,
+        "dir": "across",
+        "answer": "SAPPIER"
+      },
+      {
+        "num": 43,
+        "text": "Girl friend of Pierre",
+        "row": 8,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "AMIE"
+      },
+      {
+        "num": 44,
+        "text": "Dirty Jobs host Mike",
+        "row": 8,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "ROWE"
+      },
+      {
+        "num": 46,
+        "text": "Pillage",
+        "row": 8,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "REAVE"
+      },
+      {
+        "num": 47,
+        "text": "Box",
+        "row": 9,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "SPAR"
+      },
+      {
+        "num": 48,
+        "text": "Kinda?",
+        "row": 9,
+        "col": 5,
+        "len": 3,
+        "dir": "across",
+        "answer": "ISH"
+      },
+      {
+        "num": 49,
+        "text": "Amuse-Bouche, e.g.",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "MORSEL"
+      },
+      {
+        "num": 50,
+        "text": "Arizona city",
+        "row": 10,
+        "col": 4,
+        "len": 4,
+        "dir": "across",
+        "answer": "MESA"
+      },
+      {
+        "num": 51,
+        "text": "Not rarely",
+        "row": 10,
+        "col": 9,
+        "len": 3,
+        "dir": "across",
+        "answer": "OFT"
+      },
+      {
+        "num": 52,
+        "text": "That which leaves you breathless?",
+        "row": 11,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "APNEA"
+      },
+      {
+        "num": 56,
+        "text": "Zodiac Killer Cruz",
+        "row": 11,
+        "col": 7,
+        "len": 3,
+        "dir": "across",
+        "answer": "TED"
+      },
+      {
+        "num": 58,
+        "text": "Actress Fischer",
+        "row": 11,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ISLA"
+      },
+      {
+        "num": 62,
+        "text": "How to arrive in Ohio via helicopter?",
+        "row": 12,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "CLEVELANDINGPAD"
+      },
+      {
+        "num": 66,
+        "text": "5-Down, in English",
+        "row": 13,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "NAME"
+      },
+      {
+        "num": 67,
+        "text": "\"I am ___! I am aghast!\" - Les Miserables lyric",
+        "row": 13,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "AGOG"
+      },
+      {
+        "num": 68,
+        "text": "Windbreaker?",
+        "row": 13,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "BEANO"
+      },
+      {
+        "num": 69,
+        "text": "Crossword-puzzle-author's favorite school",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ETON"
+      },
+      {
+        "num": 70,
+        "text": "Wet",
+        "row": 14,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "DEWY"
+      },
+      {
+        "num": 71,
+        "text": "They're behind the British",
+        "row": 14,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ARSES"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "They end in culs",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "SACS"
+      },
+      {
+        "num": 2,
+        "text": "Bad thing to have in your 30-Down",
+        "row": 0,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "CLOT"
+      },
+      {
+        "num": 3,
+        "text": "Saucepan, in Sevilla",
+        "row": 0,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "OLLA"
+      },
+      {
+        "num": 4,
+        "text": "Roosevelt, e.g.",
+        "row": 0,
+        "col": 3,
+        "len": 10,
+        "dir": "down",
+        "answer": "ROUGHRIDER"
+      },
+      {
+        "num": 5,
+        "text": "Suffix with homo- or patro-",
+        "row": 0,
+        "col": 4,
+        "len": 3,
+        "dir": "down",
+        "answer": "NYM"
+      },
+      {
+        "num": 6,
+        "text": "Un-fair?",
+        "row": 0,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "FOUL"
+      },
+      {
+        "num": 7,
+        "text": "Imbue",
+        "row": 0,
+        "col": 7,
+        "len": 7,
+        "dir": "down",
+        "answer": "INSTILL"
+      },
+      {
+        "num": 8,
+        "text": "Guitarmaker Paul",
+        "row": 0,
+        "col": 8,
+        "len": 3,
+        "dir": "down",
+        "answer": "LES"
+      },
+      {
+        "num": 9,
+        "text": "Id follower",
+        "row": 0,
+        "col": 9,
+        "len": 3,
+        "dir": "down",
+        "answer": "EST"
+      },
+      {
+        "num": 10,
+        "text": "It could be pennies",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "ANTE"
+      },
+      {
+        "num": 11,
+        "text": "That which is girded",
+        "row": 0,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "LOIN"
+      },
+      {
+        "num": 12,
+        "text": "Graph",
+        "row": 0,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "PLOT"
+      },
+      {
+        "num": 13,
+        "text": "As Hillary Clinton is with the presidency",
+        "row": 0,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "SANS"
+      },
+      {
+        "num": 18,
+        "text": "Nemesis",
+        "row": 2,
+        "col": 5,
+        "len": 4,
+        "dir": "down",
+        "answer": "BANE"
+      },
+      {
+        "num": 19,
+        "text": "Humerus site",
+        "row": 2,
+        "col": 10,
+        "len": 3,
+        "dir": "down",
+        "answer": "ARM"
+      },
+      {
+        "num": 24,
+        "text": "Dutch ones are often cast iron",
+        "row": 4,
+        "col": 4,
+        "len": 4,
+        "dir": "down",
+        "answer": "OVEN"
+      },
+      {
+        "num": 26,
+        "text": "Set up, as hair",
+        "row": 4,
+        "col": 8,
+        "len": 5,
+        "dir": "down",
+        "answer": "TEASE"
+      },
+      {
+        "num": 27,
+        "text": "Simpsons Teacher Krabappel",
+        "row": 4,
+        "col": 9,
+        "len": 4,
+        "dir": "down",
+        "answer": "EDNA"
+      },
+      {
+        "num": 28,
+        "text": "Finnish folklore",
+        "row": 5,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "SAGAS"
+      },
+      {
+        "num": 29,
+        "text": "Chaplin's alter ego",
+        "row": 5,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "TRAMP"
+      },
+      {
+        "num": 30,
+        "text": "Chambers",
+        "row": 5,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "ATRIA"
+      },
+      {
+        "num": 32,
+        "text": "Origami predator",
+        "row": 5,
+        "col": 11,
+        "len": 10,
+        "dir": "down",
+        "answer": "PAPERTIGER"
+      },
+      {
+        "num": 33,
+        "text": "Fake 66-Across",
+        "row": 5,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "ALIAS"
+      },
+      {
+        "num": 34,
+        "text": "Holt or Bannon",
+        "row": 5,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "STEVE"
+      },
+      {
+        "num": 35,
+        "text": "\"The Red and the Black\" protagonist Julien",
+        "row": 5,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "SOREL"
+      },
+      {
+        "num": 37,
+        "text": "Anger",
+        "row": 6,
+        "col": 6,
+        "len": 5,
+        "dir": "down",
+        "answer": "CROSS"
+      },
+      {
+        "num": 40,
+        "text": "End of a canal route",
+        "row": 7,
+        "col": 5,
+        "len": 4,
+        "dir": "down",
+        "answer": "ERIE"
+      },
+      {
+        "num": 42,
+        "text": "A Dr. might be one",
+        "row": 7,
+        "col": 10,
+        "len": 4,
+        "dir": "down",
+        "answer": "PROF"
+      },
+      {
+        "num": 45,
+        "text": "\"Your plan?\"",
+        "row": 8,
+        "col": 7,
+        "len": 7,
+        "dir": "down",
+        "answer": "WHATNOW"
+      },
+      {
+        "num": 49,
+        "text": "Indian PM Narendra",
+        "row": 9,
+        "col": 9,
+        "len": 4,
+        "dir": "down",
+        "answer": "MODI"
+      },
+      {
+        "num": 50,
+        "text": "Mac's sister?",
+        "row": 10,
+        "col": 4,
+        "len": 3,
+        "dir": "down",
+        "answer": "MAE"
+      },
+      {
+        "num": 52,
+        "text": "Diffidence spots?",
+        "row": 11,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "ACNE"
+      },
+      {
+        "num": 53,
+        "text": "It may be du jour",
+        "row": 11,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "PLAT"
+      },
+      {
+        "num": 54,
+        "text": "Quarry of Marlin",
+        "row": 11,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "NEMO"
+      },
+      {
+        "num": 55,
+        "text": "What teenagers literally can't",
+        "row": 11,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "EVEN"
+      },
+      {
+        "num": 57,
+        "text": "Icosahedron descriptor",
+        "row": 11,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "EDGY"
+      },
+      {
+        "num": 59,
+        "text": "Relaxation stations",
+        "row": 11,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "SPAS"
+      },
+      {
+        "num": 60,
+        "text": "Lois or Nathan",
+        "row": 11,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "LANE"
+      },
+      {
+        "num": 61,
+        "text": "Hubbubs",
+        "row": 11,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "ADOS"
+      },
+      {
+        "num": 63,
+        "text": "British humor site, with \"bible\"",
+        "row": 12,
+        "col": 5,
+        "len": 3,
+        "dir": "down",
+        "answer": "LAD"
+      },
+      {
+        "num": 64,
+        "text": "Improve, as wine",
+        "row": 12,
+        "col": 6,
+        "len": 3,
+        "dir": "down",
+        "answer": "AGE"
+      },
+      {
+        "num": 65,
+        "text": "San Antonio Spurs org.",
+        "row": 12,
+        "col": 10,
+        "len": 3,
+        "dir": "down",
+        "answer": "NBA"
+      }
+    ]
+  }
+}

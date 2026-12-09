@@ -662,25 +662,30 @@
     };
 
     /* --- GAME STATE --- */
-    let puzzle = NYT_MINI_PUZZLE;
-    let standardPuzzles = [];
+    let puzzleManifest = [];
     let userRole = 'all'; // 'across', 'down', or 'all'
     let currentLetters = [];
     let selectedCell = { r: 0, c: 0 };
     let activeDirection = 'across'; // 'across' or 'down'
 
-    // Fetch bundled 15x15 PUZ collection
-    fetch('./puzzles.json?t=' + Date.now())
+    // Fetch puzzle manifest (lightweight index)
+    fetch('./puzzles/manifest.json?t=' + Date.now())
       .then(res => res.json())
       .then(list => {
-        standardPuzzles = list;
+        puzzleManifest = list;
       })
-      .catch(e => console.log('Loaded without external puzzles:', e));
+      .catch(e => console.log('Loaded without external manifest:', e));
 
-    function pickRandomPuzzle(type) {
-      if (type === 'standard' && standardPuzzles.length > 0) {
-        const idx = Math.floor(Math.random() * standardPuzzles.length);
-        return standardPuzzles[idx];
+    async function pickAndLoadPuzzle(type) {
+      if (puzzleManifest.length > 0) {
+        const matching = puzzleManifest.filter(p => p.type === type);
+        const choice = matching.length > 0 ? matching[Math.floor(Math.random() * matching.length)] : puzzleManifest[0];
+        try {
+          const res = await fetch('./' + choice.path + '?t=' + Date.now());
+          return await res.json();
+        } catch (e) {
+          console.error('Failed to load puzzle file:', e);
+        }
       }
       return NYT_MINI_PUZZLE;
     }
@@ -727,9 +732,10 @@
     }
 
     // Host Game
-    document.getElementById('btn-create-room').onclick = () => {
+    document.getElementById('btn-create-room').onclick = async () => {
       const selectedType = document.getElementById('puzzle-selector').value;
-      puzzle = pickRandomPuzzle(selectedType);
+      statusBadge.textContent = 'Loading puzzle...';
+      puzzle = await pickAndLoadPuzzle(selectedType);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
 
       const roomCode = generateRoomCode();
@@ -785,9 +791,10 @@
     };
 
     // Play Solo
-    document.getElementById('btn-solo-play').onclick = () => {
+    document.getElementById('btn-solo-play').onclick = async () => {
       const selectedType = document.getElementById('puzzle-selector').value;
-      puzzle = pickRandomPuzzle(selectedType);
+      statusBadge.textContent = 'Loading puzzle...';
+      puzzle = await pickAndLoadPuzzle(selectedType);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
       userRole = 'all';
       launchGame('all');

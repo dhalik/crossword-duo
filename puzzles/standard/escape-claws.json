@@ -1,0 +1,914 @@
+{
+  "title": "Escape Claws\n",
+  "author": "Richard Strong Bowen\n",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      10
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Chooses",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "OPTS"
+      },
+      {
+        "num": 5,
+        "text": "With stars?",
+        "row": 0,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "RATED"
+      },
+      {
+        "num": 10,
+        "text": "Santa obstructor",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "FLUE"
+      },
+      {
+        "num": 14,
+        "text": "Kraken home (with \"the\")",
+        "row": 1,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "DEEP"
+      },
+      {
+        "num": 15,
+        "text": "Use the backspace key",
+        "row": 1,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "ERASE"
+      },
+      {
+        "num": 16,
+        "text": "Television show featuring a plane crash",
+        "row": 1,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "LOST"
+      },
+      {
+        "num": 17,
+        "text": "Donald Trump specialty",
+        "row": 2,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "DEAL"
+      },
+      {
+        "num": 18,
+        "text": "Assaults with snowballs",
+        "row": 2,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "PELTS"
+      },
+      {
+        "num": 19,
+        "text": "One for the ____",
+        "row": 2,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "AGES"
+      },
+      {
+        "num": 20,
+        "text": "Urban phenomenon",
+        "row": 3,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "SPRAWL"
+      },
+      {
+        "num": 22,
+        "text": "Variety",
+        "row": 3,
+        "col": 7,
+        "len": 8,
+        "dir": "across",
+        "answer": "CATEGORY"
+      },
+      {
+        "num": 24,
+        "text": "\"That\" partner",
+        "row": 4,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "THIS"
+      },
+      {
+        "num": 26,
+        "text": "Fish containers?",
+        "row": 4,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "TINS"
+      },
+      {
+        "num": 27,
+        "text": "Massage spot",
+        "row": 5,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "SPA"
+      },
+      {
+        "num": 30,
+        "text": "Requirement for many cocktails",
+        "row": 5,
+        "col": 4,
+        "len": 3,
+        "dir": "across",
+        "answer": "ICE"
+      },
+      {
+        "num": 31,
+        "text": "Goal",
+        "row": 5,
+        "col": 8,
+        "len": 3,
+        "dir": "across",
+        "answer": "END"
+      },
+      {
+        "num": 32,
+        "text": "3-letter acid (abbr.)",
+        "row": 5,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "LSD"
+      },
+      {
+        "num": 35,
+        "text": "Ocular obstruction",
+        "row": 6,
+        "col": 0,
+        "len": 8,
+        "dir": "across",
+        "answer": "CATARACT"
+      },
+      {
+        "num": 38,
+        "text": "Famed string player",
+        "row": 6,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "YOYOMA"
+      },
+      {
+        "num": 40,
+        "text": "As sauce is to spaghetti",
+        "row": 7,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ATOP"
+      },
+      {
+        "num": 41,
+        "text": "Delivery method for 32-across, sometimes",
+        "row": 7,
+        "col": 6,
+        "len": 3,
+        "dir": "across",
+        "answer": "TAB"
+      },
+      {
+        "num": 43,
+        "text": "Did well on",
+        "row": 7,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ACED"
+      },
+      {
+        "num": 44,
+        "text": "Less stiff?",
+        "row": 8,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "LIMPER"
+      },
+      {
+        "num": 47,
+        "text": "Medieval launcher",
+        "row": 8,
+        "col": 7,
+        "len": 8,
+        "dir": "across",
+        "answer": "CATAPULT"
+      },
+      {
+        "num": 50,
+        "text": "Mexican beer brand, for short",
+        "row": 9,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "DOS"
+      },
+      {
+        "num": 51,
+        "text": "Word with \"split\" or \"soup\"",
+        "row": 9,
+        "col": 4,
+        "len": 3,
+        "dir": "across",
+        "answer": "PEA"
+      },
+      {
+        "num": 53,
+        "text": "\"Neither\" partner",
+        "row": 9,
+        "col": 8,
+        "len": 3,
+        "dir": "across",
+        "answer": "NOR"
+      },
+      {
+        "num": 54,
+        "text": "___-mo",
+        "row": 9,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "SLO"
+      },
+      {
+        "num": 55,
+        "text": "Is ill",
+        "row": 10,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "AILS"
+      },
+      {
+        "num": 56,
+        "text": "Base word",
+        "row": 10,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "STEM"
+      },
+      {
+        "num": 58,
+        "text": "Manage difficult people, or a clue to 22-Across, 35-Across, and 47-Across",
+        "row": 11,
+        "col": 0,
+        "len": 8,
+        "dir": "across",
+        "answer": "HERDCATS"
+      },
+      {
+        "num": 62,
+        "text": "Rat-tail, e.g.",
+        "row": 11,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "HAIRDO"
+      },
+      {
+        "num": 66,
+        "text": "Devoted",
+        "row": 12,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "AVID"
+      },
+      {
+        "num": 67,
+        "text": "Lying",
+        "row": 12,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "PRONE"
+      },
+      {
+        "num": 69,
+        "text": "\"He\" and \"she\" partner",
+        "row": 12,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "SAID"
+      },
+      {
+        "num": 70,
+        "text": "Six-minute ____",
+        "row": 13,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "MILE"
+      },
+      {
+        "num": 71,
+        "text": "Indian given name",
+        "row": 13,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "SAMIR"
+      },
+      {
+        "num": 72,
+        "text": "It has branches",
+        "row": 13,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "TREE"
+      },
+      {
+        "num": 73,
+        "text": "Snow vehicle",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "SLED"
+      },
+      {
+        "num": 74,
+        "text": "Please",
+        "row": 14,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "ELATE"
+      },
+      {
+        "num": 75,
+        "text": "What a baked egg dish does",
+        "row": 14,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "SETS"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Casino numbers",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "ODDS"
+      },
+      {
+        "num": 2,
+        "text": "Look at, slangily",
+        "row": 0,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "PEEP"
+      },
+      {
+        "num": 3,
+        "text": "Muscle injury, maybe",
+        "row": 0,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "TEAR"
+      },
+      {
+        "num": 4,
+        "text": "What a falling egg will do",
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "dir": "down",
+        "answer": "SPLAT"
+      },
+      {
+        "num": 5,
+        "text": "Not the original",
+        "row": 0,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "REPLICA"
+      },
+      {
+        "num": 6,
+        "text": "\"___ you ready?\"",
+        "row": 0,
+        "col": 6,
+        "len": 3,
+        "dir": "down",
+        "answer": "ARE"
+      },
+      {
+        "num": 7,
+        "text": "Cosmetic powder",
+        "row": 0,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "TALC"
+      },
+      {
+        "num": 8,
+        "text": "Probate court speciality",
+        "row": 0,
+        "col": 8,
+        "len": 6,
+        "dir": "down",
+        "answer": "ESTATE"
+      },
+      {
+        "num": 9,
+        "text": "It's fulfilled",
+        "row": 0,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "DESTINY"
+      },
+      {
+        "num": 10,
+        "text": "Signals, as a ramper",
+        "row": 0,
+        "col": 11,
+        "len": 5,
+        "dir": "down",
+        "answer": "FLAGS"
+      },
+      {
+        "num": 11,
+        "text": "The Starbucks Siren, say",
+        "row": 0,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "LOGO"
+      },
+      {
+        "num": 12,
+        "text": "One who takes 32-Across, e.g.",
+        "row": 0,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "USER"
+      },
+      {
+        "num": 13,
+        "text": "Craft marketplace",
+        "row": 0,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "ETSY"
+      },
+      {
+        "num": 21,
+        "text": "Machine noise",
+        "row": 3,
+        "col": 4,
+        "len": 4,
+        "dir": "down",
+        "answer": "WHIR"
+      },
+      {
+        "num": 23,
+        "text": "Prefix with 'metrium'",
+        "row": 3,
+        "col": 10,
+        "len": 4,
+        "dir": "down",
+        "answer": "ENDO"
+      },
+      {
+        "num": 25,
+        "text": "Fundamentalist Latter-Day Saints, e.g.",
+        "row": 4,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "SECT"
+      },
+      {
+        "num": 27,
+        "text": "Pour hot water on",
+        "row": 5,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "SCALD"
+      },
+      {
+        "num": 28,
+        "text": "Wicker furniture locale",
+        "row": 5,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "PATIO"
+      },
+      {
+        "num": 29,
+        "text": "Indivisible constituents",
+        "row": 5,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "ATOMS"
+      },
+      {
+        "num": 32,
+        "text": "Collection of points",
+        "row": 5,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "LOCUS"
+      },
+      {
+        "num": 33,
+        "text": "Operate the nose",
+        "row": 5,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "SMELL"
+      },
+      {
+        "num": 34,
+        "text": "Father of",
+        "row": 5,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "DADTO"
+      },
+      {
+        "num": 36,
+        "text": "It's a starter on the menu, or it's on the Start menu?",
+        "row": 6,
+        "col": 3,
+        "len": 3,
+        "dir": "down",
+        "answer": "APP"
+      },
+      {
+        "num": 37,
+        "text": "SEA-___ (Puget Sound area airport)",
+        "row": 6,
+        "col": 7,
+        "len": 3,
+        "dir": "down",
+        "answer": "TAC"
+      },
+      {
+        "num": 39,
+        "text": "Speak in a banal way",
+        "row": 6,
+        "col": 11,
+        "len": 3,
+        "dir": "down",
+        "answer": "YAP"
+      },
+      {
+        "num": 42,
+        "text": "Puts the Kibosh on",
+        "row": 7,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "BANS"
+      },
+      {
+        "num": 45,
+        "text": "Gilgamesh, e.g.",
+        "row": 8,
+        "col": 4,
+        "len": 4,
+        "dir": "down",
+        "answer": "EPIC"
+      },
+      {
+        "num": 46,
+        "text": "Get sick again",
+        "row": 8,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "RELAPSE"
+      },
+      {
+        "num": 48,
+        "text": "From here...",
+        "row": 8,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "TOTHERE"
+      },
+      {
+        "num": 49,
+        "text": "A square foot, e.g.",
+        "row": 8,
+        "col": 10,
+        "len": 4,
+        "dir": "down",
+        "answer": "AREA"
+      },
+      {
+        "num": 52,
+        "text": "Projection variety",
+        "row": 9,
+        "col": 6,
+        "len": 6,
+        "dir": "down",
+        "answer": "ASTRAL"
+      },
+      {
+        "num": 55,
+        "text": "Carried the two, maybe",
+        "row": 10,
+        "col": 3,
+        "len": 5,
+        "dir": "down",
+        "answer": "ADDED"
+      },
+      {
+        "num": 57,
+        "text": "Waters an orchid",
+        "row": 10,
+        "col": 11,
+        "len": 5,
+        "dir": "down",
+        "answer": "MISTS"
+      },
+      {
+        "num": 58,
+        "text": "Shortwave enthusiasts",
+        "row": 11,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "HAMS"
+      },
+      {
+        "num": 59,
+        "text": "It's neither heard, seen, or spoken by some",
+        "row": 11,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "EVIL"
+      },
+      {
+        "num": 60,
+        "text": "Arouse (with \"up\")",
+        "row": 11,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "RILE"
+      },
+      {
+        "num": 61,
+        "text": "SF neighborhood",
+        "row": 11,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "SOMA"
+      },
+      {
+        "num": 63,
+        "text": "As a royal flush",
+        "row": 11,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "RARE"
+      },
+      {
+        "num": 64,
+        "text": "____ of worms",
+        "row": 11,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "DIET"
+      },
+      {
+        "num": 65,
+        "text": "Poems that praise",
+        "row": 11,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "ODES"
+      },
+      {
+        "num": 68,
+        "text": "Small complaint",
+        "row": 12,
+        "col": 8,
+        "len": 3,
+        "dir": "down",
+        "answer": "NIT"
+      }
+    ]
+  }
+}

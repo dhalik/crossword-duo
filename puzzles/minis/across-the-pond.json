@@ -1,0 +1,132 @@
+{
+  "id": "mini-across-the-pond",
+  "title": "Across the Pond (Mini 5x5)",
+  "type": "mini",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "C",
+      "A",
+      "M",
+      "."
+    ],
+    [
+      "M",
+      "A",
+      "S",
+      "O",
+      "N"
+    ],
+    [
+      "I",
+      "R",
+      "I",
+      "S",
+      "H"
+    ],
+    [
+      "N",
+      "O",
+      "D",
+      "E",
+      "S"
+    ],
+    [
+      ".",
+      "L",
+      "E",
+      "S",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "CAM",
+        "text": "Rotating engine piece, or video feed briefly"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "MASON",
+        "text": "Bricklayer, or jar with a two-part lid"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "IRISH",
+        "text": "Like Dubliners and shamrocks"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "NODES",
+        "text": "Network intersection points"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "LES",
+        "text": "___ Paul (iconic Gibson electric guitar)"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "MIN",
+        "text": "Sixty secs."
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "CAROL",
+        "text": "Festive holiday song"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "ASIDE",
+        "text": "Whispered remark intended for the audience"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "MOSES",
+        "text": "Biblical leader who parted the Red Sea"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "NHS",
+        "text": "U.K. healthcare system, for short"
+      }
+    ]
+  }
+}

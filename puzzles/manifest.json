@@ -1,0 +1,72 @@
+[
+  {
+    "id": "mini-flower-power",
+    "title": "Flower Power",
+    "type": "mini",
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/flower-power.json"
+  },
+  {
+    "id": "mini-across-the-pond",
+    "title": "Across the Pond",
+    "type": "mini",
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/across-the-pond.json"
+  },
+  {
+    "id": "standard-what-a-show",
+    "title": "What a show!",
+    "type": "standard",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/what-a-show.json"
+  },
+  {
+    "id": "standard-fruit-loops",
+    "title": "Fruit Loops",
+    "type": "standard",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/fruit-loops.json"
+  },
+  {
+    "id": "standard-great-abs",
+    "title": "Great Abs!",
+    "type": "standard",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/great-abs.json"
+  },
+  {
+    "id": "standard-escape-claws",
+    "title": "Escape Claws\n",
+    "type": "standard",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/escape-claws.json"
+  },
+  {
+    "id": "standard-ohio",
+    "title": "Ohio",
+    "type": "standard",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/ohio.json"
+  }
+]

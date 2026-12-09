@@ -1,0 +1,862 @@
+{
+  "title": "Fruit Loops",
+  "author": "Richard Strong Bowen",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      10
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Meter user",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "POET"
+      },
+      {
+        "num": 5,
+        "text": "Close call",
+        "row": 0,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "SCARE"
+      },
+      {
+        "num": 10,
+        "text": "No rush?",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "PASS"
+      },
+      {
+        "num": 14,
+        "text": "Diffidence source",
+        "row": 1,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ACNE"
+      },
+      {
+        "num": 15,
+        "text": "Got more skilled",
+        "row": 1,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "HONED"
+      },
+      {
+        "num": 16,
+        "text": "Pronoun from Madrid",
+        "row": 1,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ELLA"
+      },
+      {
+        "num": 17,
+        "text": "Raise, as unrest",
+        "row": 2,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "STIR"
+      },
+      {
+        "num": 18,
+        "text": "Excuse",
+        "row": 2,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "ALIBI"
+      },
+      {
+        "num": 19,
+        "text": "Grief expression",
+        "row": 2,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ALAS"
+      },
+      {
+        "num": 20,
+        "text": "1939 novel",
+        "row": 3,
+        "col": 2,
+        "len": 13,
+        "dir": "across",
+        "answer": "GRAPESOFWRATH"
+      },
+      {
+        "num": 23,
+        "text": "\"What's the ___?\"",
+        "row": 4,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "DAMAGE"
+      },
+      {
+        "num": 25,
+        "text": "City on the shore of its namesake lake",
+        "row": 4,
+        "col": 7,
+        "len": 4,
+        "dir": "across",
+        "answer": "ERIE"
+      },
+      {
+        "num": 26,
+        "text": "Assent word",
+        "row": 4,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "YEA"
+      },
+      {
+        "num": 27,
+        "text": "With frivolity",
+        "row": 5,
+        "col": 0,
+        "len": 7,
+        "dir": "across",
+        "answer": "INANELY"
+      },
+      {
+        "num": 29,
+        "text": "Have a lack",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "NEED"
+      },
+      {
+        "num": 31,
+        "text": "Pepper e.g. (abbr.)",
+        "row": 6,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "SGT"
+      },
+      {
+        "num": 32,
+        "text": "Thanksgiving side",
+        "row": 6,
+        "col": 5,
+        "len": 3,
+        "dir": "across",
+        "answer": "YAM"
+      },
+      {
+        "num": 34,
+        "text": "Not strikes",
+        "row": 6,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "SPARES"
+      },
+      {
+        "num": 38,
+        "text": "Approach the summit",
+        "row": 7,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "CLIMB"
+      },
+      {
+        "num": 41,
+        "text": "Dog breed",
+        "row": 7,
+        "col": 6,
+        "len": 3,
+        "dir": "across",
+        "answer": "PUG"
+      },
+      {
+        "num": 43,
+        "text": "Fish found near a refinery?",
+        "row": 7,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "SMELT"
+      },
+      {
+        "num": 44,
+        "text": "The \"association\" variant of a popular class of sports",
+        "row": 8,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "SOCCER"
+      },
+      {
+        "num": 46,
+        "text": "Kind of gen.",
+        "row": 8,
+        "col": 7,
+        "len": 3,
+        "dir": "across",
+        "answer": "MAJ"
+      },
+      {
+        "num": 48,
+        "text": "Pool implement",
+        "row": 8,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "CUE"
+      },
+      {
+        "num": 49,
+        "text": "Couple, with \"an\"",
+        "row": 9,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "ITEM"
+      },
+      {
+        "num": 51,
+        "text": "Antigua partner",
+        "row": 9,
+        "col": 8,
+        "len": 7,
+        "dir": "across",
+        "answer": "BARBUDA"
+      },
+      {
+        "num": 54,
+        "text": "Q, e.g. (abbr)",
+        "row": 10,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "AVE"
+      },
+      {
+        "num": 57,
+        "text": "Police act",
+        "row": 10,
+        "col": 4,
+        "len": 4,
+        "dir": "across",
+        "answer": "STOP"
+      },
+      {
+        "num": 59,
+        "text": "Like gossip",
+        "row": 10,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "SHARED"
+      },
+      {
+        "num": 60,
+        "text": "What life may do",
+        "row": 11,
+        "col": 0,
+        "len": 13,
+        "dir": "across",
+        "answer": "GIVEYOULEMONS"
+      },
+      {
+        "num": 63,
+        "text": "Square meter, e.g.",
+        "row": 12,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "AREA"
+      },
+      {
+        "num": 64,
+        "text": "9-month homes?",
+        "row": 12,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "UTERI"
+      },
+      {
+        "num": 65,
+        "text": "Open",
+        "row": 12,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "AIRY"
+      },
+      {
+        "num": 68,
+        "text": "Some shoes",
+        "row": 13,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "VANS"
+      },
+      {
+        "num": 69,
+        "text": "Word with \"paper\" or \"smoke\"",
+        "row": 13,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "CHAIN"
+      },
+      {
+        "num": 70,
+        "text": "E or G, e.g.",
+        "row": 13,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "NOTE"
+      },
+      {
+        "num": 71,
+        "text": "'If' partner",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ELSE"
+      },
+      {
+        "num": 72,
+        "text": "Frankfurt state",
+        "row": 14,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "HESSE"
+      },
+      {
+        "num": 73,
+        "text": "Once again",
+        "row": 14,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ANEW"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Step, to a Parisian",
+        "row": 0,
+        "col": 0,
+        "len": 3,
+        "dir": "down",
+        "answer": "PAS"
+      },
+      {
+        "num": 2,
+        "text": "One of the Scorpio months (abbr.)",
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "dir": "down",
+        "answer": "OCT"
+      },
+      {
+        "num": 3,
+        "text": "Like a double agent",
+        "row": 0,
+        "col": 2,
+        "len": 9,
+        "dir": "down",
+        "answer": "ENIGMATIC"
+      },
+      {
+        "num": 4,
+        "text": "Sarah Kerrigan, e.g.",
+        "row": 0,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "TERRAN"
+      },
+      {
+        "num": 5,
+        "text": "Attractive",
+        "row": 0,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "SHAPELY"
+      },
+      {
+        "num": 6,
+        "text": "Brassica",
+        "row": 0,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "COLE"
+      },
+      {
+        "num": 7,
+        "text": "Word to follow 'Star'",
+        "row": 0,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "ANISE"
+      },
+      {
+        "num": 8,
+        "text": "Like Jesus",
+        "row": 0,
+        "col": 8,
+        "len": 6,
+        "dir": "down",
+        "answer": "REBORN"
+      },
+      {
+        "num": 9,
+        "text": "Makes smarter",
+        "row": 0,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "EDIFIES"
+      },
+      {
+        "num": 10,
+        "text": "Partridge snack?",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "PEAR"
+      },
+      {
+        "num": 11,
+        "text": "Make less, as worries",
+        "row": 0,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "ALLAY"
+      },
+      {
+        "num": 12,
+        "text": "\"Dear Prudence\" home",
+        "row": 0,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "SLATE"
+      },
+      {
+        "num": 13,
+        "text": "Former White House resident",
+        "row": 0,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "SASHA"
+      },
+      {
+        "num": 21,
+        "text": "Historical period",
+        "row": 3,
+        "col": 4,
+        "len": 3,
+        "dir": "down",
+        "answer": "AGE"
+      },
+      {
+        "num": 22,
+        "text": "Sobs",
+        "row": 3,
+        "col": 10,
+        "len": 5,
+        "dir": "down",
+        "answer": "WEEPS"
+      },
+      {
+        "num": 23,
+        "text": "Some golfers' equipment",
+        "row": 4,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "DISCS"
+      },
+      {
+        "num": 24,
+        "text": "Londoner, maybe",
+        "row": 4,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "ANGLO"
+      },
+      {
+        "num": 28,
+        "text": "Bark variety",
+        "row": 5,
+        "col": 6,
+        "len": 3,
+        "dir": "down",
+        "answer": "YAP"
+      },
+      {
+        "num": 30,
+        "text": "Mosul ___",
+        "row": 5,
+        "col": 11,
+        "len": 3,
+        "dir": "down",
+        "answer": "DAM"
+      },
+      {
+        "num": 33,
+        "text": "Quiet",
+        "row": 6,
+        "col": 7,
+        "len": 3,
+        "dir": "down",
+        "answer": "MUM"
+      },
+      {
+        "num": 35,
+        "text": "Technique employed by this clue",
+        "row": 6,
+        "col": 12,
+        "len": 9,
+        "dir": "down",
+        "answer": "RECURSION"
+      },
+      {
+        "num": 36,
+        "text": "What a person on the lam must do",
+        "row": 6,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "ELUDE"
+      },
+      {
+        "num": 37,
+        "text": "Replacement's role",
+        "row": 6,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "STEAD"
+      },
+      {
+        "num": 39,
+        "text": "Bell killer",
+        "row": 7,
+        "col": 3,
+        "len": 3,
+        "dir": "down",
+        "answer": "MCI"
+      },
+      {
+        "num": 40,
+        "text": "Bovine name",
+        "row": 7,
+        "col": 4,
+        "len": 5,
+        "dir": "down",
+        "answer": "BETSY"
+      },
+      {
+        "num": 42,
+        "text": "Chatter annoyingly",
+        "row": 7,
+        "col": 8,
+        "len": 3,
+        "dir": "down",
+        "answer": "GAB"
+      },
+      {
+        "num": 45,
+        "text": "Improve, as a photograph",
+        "row": 8,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "RETOUCH"
+      },
+      {
+        "num": 47,
+        "text": "Grainy princess?",
+        "row": 8,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "JASMINE"
+      },
+      {
+        "num": 50,
+        "text": "Say, silently",
+        "row": 9,
+        "col": 6,
+        "len": 6,
+        "dir": "down",
+        "answer": "MOUTHE"
+      },
+      {
+        "num": 52,
+        "text": "Move a boat, in Sparta?",
+        "row": 9,
+        "col": 10,
+        "len": 3,
+        "dir": "down",
+        "answer": "RHO"
+      },
+      {
+        "num": 53,
+        "text": "Word with \"boat\" or \"republic\"",
+        "row": 9,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "BANANA"
+      },
+      {
+        "num": 54,
+        "text": "Source of bad decisions, indirectly",
+        "row": 10,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "AGAVE"
+      },
+      {
+        "num": 55,
+        "text": "Like a cold",
+        "row": 10,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "VIRAL"
+      },
+      {
+        "num": 56,
+        "text": "___ the score",
+        "row": 10,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "EVENS"
+      },
+      {
+        "num": 58,
+        "text": "Cries, maybe",
+        "row": 10,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "PLEAS"
+      },
+      {
+        "num": 61,
+        "text": "Facility",
+        "row": 11,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "EASE"
+      },
+      {
+        "num": 62,
+        "text": "Discord, in Athens",
+        "row": 11,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "ERIS"
+      },
+      {
+        "num": 66,
+        "text": "66 e.g., (abbr.)",
+        "row": 12,
+        "col": 13,
+        "len": 3,
+        "dir": "down",
+        "answer": "RTE"
+      },
+      {
+        "num": 67,
+        "text": "Letter tree?",
+        "row": 12,
+        "col": 14,
+        "len": 3,
+        "dir": "down",
+        "answer": "YEW"
+      }
+    ]
+  }
+}

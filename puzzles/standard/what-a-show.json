@@ -1,0 +1,860 @@
+{
+  "title": "What a show!",
+  "author": "Richard Strong Bowen",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      14,
+      11
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Oft-reviled official",
+        "row": 0,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "UMP"
+      },
+      {
+        "num": 4,
+        "text": "Mettle metal (among those who wear medals)",
+        "row": 0,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "BRASS"
+      },
+      {
+        "num": 9,
+        "text": "Fault",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "FLAW"
+      },
+      {
+        "num": 13,
+        "text": "Old man's companion, in Hemmingway",
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "SEA"
+      },
+      {
+        "num": 14,
+        "text": "Lover, famously",
+        "row": 1,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "ROMEO"
+      },
+      {
+        "num": 15,
+        "text": "90's footballer Don",
+        "row": 1,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "BEEBE"
+      },
+      {
+        "num": 16,
+        "text": "Word with \"tight\" or \"west\"",
+        "row": 2,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "END"
+      },
+      {
+        "num": 17,
+        "text": "You might bid this",
+        "row": 2,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "ADIEU"
+      },
+      {
+        "num": 18,
+        "text": "Party",
+        "row": 2,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "REVEL"
+      },
+      {
+        "num": 19,
+        "text": "The program at an NFL game?",
+        "row": 3,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "RUSHINGPLAYBILL"
+      },
+      {
+        "num": 22,
+        "text": "Lightbulb manufacturer?",
+        "row": 4,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "IDEA"
+      },
+      {
+        "num": 23,
+        "text": "Cheerleader, with Ben- or Sea-",
+        "row": 4,
+        "col": 9,
+        "len": 3,
+        "dir": "across",
+        "answer": "GAL"
+      },
+      {
+        "num": 24,
+        "text": "Drink invented in DC (with 49-down)",
+        "row": 5,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "RICKEY"
+      },
+      {
+        "num": 27,
+        "text": "Beer brand",
+        "row": 5,
+        "col": 7,
+        "len": 8,
+        "dir": "across",
+        "answer": "HEINEKEN"
+      },
+      {
+        "num": 32,
+        "text": "Seeped",
+        "row": 6,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "OOZED"
+      },
+      {
+        "num": 33,
+        "text": "Began, as a hand",
+        "row": 6,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "DEALT"
+      },
+      {
+        "num": 34,
+        "text": "Keg contents",
+        "row": 6,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "ALE"
+      },
+      {
+        "num": 35,
+        "text": "Singular",
+        "row": 7,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "ONE"
+      },
+      {
+        "num": 36,
+        "text": "Grimace",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "WINCE"
+      },
+      {
+        "num": 37,
+        "text": "CWA pres.",
+        "row": 7,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "FDR"
+      },
+      {
+        "num": 38,
+        "text": "Friend of 'Tac'",
+        "row": 8,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "TIC"
+      },
+      {
+        "num": 39,
+        "text": "Word with \"head\" or \"voice\"",
+        "row": 8,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "COACH"
+      },
+      {
+        "num": 40,
+        "text": "Requested",
+        "row": 8,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ASKED"
+      },
+      {
+        "num": 42,
+        "text": "Work the room",
+        "row": 9,
+        "col": 0,
+        "len": 8,
+        "dir": "across",
+        "answer": "SCHMOOZE"
+      },
+      {
+        "num": 44,
+        "text": "Finishes, in video games",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "CLEARS"
+      },
+      {
+        "num": 45,
+        "text": "What's fair in love and war",
+        "row": 10,
+        "col": 3,
+        "len": 3,
+        "dir": "across",
+        "answer": "ALL"
+      },
+      {
+        "num": 46,
+        "text": "Create, as a phrase",
+        "row": 10,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "COIN"
+      },
+      {
+        "num": 47,
+        "text": "A production venue so good the game is over?",
+        "row": 11,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "WALKOFFBROADWAY"
+      },
+      {
+        "num": 55,
+        "text": "Foreign",
+        "row": 12,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "ALIEN"
+      },
+      {
+        "num": 56,
+        "text": "Is permeable",
+        "row": 12,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "LEAKS"
+      },
+      {
+        "num": 57,
+        "text": "___ and cry",
+        "row": 12,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "HUE"
+      },
+      {
+        "num": 58,
+        "text": "Staple sedan",
+        "row": 13,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "CAMRY"
+      },
+      {
+        "num": 59,
+        "text": "Steeler Burns",
+        "row": 13,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "ARTIE"
+      },
+      {
+        "num": 60,
+        "text": "7th letter",
+        "row": 13,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "ETA"
+      },
+      {
+        "num": 61,
+        "text": "Singles",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ONES"
+      },
+      {
+        "num": 62,
+        "text": "Tackle target boundary",
+        "row": 14,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "KNEES"
+      },
+      {
+        "num": 63,
+        "text": "Internet privacy project",
+        "row": 14,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "TOR"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "One who takes drugs",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "USER"
+      },
+      {
+        "num": 2,
+        "text": "List from which one orders",
+        "row": 0,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "MENU"
+      },
+      {
+        "num": 3,
+        "text": "Football attire",
+        "row": 0,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "PADS"
+      },
+      {
+        "num": 4,
+        "text": "Challah, e.g.",
+        "row": 0,
+        "col": 4,
+        "len": 7,
+        "dir": "down",
+        "answer": "BRAIDED"
+      },
+      {
+        "num": 5,
+        "text": "Comedian Dangerfield",
+        "row": 0,
+        "col": 5,
+        "len": 6,
+        "dir": "down",
+        "answer": "RODNEY"
+      },
+      {
+        "num": 6,
+        "text": "Commodore brand",
+        "row": 0,
+        "col": 6,
+        "len": 5,
+        "dir": "down",
+        "answer": "AMIGA"
+      },
+      {
+        "num": 7,
+        "text": "Ooze",
+        "row": 0,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "SEEP"
+      },
+      {
+        "num": 8,
+        "text": "Pineal gland resident",
+        "row": 0,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "SOUL"
+      },
+      {
+        "num": 9,
+        "text": "Meek",
+        "row": 0,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "FEEBLE"
+      },
+      {
+        "num": 10,
+        "text": "Political flash-in-the-pan Johnston",
+        "row": 0,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "LEVI"
+      },
+      {
+        "num": 11,
+        "text": "Singer Tesfaye (aka The Weekend)",
+        "row": 0,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "ABEL"
+      },
+      {
+        "num": 12,
+        "text": "Word with \"heeled\"",
+        "row": 0,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "WELL"
+      },
+      {
+        "num": 15,
+        "text": "Famous Laker",
+        "row": 1,
+        "col": 10,
+        "len": 6,
+        "dir": "down",
+        "answer": "BRYANT"
+      },
+      {
+        "num": 20,
+        "text": "Football play starter",
+        "row": 3,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "HIKE"
+      },
+      {
+        "num": 21,
+        "text": "Speedy",
+        "row": 3,
+        "col": 9,
+        "len": 5,
+        "dir": "down",
+        "answer": "AGILE"
+      },
+      {
+        "num": 24,
+        "text": "Searches (with \"around\")",
+        "row": 5,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "ROOTS"
+      },
+      {
+        "num": 25,
+        "text": "Column style",
+        "row": 5,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "IONIC"
+      },
+      {
+        "num": 26,
+        "text": "Praguer",
+        "row": 5,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "CZECH"
+      },
+      {
+        "num": 27,
+        "text": "Thus",
+        "row": 5,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "HENCE"
+      },
+      {
+        "num": 28,
+        "text": "Friend of \"every\"",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "EACH"
+      },
+      {
+        "num": 29,
+        "text": "\"Metamorphosis\" author",
+        "row": 5,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "KAFKA"
+      },
+      {
+        "num": 30,
+        "text": "LDS title",
+        "row": 5,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "ELDER"
+      },
+      {
+        "num": 31,
+        "text": "Revenge of the ___ (1984 film)",
+        "row": 5,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "NERDS"
+      },
+      {
+        "num": 33,
+        "text": "MMA fighter Nate",
+        "row": 6,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "DIAZ"
+      },
+      {
+        "num": 36,
+        "text": "\"A Room of One's Own\" author",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "down",
+        "answer": "WOOLF"
+      },
+      {
+        "num": 39,
+        "text": "Ant home",
+        "row": 8,
+        "col": 4,
+        "len": 6,
+        "dir": "down",
+        "answer": "COLONY"
+      },
+      {
+        "num": 40,
+        "text": "Wanted-poster list",
+        "row": 8,
+        "col": 10,
+        "len": 7,
+        "dir": "down",
+        "answer": "ALIASES"
+      },
+      {
+        "num": 41,
+        "text": "Email action",
+        "row": 8,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "SEND"
+      },
+      {
+        "num": 43,
+        "text": "Whiskey brand (with \"mark\")",
+        "row": 9,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "MAKERS"
+      },
+      {
+        "num": 44,
+        "text": "Browser data",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "down",
+        "answer": "COOKIE"
+      },
+      {
+        "num": 46,
+        "text": "Wooden box",
+        "row": 10,
+        "col": 8,
+        "len": 5,
+        "dir": "down",
+        "answer": "CRATE"
+      },
+      {
+        "num": 47,
+        "text": "City between Austin and Dallas",
+        "row": 11,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "WACO"
+      },
+      {
+        "num": 48,
+        "text": "Brazillian footballer",
+        "row": 11,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "ALAN"
+      },
+      {
+        "num": 49,
+        "text": "See 24-across",
+        "row": 11,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "LIME"
+      },
+      {
+        "num": 50,
+        "text": "Wartime danger",
+        "row": 11,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "FLAK"
+      },
+      {
+        "num": 51,
+        "text": "Feeling not felt by (enough) Democrats",
+        "row": 11,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "BERN"
+      },
+      {
+        "num": 52,
+        "text": "Sharpen",
+        "row": 11,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "WHET"
+      },
+      {
+        "num": 53,
+        "text": "Prefix with \"mobile\"",
+        "row": 11,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "AUTO"
+      },
+      {
+        "num": 54,
+        "text": "1066, e.g.",
+        "row": 11,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "YEAR"
+      }
+    ]
+  }
+}
