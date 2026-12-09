@@ -1,5 +1,19 @@
 [
   {
+    "id": "mini-2026-12-09",
+    "title": "Wednesday Mini",
+    "date": "2026-12-09",
+    "type": "mini",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/mini-2026-12-09.json",
+    "author": "Crossword Duo"
+  },
+  {
     "id": "mini-2026-12-12",
     "title": "Saturday Mini",
     "date": "2026-12-12",
@@ -39,20 +53,6 @@
       "cols": 5
     },
     "path": "puzzles/minis/fresh-start.json",
-    "author": "Crossword Duo"
-  },
-  {
-    "id": "mini-2026-12-09",
-    "title": "Wednesday Sprint",
-    "date": "2026-12-09",
-    "type": "mini",
-    "difficulty": "Easy",
-    "rating": 4.8,
-    "size": {
-      "rows": 5,
-      "cols": 5
-    },
-    "path": "puzzles/minis/across-the-pond.json",
     "author": "Crossword Duo"
   },
   {

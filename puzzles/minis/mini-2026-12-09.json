@@ -1,0 +1,146 @@
+{
+  "id": "mini-2026-12-09",
+  "title": "Wednesday Mini",
+  "date": "2026-12-09",
+  "type": "mini",
+  "difficulty": "Easy",
+  "rating": 4.9,
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "W",
+      "A",
+      "S",
+      "."
+    ],
+    [
+      "N",
+      "A",
+      "M",
+      "E",
+      "S"
+    ],
+    [
+      "O",
+      "L",
+      "I",
+      "V",
+      "E"
+    ],
+    [
+      "R",
+      "E",
+      "N",
+      "E",
+      "W"
+    ],
+    [
+      ".",
+      "S",
+      "O",
+      "N",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "WAS",
+        "dir": "across",
+        "text": "Used to exist"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "NAMES",
+        "dir": "across",
+        "text": "Calls the roll"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "OLIVE",
+        "dir": "across",
+        "text": "Martini garnish"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "RENEW",
+        "dir": "across",
+        "text": "Extend a subscription"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "SON",
+        "dir": "across",
+        "text": "Chip off the old block"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "NOR",
+        "dir": "down",
+        "text": "Neither's partner"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "WALES",
+        "dir": "down",
+        "text": "Prince William's principality"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "AMINO",
+        "dir": "down",
+        "text": "Protein building block"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "SEVEN",
+        "dir": "down",
+        "text": "Lucky number in craps"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "SEW",
+        "dir": "down",
+        "text": "Work with a needle"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
