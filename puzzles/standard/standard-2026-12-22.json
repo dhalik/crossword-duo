@@ -1,6 +1,6 @@
 {
   "id": "standard-2026-12-22",
-  "title": "Crossword Duo Standard",
+  "title": "Double Feature",
   "author": "Crossword Duo",
   "date": "2026-12-22",
   "type": "standard",
@@ -12,11 +12,7 @@
   "blackCells": [
     [
       0,
-      3
-    ],
-    [
-      0,
-      9
+      5
     ],
     [
       0,
@@ -24,18 +20,22 @@
     ],
     [
       1,
-      3
+      5
     ],
     [
       1,
-      9
+      10
     ],
     [
-      2,
-      3
+      3,
+      4
     ],
     [
-      2,
+      3,
+      8
+    ],
+    [
+      3,
       9
     ],
     [
@@ -52,11 +52,11 @@
     ],
     [
       4,
-      7
+      6
     ],
     [
       4,
-      8
+      11
     ],
     [
       4,
@@ -75,36 +75,32 @@
       6
     ],
     [
+      5,
+      10
+    ],
+    [
       6,
       5
     ],
     [
       6,
-      11
-    ],
-    [
-      7,
-      3
-    ],
-    [
-      7,
-      4
-    ],
-    [
-      7,
       10
     ],
     [
       7,
-      11
+      7
     ],
     [
       8,
-      3
+      4
     ],
     [
       8,
       9
+    ],
+    [
+      9,
+      4
     ],
     [
       9,
@@ -124,11 +120,11 @@
     ],
     [
       10,
-      6
+      3
     ],
     [
       10,
-      7
+      8
     ],
     [
       10,
@@ -143,20 +139,24 @@
       14
     ],
     [
-      12,
+      11,
       5
     ],
     [
-      12,
-      11
+      11,
+      6
+    ],
+    [
+      11,
+      10
     ],
     [
       13,
-      5
+      4
     ],
     [
       13,
-      11
+      9
     ],
     [
       14,
@@ -164,957 +164,989 @@
     ],
     [
       14,
-      5
-    ],
-    [
-      14,
-      11
+      9
     ]
   ],
   "grid": [
     [
-      "J",
-      "U",
+      "N",
+      "A",
+      "D",
+      "I",
+      "R",
+      ".",
+      "F",
+      "A",
+      "N",
       "G",
       ".",
-      "S",
-      "E",
-      "M",
-      "I",
-      "S",
-      ".",
-      ".",
-      "I",
-      "D",
-      "E",
-      "M"
-    ],
-    [
-      "O",
-      "P",
-      "E",
-      ".",
-      "E",
-      "M",
-      "E",
-      "K",
-      "A",
-      ".",
-      "A",
-      "N",
-      "I",
-      "M",
-      "A"
-    ],
-    [
-      "N",
-      "O",
-      "M",
-      ".",
-      "R",
-      "E",
-      "T",
-      "A",
-      "R",
-      ".",
-      "R",
-      "A",
-      "D",
-      "I",
-      "I"
-    ],
-    [
-      "I",
-      "N",
-      "S",
-      "P",
-      "I",
-      "R",
-      "A",
-      "T",
-      "I",
-      "O",
-      "N",
-      "P",
-      "O",
-      "R",
-      "N"
-    ],
-    [
-      ".",
-      ".",
-      ".",
-      "R",
-      "E",
-      "G",
-      "S",
-      ".",
-      ".",
-      "D",
-      "O",
-      "E",
-      ".",
-      ".",
-      "."
-    ],
-    [
       "L",
+      "E",
       "I",
-      "A",
-      "I",
-      "S",
-      "E",
-      ".",
-      "H",
-      "E",
-      "E",
-      "L",
-      "T",
-      "A",
-      "P",
       "S"
     ],
     [
-      "O",
-      "L",
-      "D",
-      "M",
       "E",
-      ".",
-      "O",
-      "H",
-      "G",
-      "O",
-      "D",
-      ".",
       "R",
-      "U",
-      "E"
-    ],
-    [
-      "G",
-      "O",
-      "D",
-      ".",
-      ".",
-      "G",
-      "R",
-      "O",
       "A",
-      "N",
+      "T",
+      "O",
       ".",
-      ".",
-      "E",
-      "N",
-      "T"
-    ],
-    [
+      "A",
+      "K",
       "I",
       "N",
-      "U",
       ".",
-      "F",
-      "R",
-      "A",
-      "U",
-      "D",
-      ".",
-      "B",
-      "E",
-      "N",
-      "T",
-      "O"
+      "I",
+      "L",
+      "K",
+      "S"
     ],
     [
-      "C",
-      "A",
-      "P",
+      "W",
+      "I",
+      "N",
+      "W",
+      "I",
+      "N",
+      "S",
       "I",
       "T",
+      "U",
       "A",
-      "L",
-      "R",
-      ".",
-      "D",
-      "A",
-      "L",
       "T",
+      "I",
       "O",
       "N"
     ],
     [
-      ".",
-      ".",
-      ".",
-      "A",
-      "R",
-      "I",
-      ".",
-      ".",
-      "A",
-      "I",
-      "L",
+      "B",
+      "E",
       "S",
+      "O",
+      ".",
+      "O",
+      "O",
+      "H",
+      ".",
+      ".",
+      "N",
+      "E",
+      "O",
+      "N",
+      "S"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "N",
+      "O",
+      "D",
+      ".",
+      "I",
+      "T",
+      "T",
+      "Y",
+      ".",
       ".",
       ".",
       "."
     ],
     [
-      "C",
-      "O",
-      "M",
-      "M",
-      "O",
-      "N",
-      "C",
-      "O",
-      "M",
-      "P",
+      "F",
       "L",
-      "A",
-      "I",
-      "N",
-      "T"
-    ],
-    [
-      "A",
-      "M",
-      "I",
-      "N",
       "O",
-      ".",
-      "E",
-      "R",
-      "U",
-      "P",
       "T",
+      "U",
+      "S",
       ".",
-      "D",
-      "O",
+      "T",
+      "E",
+      "H",
+      ".",
+      "A",
+      "P",
+      "S",
       "O"
     ],
     [
+      "E",
+      "I",
+      "G",
+      "H",
+      "T",
+      ".",
+      "Y",
+      "O",
       "R",
       "E",
-      "M",
+      ".",
+      "D",
+      "R",
+      "I",
+      "P"
+    ],
+    [
+      "L",
+      "A",
+      "R",
+      "U",
+      "S",
+      "S",
+      "A",
+      ".",
+      "N",
       "O",
-      "P",
+      "T",
+      "A",
+      "O",
+      "N",
+      "E"
+    ],
+    [
+      "O",
+      "N",
+      "E",
+      "R",
+      ".",
+      "O",
+      "D",
+      "D",
+      "S",
+      ".",
+      "E",
+      "B",
+      "B",
+      "E",
+      "D"
+    ],
+    [
+      "N",
+      "E",
+      "S",
+      "T",
+      ".",
+      "I",
+      "I",
+      "I",
       ".",
       "R",
       "E",
       "S",
       "E",
       "W",
+      "S"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      ".",
+      "U",
+      "R",
+      "G",
+      "E",
       ".",
       "E",
-      "S",
-      "T"
+      "M",
+      "U",
+      ".",
+      ".",
+      "."
     ],
     [
       "A",
-      "N",
+      "R",
+      "I",
+      "S",
       "E",
-      "W",
       ".",
       ".",
+      "T",
+      "I",
+      "L",
+      ".",
+      "R",
+      "I",
+      "A",
+      "A"
+    ],
+    [
+      "F",
+      "I",
+      "F",
+      "T",
+      "Y",
+      "F",
+      "I",
+      "F",
+      "T",
+      "Y",
+      "O",
+      "D",
+      "D",
+      "S",
+      "X"
+    ],
+    [
+      "R",
+      "A",
+      "F",
+      "A",
+      ".",
+      "U",
+      "N",
       "A",
       "S",
-      "T",
-      "R",
-      "O",
       ".",
-      "A",
-      "Y",
+      "P",
+      "U",
+      "L",
+      "S",
       "E"
+    ],
+    [
+      "O",
+      "N",
+      "Y",
+      "X",
+      ".",
+      "R",
+      "U",
+      "D",
+      "Y",
+      ".",
+      "E",
+      "M",
+      "E",
+      "N",
+      "D"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "text": "Moonshine container with an 'XXX'",
+        "text": "Rock bottom",
         "row": 0,
         "col": 0,
-        "len": 3,
-        "dir": "across",
-        "answer": "JUG"
-      },
-      {
-        "num": 4,
-        "text": "Contests right before the championship round",
-        "row": 0,
-        "col": 4,
         "len": 5,
         "dir": "across",
-        "answer": "SEMIS"
+        "answer": "NADIR"
       },
       {
-        "num": 9,
-        "text": "Latin citation meaning 'the same'",
+        "num": 6,
+        "text": "Dracula's pointy trademark",
+        "row": 0,
+        "col": 6,
+        "len": 4,
+        "dir": "across",
+        "answer": "FANG"
+      },
+      {
+        "num": 10,
+        "text": "Fragrant luau souvenirs",
         "row": 0,
         "col": 11,
         "len": 4,
         "dir": "across",
-        "answer": "IDEM"
-      },
-      {
-        "num": 13,
-        "text": "Classic Midwestern 'excuse me!'",
-        "row": 1,
-        "col": 0,
-        "len": 3,
-        "dir": "across",
-        "answer": "OPE"
+        "answer": "LEIS"
       },
       {
         "num": 14,
-        "text": "2005 NBA Rookie of the Year Okafor",
+        "text": "Muse with a lyre",
         "row": 1,
-        "col": 4,
+        "col": 0,
         "len": 5,
         "dir": "across",
-        "answer": "EMEKA"
+        "answer": "ERATO"
       },
       {
         "num": 15,
-        "text": "Jungian inner feminine persona",
+        "text": "Cut from the same cloth",
         "row": 1,
-        "col": 10,
-        "len": 5,
+        "col": 6,
+        "len": 4,
         "dir": "across",
-        "answer": "ANIMA"
+        "answer": "AKIN"
       },
       {
         "num": 16,
-        "text": "Word before 'de plume'",
-        "row": 2,
-        "col": 0,
-        "len": 3,
+        "text": "Sorts or varieties",
+        "row": 1,
+        "col": 11,
+        "len": 4,
         "dir": "across",
-        "answer": "NOM"
+        "answer": "ILKS"
       },
       {
         "num": 17,
-        "text": "Apply fresh blacktop to",
+        "text": "Ideal compromise where everyone profits",
         "row": 2,
-        "col": 4,
-        "len": 5,
-        "dir": "across",
-        "answer": "RETAR"
-      },
-      {
-        "num": 18,
-        "text": "Spoke lengths on a bicycle wheel",
-        "row": 2,
-        "col": 10,
-        "len": 5,
-        "dir": "across",
-        "answer": "RADII"
-      },
-      {
-        "num": 19,
-        "text": "Portrayal of disability purely to uplift abled audiences",
-        "row": 3,
         "col": 0,
         "len": 15,
         "dir": "across",
-        "answer": "INSPIRATIONPORN"
+        "answer": "WINWINSITUATION"
+      },
+      {
+        "num": 20,
+        "text": "Affectionate peck in Puerto Rico",
+        "row": 3,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "BESO"
+      },
+      {
+        "num": 21,
+        "text": "Sound of pure amazement",
+        "row": 3,
+        "col": 5,
+        "len": 3,
+        "dir": "across",
+        "answer": "OOH"
       },
       {
         "num": 22,
-        "text": "Official rules and guidelines, informally",
-        "row": 4,
-        "col": 3,
-        "len": 4,
+        "text": "Highlighter-bright colors",
+        "row": 3,
+        "col": 10,
+        "len": 5,
         "dir": "across",
-        "answer": "REGS"
+        "answer": "NEONS"
       },
       {
         "num": 23,
-        "text": "'A deer, a female deer'",
+        "text": "Silent gesture of agreement",
         "row": 4,
-        "col": 9,
+        "col": 3,
         "len": 3,
         "dir": "across",
-        "answer": "DOE"
+        "answer": "NOD"
       },
       {
-        "num": 24,
-        "text": "Bridge communication between two teams",
+        "num": 25,
+        "text": "Crossword entry (4 letters)",
+        "row": 4,
+        "col": 7,
+        "len": 4,
+        "dir": "across",
+        "answer": "ITTY"
+      },
+      {
+        "num": 28,
+        "text": "Jill Biden's official acronym",
         "row": 5,
         "col": 0,
         "len": 6,
         "dir": "across",
-        "answer": "LIAISE"
+        "answer": "FLOTUS"
       },
       {
-        "num": 27,
-        "text": "Dregs left at the bottom of drinks",
+        "num": 31,
+        "text": "Classic internet typo for \"the\"",
         "row": 5,
         "col": 7,
-        "len": 8,
+        "len": 3,
         "dir": "across",
-        "answer": "HEELTAPS"
+        "answer": "TEH"
       },
       {
         "num": 32,
-        "text": "'That was the ___, I've changed!'",
-        "row": 6,
-        "col": 0,
-        "len": 5,
+        "text": "Lhasa ___ (Tibetan dog breed)",
+        "row": 5,
+        "col": 11,
+        "len": 4,
         "dir": "across",
-        "answer": "OLDME"
-      },
-      {
-        "num": 33,
-        "text": "'Lord help us!'",
-        "row": 6,
-        "col": 6,
-        "len": 5,
-        "dir": "across",
-        "answer": "OHGOD"
-      },
-      {
-        "num": 34,
-        "text": "Deeply regret and wish to undo",
-        "row": 6,
-        "col": 12,
-        "len": 3,
-        "dir": "across",
-        "answer": "RUE"
-      },
-      {
-        "num": 35,
-        "text": "Thor or Zeus, notably",
-        "row": 7,
-        "col": 0,
-        "len": 3,
-        "dir": "across",
-        "answer": "GOD"
+        "answer": "APSO"
       },
       {
         "num": 36,
-        "text": "Classic dad joke reaction",
-        "row": 7,
-        "col": 5,
+        "text": "Bits in a byte, typically",
+        "row": 6,
+        "col": 0,
         "len": 5,
         "dir": "across",
-        "answer": "GROAN"
+        "answer": "EIGHT"
       },
       {
         "num": 37,
-        "text": "Doctor dealing with ears and throats",
-        "row": 7,
-        "col": 12,
-        "len": 3,
+        "text": "Days of knightly legend",
+        "row": 6,
+        "col": 6,
+        "len": 4,
         "dir": "across",
-        "answer": "ENT"
+        "answer": "YORE"
       },
       {
         "num": 38,
-        "text": "Shiba ___ (meme-famous Japanese dog)",
-        "row": 8,
-        "col": 0,
-        "len": 3,
+        "text": "Effortlessly stylish swagger, in slang",
+        "row": 6,
+        "col": 11,
+        "len": 4,
         "dir": "across",
-        "answer": "INU"
+        "answer": "DRIP"
       },
       {
         "num": 39,
-        "text": "Fyre Festival organizer, essentially",
-        "row": 8,
-        "col": 4,
-        "len": 5,
+        "text": "Hall of Fame manager Tony",
+        "row": 7,
+        "col": 0,
+        "len": 7,
         "dir": "across",
-        "answer": "FRAUD"
+        "answer": "LARUSSA"
       },
       {
-        "num": 40,
-        "text": "Compartmentalized Japanese takeout box",
+        "num": 41,
+        "text": "\"Nobody at all!\"",
+        "row": 7,
+        "col": 8,
+        "len": 7,
+        "dir": "across",
+        "answer": "NOTAONE"
+      },
+      {
+        "num": 43,
+        "text": "Singular sensation, in vintage slang",
+        "row": 8,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ONER"
+      },
+      {
+        "num": 44,
+        "text": "Vegas betting line",
+        "row": 8,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "ODDS"
+      },
+      {
+        "num": 46,
+        "text": "Receded like the tide",
         "row": 8,
         "col": 10,
         "len": 5,
         "dir": "across",
-        "answer": "BENTO"
+        "answer": "EBBED"
       },
       {
-        "num": 42,
-        "text": "First character in Romania?",
+        "num": 47,
+        "text": "Avian twig fortress",
         "row": 9,
         "col": 0,
-        "len": 8,
+        "len": 4,
         "dir": "across",
-        "answer": "CAPITALR"
+        "answer": "NEST"
       },
       {
-        "num": 44,
-        "text": "Timothy who played James Bond twice",
+        "num": 48,
+        "text": "Roman numeral for Charles's reign",
+        "row": 9,
+        "col": 5,
+        "len": 3,
+        "dir": "across",
+        "answer": "III"
+      },
+      {
+        "num": 49,
+        "text": "Stitches up again",
         "row": 9,
         "col": 9,
         "len": 6,
         "dir": "across",
-        "answer": "DALTON"
+        "answer": "RESEWS"
       },
       {
-        "num": 45,
-        "text": "Grande on Spotify charts, affectionately",
+        "num": 50,
+        "text": "Sudden impulse to act",
         "row": 10,
-        "col": 3,
-        "len": 3,
-        "dir": "across",
-        "answer": "ARI"
-      },
-      {
-        "num": 46,
-        "text": "Troubles or afflicts physically",
-        "row": 10,
-        "col": 8,
+        "col": 4,
         "len": 4,
         "dir": "across",
-        "answer": "AILS"
+        "answer": "URGE"
       },
       {
-        "num": 47,
-        "text": "'My back hurts,' or 'It's too cold'",
-        "row": 11,
-        "col": 0,
-        "len": 15,
+        "num": 51,
+        "text": "Aussie runner on two legs",
+        "row": 10,
+        "col": 9,
+        "len": 3,
         "dir": "across",
-        "answer": "COMMONCOMPLAINT"
+        "answer": "EMU"
       },
       {
-        "num": 55,
-        "text": "Protein-building acid",
-        "row": 12,
+        "num": 52,
+        "text": "Greet the morning sun",
+        "row": 11,
         "col": 0,
         "len": 5,
         "dir": "across",
-        "answer": "AMINO"
+        "answer": "ARISE"
       },
       {
         "num": 56,
-        "text": "Blow one's top, like Vesuvius",
-        "row": 12,
-        "col": 6,
-        "len": 5,
-        "dir": "across",
-        "answer": "ERUPT"
-      },
-      {
-        "num": 57,
-        "text": "Scooby-___ (mystery-solving Great Dane)",
-        "row": 12,
-        "col": 12,
+        "text": "\"___ Tuesday\" (\"Voices Carry\" band)",
+        "row": 11,
+        "col": 7,
         "len": 3,
         "dir": "across",
-        "answer": "DOO"
+        "answer": "TIL"
       },
       {
         "num": 58,
-        "text": "Clean the kitchen floor a second time",
+        "text": "Gold and platinum record granter",
+        "row": 11,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "RIAA"
+      },
+      {
+        "num": 62,
+        "text": "Coin toss proposition, in an extended cut?",
+        "row": 12,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "FIFTYFIFTYODDSX"
+      },
+      {
+        "num": 66,
+        "text": "Clay-court king Nadal, casually",
         "row": 13,
         "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "RAFA"
+      },
+      {
+        "num": 67,
+        "text": "Some, south of the border",
+        "row": 13,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "UNAS"
+      },
+      {
+        "num": 68,
+        "text": "Lifeline reading at the wrist",
+        "row": 13,
+        "col": 10,
         "len": 5,
         "dir": "across",
-        "answer": "REMOP"
+        "answer": "PULSE"
       },
       {
-        "num": 59,
-        "text": "Mend a torn seam once more",
-        "row": 13,
-        "col": 6,
-        "len": 5,
-        "dir": "across",
-        "answer": "RESEW"
-      },
-      {
-        "num": 60,
-        "text": "Winter clock setting in New York",
-        "row": 13,
-        "col": 12,
-        "len": 3,
-        "dir": "across",
-        "answer": "EST"
-      },
-      {
-        "num": 61,
-        "text": "Freshly, right from the beginning",
+        "num": 69,
+        "text": "Deep black gemstone",
         "row": 14,
         "col": 0,
         "len": 4,
         "dir": "across",
-        "answer": "ANEW"
+        "answer": "ONYX"
       },
       {
-        "num": 62,
-        "text": "Houston baseball player",
+        "num": 70,
+        "text": "1993 Notre Dame gridiron classic",
         "row": 14,
-        "col": 6,
+        "col": 5,
+        "len": 4,
+        "dir": "across",
+        "answer": "RUDY"
+      },
+      {
+        "num": 71,
+        "text": "Polish text before publishing",
+        "row": 14,
+        "col": 10,
         "len": 5,
         "dir": "across",
-        "answer": "ASTRO"
-      },
-      {
-        "num": 63,
-        "text": "Affirmative sailor's shout",
-        "row": 14,
-        "col": 12,
-        "len": 3,
-        "dir": "across",
-        "answer": "AYE"
+        "answer": "EMEND"
       }
     ],
     "down": [
       {
         "num": 1,
-        "text": "Mitchell with the classic album 'Blue'",
+        "text": "Rookie gamer",
         "row": 0,
         "col": 0,
         "len": 4,
         "dir": "down",
-        "answer": "JONI"
+        "answer": "NEWB"
       },
       {
         "num": 2,
-        "text": "'Once ___ a time...'",
+        "text": "\"I Am Not My Hair\" singer India",
         "row": 0,
         "col": 1,
         "len": 4,
         "dir": "down",
-        "answer": "UPON"
+        "answer": "ARIE"
       },
       {
         "num": 3,
-        "text": "Sparkling stones or hidden Spotify treasures",
+        "text": "Black belt degrees",
         "row": 0,
         "col": 2,
         "len": 4,
         "dir": "down",
-        "answer": "GEMS"
+        "answer": "DANS"
       },
       {
         "num": 4,
-        "text": "Late-stage venture capital funding round",
+        "text": "Reassuring lie before an injection",
         "row": 0,
-        "col": 4,
-        "len": 7,
+        "col": 3,
+        "len": 10,
         "dir": "down",
-        "answer": "SERIESE"
+        "answer": "ITWONTHURT"
       },
       {
         "num": 5,
-        "text": "Come out of one's shell?",
+        "text": "French monarch",
         "row": 0,
-        "col": 5,
-        "len": 6,
+        "col": 4,
+        "len": 3,
         "dir": "down",
-        "answer": "EMERGE"
+        "answer": "ROI"
       },
       {
         "num": 6,
-        "text": "Dominant strategies in gaming, informally",
+        "text": "Burkina ___ (West African nation)",
         "row": 0,
         "col": 6,
-        "len": 5,
+        "len": 4,
         "dir": "down",
-        "answer": "METAS"
+        "answer": "FASO"
       },
       {
         "num": 7,
-        "text": "Indonesian textile dyeing technique",
+        "text": "Japanese emperor who abdicated in 2019",
         "row": 0,
         "col": 7,
-        "len": 4,
+        "len": 7,
         "dir": "down",
-        "answer": "IKAT"
+        "answer": "AKIHITO"
       },
       {
         "num": 8,
-        "text": "Traditional draped South Asian garment",
+        "text": "Tiny flaw to pick at",
         "row": 0,
         "col": 8,
-        "len": 4,
+        "len": 3,
         "dir": "down",
-        "answer": "SARI"
+        "answer": "NIT"
       },
       {
         "num": 9,
-        "text": "In a huff over a minor slight",
+        "text": "Serengeti beast or open-source software mascot",
         "row": 0,
-        "col": 11,
-        "len": 6,
+        "col": 9,
+        "len": 3,
         "dir": "down",
-        "answer": "INAPET"
+        "answer": "GNU"
       },
       {
         "num": 10,
-        "text": "'White Flag' singer who collaborated with Eminem",
+        "text": "Diet beer descriptor",
         "row": 0,
-        "col": 12,
-        "len": 4,
-        "dir": "down",
-        "answer": "DIDO"
-      },
-      {
-        "num": 11,
-        "text": "Gulf leader with royal authority",
-        "row": 0,
-        "col": 13,
-        "len": 4,
-        "dir": "down",
-        "answer": "EMIR"
-      },
-      {
-        "num": 12,
-        "text": "Principal street through a small town",
-        "row": 0,
-        "col": 14,
-        "len": 4,
-        "dir": "down",
-        "answer": "MAIN"
-      },
-      {
-        "num": 15,
-        "text": "'Hey ___!' (classic '90s Nickelodeon toon)",
-        "row": 1,
-        "col": 10,
-        "len": 6,
-        "dir": "down",
-        "answer": "ARNOLD"
-      },
-      {
-        "num": 20,
-        "text": "Stiffly proper and tidy",
-        "row": 3,
-        "col": 3,
-        "len": 4,
-        "dir": "down",
-        "answer": "PRIM"
-      },
-      {
-        "num": 21,
-        "text": "Ancient amphitheater or modern British cinema chain",
-        "row": 3,
-        "col": 9,
-        "len": 5,
-        "dir": "down",
-        "answer": "ODEON"
-      },
-      {
-        "num": 24,
-        "text": "Vulcan specialty on 'Star Trek'",
-        "row": 5,
-        "col": 0,
-        "len": 5,
-        "dir": "down",
-        "answer": "LOGIC"
-      },
-      {
-        "num": 25,
-        "text": "Viral Olympic rugby star Maher",
-        "row": 5,
-        "col": 1,
-        "len": 5,
-        "dir": "down",
-        "answer": "ILONA"
-      },
-      {
-        "num": 26,
-        "text": "Make sense, like an alibi",
-        "row": 5,
-        "col": 2,
-        "len": 5,
-        "dir": "down",
-        "answer": "ADDUP"
-      },
-      {
-        "num": 27,
-        "text": "Designated time to launch an attack",
-        "row": 5,
-        "col": 7,
-        "len": 5,
-        "dir": "down",
-        "answer": "HHOUR"
-      },
-      {
-        "num": 28,
-        "text": "'Good heavens!' of yore",
-        "row": 5,
-        "col": 8,
-        "len": 4,
-        "dir": "down",
-        "answer": "EGAD"
-      },
-      {
-        "num": 29,
-        "text": "'___ you a sight for sore eyes!'",
-        "row": 5,
-        "col": 12,
-        "len": 5,
-        "dir": "down",
-        "answer": "ARENT"
-      },
-      {
-        "num": 30,
-        "text": "Period, in Spanish",
-        "row": 5,
-        "col": 13,
-        "len": 5,
-        "dir": "down",
-        "answer": "PUNTO"
-      },
-      {
-        "num": 31,
-        "text": "Elizabeth Ann ___, first native-born American saint",
-        "row": 5,
-        "col": 14,
-        "len": 5,
-        "dir": "down",
-        "answer": "SETON"
-      },
-      {
-        "num": 33,
-        "text": "Spoken aloud, like some exams",
-        "row": 6,
-        "col": 6,
-        "len": 4,
-        "dir": "down",
-        "answer": "ORAL"
-      },
-      {
-        "num": 36,
-        "text": "Wood texture, or a speck of sand",
-        "row": 7,
-        "col": 5,
-        "len": 5,
-        "dir": "down",
-        "answer": "GRAIN"
-      },
-      {
-        "num": 39,
-        "text": "1960s Western sitcom set at Fort Courage",
-        "row": 8,
-        "col": 4,
-        "len": 6,
-        "dir": "down",
-        "answer": "FTROOP"
-      },
-      {
-        "num": 40,
-        "text": "Umpire's call on a second pitch outside",
-        "row": 8,
-        "col": 10,
-        "len": 7,
-        "dir": "down",
-        "answer": "BALLTWO"
-      },
-      {
-        "num": 41,
-        "text": "Disney royal who needs to 'Let It Go'",
-        "row": 8,
         "col": 11,
         "len": 4,
         "dir": "down",
-        "answer": "ELSA"
+        "answer": "LITE"
       },
       {
-        "num": 43,
-        "text": "'Took a bit, but ___ fully ready!'",
-        "row": 9,
-        "col": 3,
-        "len": 6,
+        "num": 11,
+        "text": "Chalamet's role in \"Call Me by Your Name\"",
+        "row": 0,
+        "col": 12,
+        "len": 4,
         "dir": "down",
-        "answer": "IAMNOW"
+        "answer": "ELIO"
       },
       {
-        "num": 44,
-        "text": "Celestial ladle with Big and Little versions",
-        "row": 9,
-        "col": 9,
-        "len": 6,
+        "num": 12,
+        "text": "Epic alternative on the ski slopes",
+        "row": 0,
+        "col": 13,
+        "len": 4,
         "dir": "down",
-        "answer": "DIPPER"
+        "answer": "IKON"
       },
       {
-        "num": 46,
-        "text": "Absolute requirement for the job",
-        "row": 10,
+        "num": 13,
+        "text": "Nine-digit IDs on tax forms",
+        "row": 0,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "SSNS"
+      },
+      {
+        "num": 18,
+        "text": "Oscar nominations, in industry slang",
+        "row": 2,
+        "col": 5,
+        "len": 4,
+        "dir": "down",
+        "answer": "NODS"
+      },
+      {
+        "num": 19,
+        "text": "\"Pick a card, ___ card!\"",
+        "row": 2,
+        "col": 10,
+        "len": 3,
+        "dir": "down",
+        "answer": "ANY"
+      },
+      {
+        "num": 24,
+        "text": "Inning enders",
+        "row": 4,
+        "col": 4,
+        "len": 4,
+        "dir": "down",
+        "answer": "OUTS"
+      },
+      {
+        "num": 26,
+        "text": "Fork-tailed coastal flyers",
+        "row": 4,
         "col": 8,
         "len": 5,
         "dir": "down",
-        "answer": "AMUST"
+        "answer": "TERNS"
       },
       {
-        "num": 47,
-        "text": "Model and actress Delevingne",
+        "num": 27,
+        "text": "\"The White Lotus\" actor James",
+        "row": 4,
+        "col": 9,
+        "len": 4,
+        "dir": "down",
+        "answer": "THEO"
+      },
+      {
+        "num": 28,
+        "text": "Person guilty of a major crime",
+        "row": 5,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "FELON"
+      },
+      {
+        "num": 29,
+        "text": "\"Big Little Lies\" novelist Moriarty",
+        "row": 5,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "LIANE"
+      },
+      {
+        "num": 30,
+        "text": "Shrek and his kin",
+        "row": 5,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "OGRES"
+      },
+      {
+        "num": 32,
+        "text": "Reductio ___ (logic technique)",
+        "row": 5,
+        "col": 11,
+        "len": 10,
+        "dir": "down",
+        "answer": "ADABSURDUM"
+      },
+      {
+        "num": 33,
+        "text": "Deep space explorer",
+        "row": 5,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "PROBE"
+      },
+      {
+        "num": 34,
+        "text": "Tough connective tissue",
+        "row": 5,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "SINEW"
+      },
+      {
+        "num": 35,
+        "text": "Newspaper opinion pieces",
+        "row": 5,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "OPEDS"
+      },
+      {
+        "num": 37,
+        "text": "\"Get my drift, cool cat?\"",
+        "row": 6,
+        "col": 6,
+        "len": 5,
+        "dir": "down",
+        "answer": "YADIG"
+      },
+      {
+        "num": 40,
+        "text": "Evening along the Seine",
+        "row": 7,
+        "col": 5,
+        "len": 4,
+        "dir": "down",
+        "answer": "SOIR"
+      },
+      {
+        "num": 42,
+        "text": "Swarm with activity",
+        "row": 7,
+        "col": 10,
+        "len": 4,
+        "dir": "down",
+        "answer": "TEEM"
+      },
+      {
+        "num": 45,
+        "text": "The cabbage soup craze, for one",
+        "row": 8,
+        "col": 7,
+        "len": 7,
+        "dir": "down",
+        "answer": "DIETFAD"
+      },
+      {
+        "num": 49,
+        "text": "Lean on for support",
+        "row": 9,
+        "col": 9,
+        "len": 4,
+        "dir": "down",
+        "answer": "RELY"
+      },
+      {
+        "num": 50,
+        "text": "Quick traffic turnaround, slangily",
+        "row": 10,
+        "col": 4,
+        "len": 3,
+        "dir": "down",
+        "answer": "UEY"
+      },
+      {
+        "num": 52,
+        "text": "Voluminous, rounded hairstyle",
         "row": 11,
         "col": 0,
         "len": 4,
         "dir": "down",
-        "answer": "CARA"
+        "answer": "AFRO"
       },
       {
-        "num": 48,
-        "text": "Eerie sign of things to come",
+        "num": 53,
+        "text": "Johnson who directed \"Glass Onion\"",
         "row": 11,
         "col": 1,
         "len": 4,
         "dir": "down",
-        "answer": "OMEN"
+        "answer": "RIAN"
       },
       {
-        "num": 49,
-        "text": "Silent street artist in striped apparel",
+        "num": 54,
+        "text": "Far from certain",
         "row": 11,
         "col": 2,
         "len": 4,
         "dir": "down",
-        "answer": "MIME"
+        "answer": "IFFY"
       },
       {
-        "num": 50,
-        "text": "Michael who played Allan in 'Barbie'",
+        "num": 55,
+        "text": "Historic Memphis soul label",
         "row": 11,
-        "col": 6,
+        "col": 3,
         "len": 4,
         "dir": "down",
-        "answer": "CERA"
+        "answer": "STAX"
       },
       {
-        "num": 51,
-        "text": "Unrefined minerals mined underground",
+        "num": 57,
+        "text": "Crossword entry (4 letters)",
         "row": 11,
-        "col": 7,
+        "col": 8,
         "len": 4,
         "dir": "down",
-        "answer": "ORES"
+        "answer": "ITSY"
       },
       {
-        "num": 52,
-        "text": "Cartoon lightbulb moment",
+        "num": 59,
+        "text": "Running in neutral",
         "row": 11,
         "col": 12,
         "len": 4,
         "dir": "down",
-        "answer": "IDEA"
+        "answer": "IDLE"
       },
       {
-        "num": 53,
-        "text": "Far too interested in other people's business",
+        "num": 60,
+        "text": "Member group: Abbr.",
         "row": 11,
         "col": 13,
         "len": 4,
         "dir": "down",
-        "answer": "NOSY"
+        "answer": "ASSN"
       },
       {
-        "num": 54,
-        "text": "Canvas bag scored at a book fair",
+        "num": 61,
+        "text": "Given the pink slip",
         "row": 11,
         "col": 14,
         "len": 4,
         "dir": "down",
-        "answer": "TOTE"
+        "answer": "AXED"
+      },
+      {
+        "num": 63,
+        "text": "Pelts on vintage coats",
+        "row": 12,
+        "col": 5,
+        "len": 3,
+        "dir": "down",
+        "answer": "FUR"
+      },
+      {
+        "num": 64,
+        "text": "Shiba ___ (doge breed)",
+        "row": 12,
+        "col": 6,
+        "len": 3,
+        "dir": "down",
+        "answer": "INU"
+      },
+      {
+        "num": 65,
+        "text": "Polite Midwestern \"excuse me\"",
+        "row": 12,
+        "col": 10,
+        "len": 3,
+        "dir": "down",
+        "answer": "OPE"
       }
     ]
   }
