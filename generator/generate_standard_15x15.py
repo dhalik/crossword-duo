@@ -149,6 +149,68 @@ def gemini_json_request(prompt, api_key, timeout=30):
         return json.loads(text)
 
 
+def brainstorm_theme_pool_with_gemini(api_key):
+    """Ask Gemini to brainstorm a fresh theme + 24 cohesive entries (8-15 letters), zero padding."""
+    if not api_key:
+        return None
+    prompt = """You are a witty, modern crossword constructor for Crossword Duo (think NYT Wednesday / Puzzmo).
+Propose a fresh, clever 15x15 crossword theme with a catchy title.
+Draw from pop culture, movies, music, TV, modern idioms, food, travel, or clever wordplay/puns!
+
+Brainstorm a pool of 24 cohesive theme entries (real, everyday words or lively multi-word phrases, spaces removed, A-Z only) spanning lengths 8 to 15 — include several 8-letter, several 13-letter, and several 15-letter entries so our grid builder can pick exact fits.
+CRITICAL: NEVER pad a word or phrase with extra dummy letters (like trailing X, Z, or Q). Every entry must be 100% real and natural!
+
+Return ONLY valid JSON in this exact format:
+{
+  "title": "Short Catchy Puzzle Title",
+  "candidates": [
+    {"entry": "REALPHRASEONE", "clue": "Clever themed clue (max 10 words)"},
+    {"entry": "REALPHRASETWO", "clue": "Clever themed clue (max 10 words)"}
+  ]
+}
+"""
+    try:
+        res = gemini_json_request(prompt, api_key, timeout=30)
+        raw_cands = res.get("candidates", [])
+        by_len = {}
+        for item in raw_cands:
+            e = re.sub(r"[^A-Z]", "", str(item.get("entry", "")).upper())
+            clue = str(item.get("clue", "")).strip()
+            if not e or not (8 <= len(e) <= 15):
+                continue
+            if e.endswith(("X", "Q")) and not e.endswith(("BOX", "FOX", "TAX", "MAX", "SIX", "MIX", "FIX", "WAX", "HEX", "VEX", "PIX", "TUX", "LUX", "SOX", "LOX", "REMIX", "MATRIX", "NETFLIX", "PHOENIX", "COMPLEX", "CLIMAX", "PARADOX", "SANDBOX", "JUKEBOX", "TOOLBOX", "MAILBOX", "CHATBOX", "BEATBOX")):
+                continue
+            by_len.setdefault(len(e), []).append((e, clue))
+        return {"title": res.get("title", "Crossword Duo Standard"), "by_len": by_len}
+    except Exception as e:
+        print(f"[WARN] Gemini theme pool brainstorm failed: {e}", file=sys.stderr)
+        return None
+
+
+def match_pool_to_lengths(pool_data, slot_lengths):
+    """Greedily match a brainstormed pool to exact slot_lengths without duplicates."""
+    if not pool_data or not slot_lengths:
+        return None
+    by_len = pool_data.get("by_len", {})
+    used = set()
+    matched_entries = []
+    matched_clues = {}
+    for target_l in slot_lengths:
+        cands = [x for x in by_len.get(target_l, []) if x[0] not in used]
+        if not cands:
+            return None
+        chosen_e, chosen_c = random.choice(cands)
+        used.add(chosen_e)
+        matched_entries.append(chosen_e)
+        if chosen_c:
+            matched_clues[chosen_e] = chosen_c
+    return {
+        "title": pool_data["title"],
+        "entries": matched_entries,
+        "clues": matched_clues,
+    }
+
+
 def generate_theme_with_gemini(slot_lengths, api_key):
     """Ask Gemini to brainstorm a rich pool of theme entries, then let Python match exact slot lengths."""
     if not api_key or not slot_lengths:
@@ -437,36 +499,54 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
     all_by_len, tier1_by_len, tier2_by_len = load_wordlist(repo_root)
     templates = load_templates(repo_root)
 
+    api_key = os.environ.get("GEMINI_API_KEY")
+    theme_data = None
+
+    def get_theme_slots(t):
+        sl = extract_slots(t["black_cells"])
+        cand = [i for i, s in enumerate(sl) if s["dir"] == "across" and s["len"] >= 8]
+        cand.sort(key=lambda i: -sl[i]["len"])
+        idxs = sorted(cand[:4])
+        return sl, idxs, [sl[i]["len"] for i in idxs]
+
     if template_name:
         matching = [t for t in templates if t["name"].lower() == template_name.lower()]
         tmpl = matching[0] if matching else random.choice(templates)
-    else:
-        # Use proven fast symmetric 15x15 templates
-        themed_tmpls = [t for t in templates if t["name"] in ("What a show!", "Fruit Loops", "Ohio")]
-        tmpl = random.choice(themed_tmpls) if themed_tmpls else random.choice(templates)
-
-    black_cells = tmpl["black_cells"]
-    slots = extract_slots(black_cells)
-    # Grab up to 4 long Across theme slots (len >= 8), sorted longest-first
-    cand_theme = [i for i, s in enumerate(slots) if s["dir"] == "across" and s["len"] >= 8]
-    cand_theme.sort(key=lambda i: -slots[i]["len"])
-    theme_slot_indices = sorted(cand_theme[:4])
-    theme_lengths = [slots[i]["len"] for i in theme_slot_indices]
-
-    print(f"[1/4] Selected template '{tmpl['name']}' ({len(slots)} slots, theme slots: {theme_lengths})")
-
-    api_key = os.environ.get("GEMINI_API_KEY")
-    theme_data = None
-    if theme_slot_indices:
-        if api_key:
+        slots, theme_slot_indices, theme_lengths = get_theme_slots(tmpl)
+        print(f"[1/4] Selected template '{tmpl['name']}' ({len(slots)} slots, theme slots: {theme_lengths})")
+        if theme_slot_indices and api_key:
             print(f"[2/4] Asking Gemini for a theme matching lengths {theme_lengths}...")
             theme_data = generate_theme_with_gemini(theme_lengths, api_key)
-        if not theme_data and tuple(theme_lengths) in FALLBACK_THEMES:
-            # Pick a fallback theme whose entries match exact lengths
-            for cand in FALLBACK_THEMES[tuple(theme_lengths)]:
-                if all(len(e) == l for e, l in zip(cand["entries"], theme_lengths)):
-                    theme_data = cand
-                    break
+    else:
+        # Theme-first! Brainstorm 24 cohesive entries, then pick the template whose slots match!
+        themed_tmpls = [t for t in templates if t["name"] in ("What a show!", "Fruit Loops", "Ohio")]
+        tmpl = None
+        slots, theme_slot_indices, theme_lengths = [], [], []
+        if api_key:
+            print("[1/4] Brainstorming fresh theme pool with Gemini (theme-first)...")
+            pool_data = brainstorm_theme_pool_with_gemini(api_key)
+            if pool_data:
+                # Prefer 4-slot template first, then 2-slot templates
+                ordered = sorted(themed_tmpls, key=lambda t: -len(get_theme_slots(t)[1]))
+                for cand_t in ordered:
+                    c_slots, c_idxs, c_lens = get_theme_slots(cand_t)
+                    matched = match_pool_to_lengths(pool_data, c_lens)
+                    if matched:
+                        tmpl, slots, theme_slot_indices, theme_lengths = cand_t, c_slots, c_idxs, c_lens
+                        theme_data = matched
+                        print(f"[2/4] Matched theme '{matched['title']}' to template '{tmpl['name']}' (slots {theme_lengths})!")
+                        break
+        if tmpl is None:
+            tmpl = random.choice(themed_tmpls) if themed_tmpls else random.choice(templates)
+            slots, theme_slot_indices, theme_lengths = get_theme_slots(tmpl)
+            print(f"[1/4] Selected template '{tmpl['name']}' ({len(slots)} slots, theme slots: {theme_lengths})")
+
+    black_cells = tmpl["black_cells"]
+    if not theme_data and tuple(theme_lengths) in FALLBACK_THEMES:
+        for cand in FALLBACK_THEMES[tuple(theme_lengths)]:
+            if all(len(e) == l for e, l in zip(cand["entries"], theme_lengths)):
+                theme_data = cand
+                break
 
     seed_assignments = {}
     theme_title = "Crossword Duo Standard"
