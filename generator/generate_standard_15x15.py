@@ -544,7 +544,6 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
         "date": date_str,
         "type": "standard",
         "difficulty": "Medium",
-        "rating": 4.8,
         "size": {"rows": 15, "cols": 15},
         "blackCells": black_cells,
         "grid": final_grid,
@@ -575,7 +574,6 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
             "date": date_str,
             "type": "standard",
             "difficulty": "Medium",
-            "rating": 4.8,
             "size": {"rows": 15, "cols": 15},
             "path": f"puzzles/standard/{puzzle_id}.json",
         })

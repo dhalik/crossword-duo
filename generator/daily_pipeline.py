@@ -221,7 +221,6 @@ def build_puzzle(target_date_str=None):
         "date": target_date_str,
         "type": "mini",
         "difficulty": "Easy",
-        "rating": 4.9,
         "size": {
             "rows": 5,
             "cols": 5
@@ -258,7 +257,6 @@ def build_puzzle(target_date_str=None):
         "date": target_date_str,
         "type": "mini",
         "difficulty": "Easy",
-        "rating": 4.9,
         "size": {
             "rows": 5,
             "cols": 5
