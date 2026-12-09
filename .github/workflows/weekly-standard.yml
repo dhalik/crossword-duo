@@ -5,6 +5,15 @@ on:
     # Runs every Sunday at 05:00 UTC (Midnight EST)
     - cron: '0 5 * * 0'
   workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
+    inputs:
+      date:
+        description: 'Target date (YYYY-MM-DD, optional)'
+        required: false
+        default: ''
+      template:
+        description: 'Template name (e.g. Classic Quartet, Grand Quartet)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -26,8 +35,13 @@ jobs:
       - name: Generate 15x15 Standard Puzzle
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_DATE: ${{ github.event.inputs.date }}
+          INPUT_TEMPLATE: ${{ github.event.inputs.template }}
         run: |
-          python3 generator/generate_standard_15x15.py --update-manifest
+          ARGS="--update-manifest"
+          if [ -n "$INPUT_DATE" ]; then ARGS="$ARGS --date $INPUT_DATE"; fi
+          if [ -n "$INPUT_TEMPLATE" ]; then ARGS="$ARGS --template \"$INPUT_TEMPLATE\""; fi
+          eval python3 generator/generate_standard_15x15.py $ARGS
 
       - name: Commit and Push New Standard Puzzle
         run: |

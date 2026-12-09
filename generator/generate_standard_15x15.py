@@ -67,8 +67,9 @@ def load_wordlist(repo_root):
     with open(path, "r") as f:
         data = json.load(f)
     all_by_len = {int(k): v for k, v in data["all"].items()}
-    common_by_len = {int(k): set(v) for k, v in data["common"].items()}
-    return all_by_len, common_by_len
+    tier1_by_len = {int(k): set(v) for k, v in data.get("tier1", data.get("common", {})).items()}
+    tier2_by_len = {int(k): set(v) for k, v in data.get("tier2", {}).items()}
+    return all_by_len, tier1_by_len, tier2_by_len
 
 
 def load_templates(repo_root):
@@ -129,7 +130,7 @@ def extract_slots(black_cells, rows=15, cols=15):
 
 
 def gemini_json_request(prompt, api_key, timeout=30):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -151,10 +152,11 @@ def gemini_json_request(prompt, api_key, timeout=30):
 def generate_theme_with_gemini(slot_lengths, api_key):
     """Ask Gemini for a clever theme title, exact-length seed entries, and clues."""
     lengths_desc = ", ".join(str(l) for l in slot_lengths)
-    prompt = f"""You are a crossword constructor for Crossword Duo.
-Propose a fun, cohesive 15x15 crossword theme with {len(slot_lengths)} theme entries.
+    prompt = f"""You are a witty, modern crossword constructor for Crossword Duo (think NYT Wednesday / Puzzmo).
+Propose a fresh, clever 15x15 crossword theme with {len(slot_lengths)} cohesive theme entries.
+Draw from pop culture, movies, music, TV, modern idioms, food, or clever wordplay/puns!
 The theme entries MUST have these exact letter counts (spaces and punctuation removed, A-Z only): [{lengths_desc}].
-Prefer common, lively multi-word phrases or everyday words with standard English letter distributions (avoid rare letters like Q, X, Z, J if possible so crossings are easy to fill).
+Prefer lively multi-word phrases with normal English letters (avoid Q, X, Z, J where possible so crossings fill cleanly).
 
 Return ONLY valid JSON in this exact format:
 {{
@@ -193,35 +195,41 @@ class CrosswordCSPSolver:
       - Common-word prioritization with randomized tie-breaking
     """
 
-    def __init__(self, slots, all_by_len, common_by_len, seed_assignments=None, time_limit=15.0):
+    def __init__(self, slots, all_by_len, tier1_by_len, tier2_by_len, seed_assignments=None, time_limit=15.0, max_tier3=12):
         self.slots = slots
         self.num_slots = len(slots)
         self.time_limit = time_limit
+        self.max_tier3 = max_tier3
         self.seed_assignments = seed_assignments or {}  # slot_idx -> word
 
-        # Build word tables per required length
+        # Build 3-tier scored word tables per required length:
+        # Tier 1 (everyday + pop culture) -> Tier 2 (top 20k) -> Tier 3 (Scrabble fallback, penalized)
         needed_lengths = set(s["len"] for s in slots)
         self.words_by_len = {}
         self.pos_index = {}  # (length, pos, ch) -> set of word indices
-        self.is_common = {}  # length -> set of common word indices
+        self.tier3_start = {}  # length -> index where obscure tier3 words begin
 
         for length in needed_lengths:
-            common_set = common_by_len.get(length, set())
+            t1_set = tier1_by_len.get(length, set())
+            t2_set = tier2_by_len.get(length, set())
             all_words = list(all_by_len.get(length, []))
-            # Put common words first, then remaining dictionary words
-            common_list = [w for w in all_words if w in common_set]
-            other_list = [w for w in all_words if w not in common_set]
-            random.shuffle(common_list)
-            random.shuffle(other_list)
-            ordered = common_list + other_list
+            t1_list = [w for w in all_words if w in t1_set]
+            t2_list = [w for w in all_words if w in t2_set and w not in t1_set]
+            t3_list = [w for w in all_words if w not in t1_set and w not in t2_set]
+            random.shuffle(t1_list)
+            random.shuffle(t2_list)
+            random.shuffle(t3_list)
+            ordered = t1_list + t2_list + t3_list
 
             # Ensure any seed word of this length is in the table
+            seed_offset = 0
             for s_idx, w in self.seed_assignments.items():
                 if len(w) == length and w not in ordered:
                     ordered.insert(0, w)
+                    seed_offset += 1
 
             self.words_by_len[length] = ordered
-            self.is_common[length] = set(range(len(common_list)))
+            self.tier3_start[length] = seed_offset + len(t1_list) + len(t2_list)
 
             # Build (length, pos, ch) -> set of indices
             for pos in range(length):
@@ -284,11 +292,11 @@ class CrosswordCSPSolver:
         self.nodes = 0
         self.timed_out = False
 
-        if self._backtrack(grid, assigned, used_words):
+        if self._backtrack(grid, assigned, used_words, tier3_used=0):
             return grid, assigned
         return None
 
-    def _backtrack(self, grid, assigned, used_words):
+    def _backtrack(self, grid, assigned, used_words, tier3_used=0):
         self.nodes += 1
         if self.nodes % 200 == 0 and (time.time() - self.start_time) > self.time_limit:
             self.timed_out = True
@@ -319,14 +327,18 @@ class CrosswordCSPSolver:
         slot = self.slots[best_slot]
         length = slot["len"]
         word_table = self.words_by_len[length]
+        t3_cutoff = self.tier3_start[length]
 
-        # Sort candidates: lower index = common word first (already shuffled within tier)
+        # Sort candidates: lower index = Tier 1 (everyday + pop culture) -> Tier 2 (top 20k) -> Tier 3 (Scrabble)
         # Cap branching on wide-open slots for speed
         sorted_cands = sorted(best_cands)
         if len(sorted_cands) > 80:
             sorted_cands = sorted_cands[:80]
 
         for w_idx in sorted_cands:
+            is_t3 = w_idx >= t3_cutoff
+            if is_t3 and tier3_used >= self.max_tier3:
+                continue
             word = word_table[w_idx]
             if word in used_words:
                 continue
@@ -349,7 +361,7 @@ class CrosswordCSPSolver:
             if ok:
                 assigned[best_slot] = word
                 used_words.add(word)
-                if self._backtrack(grid, assigned, used_words):
+                if self._backtrack(grid, assigned, used_words, tier3_used + (1 if is_t3 else 0)):
                     return True
                 assigned[best_slot] = None
                 used_words.remove(word)
@@ -373,14 +385,15 @@ def generate_clues_with_gemini(answers, theme_title, existing_clues, api_key):
     batch_size = 40
     for i in range(0, len(needed), batch_size):
         batch = needed[i : i + batch_size]
-        prompt = f"""You are a crossword editor for Crossword Duo working on a 15x15 puzzle titled "{theme_title}".
-Write concise, clever, accurate crossword clues (max 9 words each) for these {len(batch)} answers:
+        prompt = f"""You are a witty crossword editor for Crossword Duo (NYT Wednesday / Puzzmo style) working on a 15x15 puzzle titled "{theme_title}".
+Write concise, clever, modern crossword clues (max 9 words each) for these {len(batch)} answers:
 {json.dumps(batch)}
 
 RULES:
 1. NEVER include the answer word or its root in the clue.
 2. Match part of speech and tense (plural answers get plural clues, past tense gets past tense).
-3. Return ONLY a valid JSON object mapping each UPPERCASE answer to its clue string.
+3. Use fun pop culture, movies, music, TV, and wordplay angles whenever an answer fits (e.g., MARIO -> "Mushroom Kingdom plumber", ARIA -> "Met highlight").
+4. Return ONLY a valid JSON object mapping each UPPERCASE answer to its clue string.
 """
         try:
             res = gemini_json_request(prompt, api_key, timeout=45)
@@ -391,22 +404,22 @@ RULES:
     return clues
 
 
-def build_standard_puzzle(target_date_str=None, template_name=None, update_manifest=False, max_attempts=5):
+def build_standard_puzzle(target_date_str=None, template_name=None, update_manifest=False, max_attempts=6):
     repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-    all_by_len, common_by_len = load_wordlist(repo_root)
+    all_by_len, tier1_by_len, tier2_by_len = load_wordlist(repo_root)
     templates = load_templates(repo_root)
 
     if template_name:
         matching = [t for t in templates if t["name"].lower() == template_name.lower()]
         tmpl = matching[0] if matching else random.choice(templates)
     else:
-        # Prefer templates with clean 13- or 15-letter theme slots
-        themed_tmpls = [t for t in templates if t["name"] in ("Fruit Loops", "What a show!", "Ohio")]
+        # Prefer 4-theme-slot templates first
+        themed_tmpls = [t for t in templates if t["name"] in ("Classic Quartet", "Grand Quartet")]
         tmpl = random.choice(themed_tmpls) if themed_tmpls else random.choice(templates)
 
     black_cells = tmpl["black_cells"]
     slots = extract_slots(black_cells)
-    theme_slot_indices = [i for i, s in enumerate(slots) if s["dir"] == "across" and s["len"] >= 13]
+    theme_slot_indices = [i for i, s in enumerate(slots) if s["dir"] == "across" and s["len"] >= 10]
     theme_lengths = [slots[i]["len"] for i in theme_slot_indices]
 
     print(f"[1/4] Selected template '{tmpl['name']}' ({len(slots)} slots, theme slots: {theme_lengths})")
@@ -442,12 +455,16 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
     solution = None
     t0 = time.time()
     for attempt in range(1, max_attempts + 1):
-        seeds = seed_assignments if attempt <= 3 else {}
-        if attempt == 4 and seed_assignments:
+        seeds = seed_assignments if attempt <= 4 else {}
+        t3_budget = 8 if attempt <= 2 else (16 if attempt <= 4 else 25)
+        if attempt == 5 and seed_assignments:
             print("      Seed entries too constrained; retrying themeless...")
             theme_title = "Weekend Themeless"
             theme_clues = {}
-        solver = CrosswordCSPSolver(slots, all_by_len, common_by_len, seed_assignments=seeds, time_limit=10.0)
+        solver = CrosswordCSPSolver(
+            slots, all_by_len, tier1_by_len, tier2_by_len,
+            seed_assignments=seeds, time_limit=12.0, max_tier3=t3_budget
+        )
         res = solver.solve()
         elapsed = time.time() - t0
         if res is not None:
