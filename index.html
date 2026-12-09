@@ -1507,7 +1507,17 @@
         `;
         item.onclick = () => {
           activeDirection = clue.dir;
-          selectCell(clue.row, clue.col);
+          let targetR = clue.row, targetC = clue.col;
+          for (let i = 0; i < clue.len; i++) {
+            const r = clue.dir === 'across' ? clue.row : clue.row + i;
+            const c = clue.dir === 'across' ? clue.col + i : clue.col;
+            if (!gridState[r] || !gridState[r][c]) {
+              targetR = r;
+              targetC = c;
+              break;
+            }
+          }
+          selectCell(targetR, targetC);
         };
         clueListEl.appendChild(item);
       });
