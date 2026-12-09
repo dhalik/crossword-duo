@@ -408,39 +408,51 @@
 
   <!-- LOBBY VIEW -->
   <div id="lobby-view">
-    <div class="card">
-      <h2>Puzzle Size</h2>
-      <p>Select puzzle type (a random puzzle will be chosen):</p>
-      <select id="puzzle-selector" class="input-code" style="text-align: left; letter-spacing: normal; font-size: 0.95rem; padding: 10px; cursor: pointer;">
-        <option value="mini">Mini (5x5)</option>
-        <option value="standard">Standard Full (15x15)</option>
-      </select>
+    <div class="card" style="border: 1px solid var(--accent); background: #1a1e29;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <h2 style="color: var(--accent); margin-bottom: 4px;">🎮 Play Solo</h2>
+        <span style="font-size: 0.75rem; background: #252d40; color: #93c5fd; padding: 2px 8px; border-radius: 4px; font-weight: 600;">1 Player</span>
+      </div>
+      <p style="margin-bottom: 12px;">Solve at your own pace with all Across & Down clues.</p>
+      
+      <div style="margin-bottom: 12px;">
+        <label style="font-size: 0.8rem; color: var(--text-muted); display: block; margin-bottom: 4px;">Choose Puzzle Type:</label>
+        <select id="puzzle-selector" class="input-code" style="text-align: left; letter-spacing: normal; font-size: 0.95rem; padding: 10px; cursor: pointer; margin-bottom: 0;">
+          <option value="mini">Daily Mini (5x5)</option>
+          <option value="standard">Standard Full (15x15)</option>
+        </select>
+      </div>
+
+      <button id="btn-solo-play" class="btn btn-primary" style="font-size: 1.05rem; padding: 14px;">▶ Play Solo Now</button>
+    </div>
+
+    <div style="display: flex; align-items: center; text-align: center; margin: 16px 0; color: var(--text-muted); font-size: 0.8rem; font-weight: 600;">
+      <div style="flex: 1; border-bottom: 1px solid var(--border);"></div>
+      <span style="padding: 0 10px;">OR PLAY TOGETHER</span>
+      <div style="flex: 1; border-bottom: 1px solid var(--border);"></div>
     </div>
 
     <div class="card">
-      <h2>1. Host a Couch Co-Op Game</h2>
-      <p>Host gets <b>Across</b> clues first, guest gets <b>Down</b> clues. You can swap anytime!</p>
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <h2 style="margin-bottom: 4px;">🤝 Host Co-Op Game</h2>
+        <span style="font-size: 0.75rem; background: #374151; color: #e5e7eb; padding: 2px 8px; border-radius: 4px; font-weight: 600;">2 Players</span>
+      </div>
+      <p>Host gets <b>Across</b> clues, partner gets <b>Down</b> clues. You can swap anytime!</p>
       <div id="host-start-panel">
-        <button id="btn-create-room" class="btn btn-primary">Start New Room</button>
+        <button id="btn-create-room" class="btn btn-secondary">Start 2-Player Room</button>
       </div>
       <div id="host-code-panel" style="display: none; text-align: center;">
         <p>Tell your partner this 4-letter room code:</p>
         <div id="room-code-val" class="room-code-display">----</div>
-        <p style="margin-top: 12px; font-size: 0.8rem;">Waiting for partner to connect...</p>
+        <p style="margin-top: 12px; font-size: 0.8rem; color: var(--accent);">Waiting for partner to connect...</p>
       </div>
     </div>
 
     <div class="card">
-      <h2>2. Join Partner's Game</h2>
-      <p>Enter the 4-letter room code displayed on your partner's phone:</p>
+      <h2>Join Partner's Room</h2>
+      <p>Enter the 4-letter code from your partner's screen:</p>
       <input type="text" id="join-room-code" class="input-code" maxlength="4" placeholder="CODE">
-      <button id="btn-join-room" class="btn btn-primary">Join Room</button>
-    </div>
-
-    <div class="card" style="border-style: dashed; background: transparent;">
-      <h2>Solo Practice / Test</h2>
-      <p>Want to test the grid controls right now without a second device?</p>
-      <button id="btn-solo-play" class="btn btn-secondary">Play Solo (All Clues)</button>
+      <button id="btn-join-room" class="btn btn-secondary">Join Room</button>
     </div>
   </div>
 
