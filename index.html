@@ -1180,46 +1180,79 @@
       }
     }
 
-    // Advance cell after typing: skip black cells AND already filled letters
+    // Advance cell after typing: skip filled letters, and if clue is completed, jump to the next word!
     function advanceCell() {
       const clue = getActiveClue();
       if (!clue) return;
 
+      let nextUnfilledInCurrentClue = null;
       if (clue.dir === 'across') {
-        // First look for the next unfilled cell in this clue
-        let targetC = null;
         for (let c = selectedCell.c + 1; c < clue.col + clue.len; c++) {
           if (!isBlackCell(selectedCell.r, c) && currentLetters[selectedCell.r][c] === '') {
-            targetC = c;
+            nextUnfilledInCurrentClue = { r: selectedCell.r, c };
             break;
           }
-        }
-        // If all remaining are filled, just move to the very next cell if available
-        if (targetC === null) {
-          let nextC = selectedCell.c + 1;
-          while (nextC < clue.col + clue.len && isBlackCell(selectedCell.r, nextC)) nextC++;
-          if (nextC < clue.col + clue.len) targetC = nextC;
-        }
-        if (targetC !== null) {
-          selectCell(selectedCell.r, targetC);
         }
       } else {
-        // Down direction
-        let targetR = null;
         for (let r = selectedCell.r + 1; r < clue.row + clue.len; r++) {
           if (!isBlackCell(r, selectedCell.c) && currentLetters[r][selectedCell.c] === '') {
-            targetR = r;
+            nextUnfilledInCurrentClue = { r, c: selectedCell.c };
             break;
           }
         }
-        if (targetR === null) {
-          let nextR = selectedCell.r + 1;
-          while (nextR < clue.row + clue.len && isBlackCell(nextR, selectedCell.c)) nextR++;
-          if (nextR < clue.row + clue.len) targetR = nextR;
+      }
+
+      if (nextUnfilledInCurrentClue) {
+        selectCell(nextUnfilledInCurrentClue.r, nextUnfilledInCurrentClue.c);
+        return;
+      }
+
+      // Check if current clue still has ANY unfilled letters (e.g. earlier letters were empty)
+      let currentHasHoles = false;
+      let firstHole = null;
+      for (let i = 0; i < clue.len; i++) {
+        const r = (clue.dir === 'across') ? clue.row : clue.row + i;
+        const c = (clue.dir === 'across') ? clue.col + i : clue.col;
+        if (!isBlackCell(r, c) && currentLetters[r][c] === '') {
+          currentHasHoles = true;
+          firstHole = { r, c };
+          break;
         }
-        if (targetR !== null) {
-          selectCell(targetR, selectedCell.c);
+      }
+
+      if (currentHasHoles && firstHole) {
+        selectCell(firstHole.r, firstHole.c);
+        return;
+      }
+
+      // The current clue is completely filled! Jump to the next assigned clue
+      const dir = (userRole === 'across') ? 'across' : (userRole === 'down') ? 'down' : activeDirection;
+      const clueList = puzzle.clues[dir];
+      const currentIndex = clueList.findIndex(c => c.num === clue.num);
+
+      if (currentIndex !== -1 && clueList.length > 0) {
+        // Look for the next clue in order that still has unfilled blanks
+        for (let offset = 1; offset < clueList.length; offset++) {
+          const nextClueIndex = (currentIndex + offset) % clueList.length;
+          const candidateClue = clueList[nextClueIndex];
+          if (!checkWordFilled(candidateClue)) {
+            // Found a clue that needs answers! Find its first empty cell
+            for (let i = 0; i < candidateClue.len; i++) {
+              const r = (candidateClue.dir === 'across') ? candidateClue.row : candidateClue.row + i;
+              const c = (candidateClue.dir === 'across') ? candidateClue.col + i : candidateClue.col;
+              if (!isBlackCell(r, c) && currentLetters[r][c] === '') {
+                selectCell(r, c);
+                return;
+              }
+            }
+            selectCell(candidateClue.row, candidateClue.col);
+            return;
+          }
         }
+
+        // If all clues are filled, simply advance to the immediate next clue
+        const nextClue = clueList[(currentIndex + 1) % clueList.length];
+        selectCell(nextClue.row, nextClue.col);
       }
     }
 
