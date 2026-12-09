@@ -4,9 +4,9 @@ import time
 
 def solve_crossword_backtracking():
     # Load vetted words
-    with open('/opt/data/crossword-p2p/scored_words.json') as f:
+    with open('/opt/data/crossword-p2p/generator/scored_words.json') as f:
         data = json.load(f)
-    with open('/opt/data/crossword-p2p/common_words.json') as f:
+    with open('/opt/data/crossword-p2p/generator/common_words.json') as f:
         cdata = json.load(f)
     
     # Restrict to real English words that are in everyday common usage

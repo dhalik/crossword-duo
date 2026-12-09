@@ -4,7 +4,7 @@ import time
 import re
 
 def generate_clean_mini():
-    with open('/opt/data/crossword-p2p/everyday_words.json', 'r') as f:
+    with open('/opt/data/crossword-p2p/generator/everyday_words.json', 'r') as f:
         data = json.load(f)
 
     # 100% everyday words only (No Scrabble-only obscure jargon)

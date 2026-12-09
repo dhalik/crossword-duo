@@ -38,7 +38,7 @@ MINI_TEMPLATES = [
 ]
 
 def load_wordlist():
-    with open('/opt/data/crossword-p2p/mini_wordlist.json', 'r') as f:
+    with open('/opt/data/crossword-p2p/generator/mini_wordlist.json', 'r') as f:
         data = json.load(f)
     return data
 

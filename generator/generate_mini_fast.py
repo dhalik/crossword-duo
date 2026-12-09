@@ -4,7 +4,7 @@ import time
 import re
 
 def generate_mini_puzzle(max_seconds=15):
-    with open('/opt/data/crossword-p2p/scored_words.json', 'r') as f:
+    with open('/opt/data/crossword-p2p/generator/scored_words.json', 'r') as f:
         data = json.load(f)
 
     # Standard 180-degree symmetrical 5x5 Mini layouts ('.' = black square)

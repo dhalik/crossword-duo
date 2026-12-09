@@ -3,7 +3,7 @@ import random
 import time
 
 def generate_5x5_mini():
-    with open('/opt/data/crossword-p2p/mini_wordlist.json', 'r') as f:
+    with open('/opt/data/crossword-p2p/generator/mini_wordlist.json', 'r') as f:
         data = json.load(f)
 
     # High priority common words

@@ -80,45 +80,6 @@
     "path": "puzzles/standard/ohio.json"
   },
   {
-    "id": "standard-crossing-the-line",
-    "title": "Crossing the Line",
-    "author": "David Alfred Bywaters",
-    "type": "standard",
-    "difficulty": "Medium",
-    "rating": 4.8,
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-crossing-the-line.json"
-  },
-  {
-    "id": "standard-don-honey-bee",
-    "title": "Bee Ball",
-    "author": "Samuel A. Donaldson",
-    "type": "standard",
-    "difficulty": "Medium",
-    "rating": 4.9,
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-don-honey-bee.json"
-  },
-  {
-    "id": "standard-high-school-drama",
-    "title": "High School Drama",
-    "author": "Todd Gross",
-    "type": "standard",
-    "difficulty": "Medium",
-    "rating": 4.8,
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-high-school-drama.json"
-  },
-  {
     "id": "what-a-show",
     "title": "What a show!",
     "author": "Richard Strong Bowen",
