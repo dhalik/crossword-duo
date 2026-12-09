@@ -136,6 +136,7 @@ def gemini_json_request(prompt, api_key, timeout=30):
         "generationConfig": {
             "temperature": 0.8,
             "responseMimeType": "application/json",
+            "thinkingConfig": {"thinkingBudget": 0},
         },
     }
     req = urllib.request.Request(
