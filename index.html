@@ -437,8 +437,14 @@
 <body>
 
   <header>
-    <div class="brand">CROSSWORD <span>DUO</span></div>
-    <div id="connection-status" class="status-badge" style="display: none;">Solo</div>
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <button id="btn-exit-game" class="btn btn-secondary" style="display: none; padding: 4px 10px; font-size: 0.75rem; margin: 0; background: #1e293b; border-color: #334155; color: #cbd5e1;">Exit</button>
+      <div class="brand" style="cursor: pointer;" onclick="if(document.getElementById('game-view').style.display !== 'none') returnToLobby();">CROSSWORD <span>DUO</span></div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 8px;">
+      <div id="header-puzzle-title" style="font-size: 0.8rem; color: #94a3b8; font-weight: 500; display: none; max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"></div>
+      <div id="connection-status" class="status-badge" style="display: none;">Solo</div>
+    </div>
   </header>
 
   <!-- LOBBY VIEW -->
@@ -461,48 +467,47 @@
         <h3 style="margin: 0; font-size: 1.1rem; font-weight: 600;">Two-Player Co-Op</h3>
         <span style="font-size: 0.75rem; color: var(--text-muted);">Live Sync</span>
       </div>
-      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">One player receives Across clues, the other Down. Swap anytime.</p>
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">One player receives Across clues, the other Down. Real-time peer sync.</p>
       
       <div id="host-start-panel" style="display: flex; gap: 8px;">
-        <button id="btn-create-room" class="btn btn-secondary" style="flex: 1;">Host Room</button>
+        <button id="btn-create-room" class="btn btn-primary" style="flex: 1;">Create Room</button>
       </div>
 
       <div id="host-code-panel" style="display: none; text-align: center; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border);">
         <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Share this room code with your partner:</p>
-        <div id="room-code-val" class="room-code-display">----</div>
-        <p style="margin-top: 8px; font-size: 0.8rem; color: #60a5fa;">Waiting for partner to connect...</p>
+        <div id="room-code-val" class="room-code-display" style="font-size: 1.8rem; font-weight: 700; letter-spacing: 4px; color: #60a5fa; margin: 10px 0;">----</div>
+        <p style="margin-top: 8px; font-size: 0.8rem; color: #94a3b8;">Waiting for partner to connect...</p>
       </div>
 
-      <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);">
-        <label style="font-size: 0.8rem; color: var(--text-muted); display: block; margin-bottom: 6px;">Or join a friend's room:</label>
-        <div style="display: flex; gap: 8px;">
-          <input type="text" id="join-room-code" class="input-code" maxlength="4" placeholder="CODE" style="margin-bottom: 0; text-transform: uppercase;">
-          <button id="btn-join-room" class="btn btn-secondary" style="white-space: nowrap;">Join</button>
-        </div>
+      <div style="position: relative; display: flex; align-items: center; justify-content: center; margin: 16px 0;">
+        <div style="position: absolute; width: 100%; height: 1px; background: var(--border);"></div>
+        <span style="position: relative; background: var(--bg-card); padding: 0 10px; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">or join</span>
+      </div>
+
+      <div style="display: flex; gap: 8px;">
+        <input type="text" id="join-room-code" placeholder="ROOM CODE" maxlength="4" style="flex: 1; margin-bottom: 0; text-transform: uppercase; text-align: center; font-weight: 700; letter-spacing: 2px;">
+        <button id="btn-join-room" class="btn btn-secondary" style="margin-bottom: 0;">Join</button>
       </div>
     </div>
 
-    <!-- ARCHIVE / ALL PUZZLES -->
-    <div class="card" style="background: #111827;">
-      <h3 style="margin: 0 0 6px 0; font-size: 1.05rem; font-weight: 600;">Puzzle Archive</h3>
-      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">Browse past Minis or solve standard 15x15 puzzles.</p>
-      <div style="display: flex; gap: 8px;">
-        <select id="puzzle-selector" class="input-code" style="text-align: left; letter-spacing: normal; font-size: 0.9rem; padding: 10px; margin-bottom: 0; flex: 1;">
-          <option value="mini">Random Mini (5x5)</option>
-          <option value="standard">Standard Full (15x15)</option>
+    <!-- PUZZLE ARCHIVE SECTION -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
+        <div class="section-title" style="margin-bottom: 0;">Puzzle Archive</div>
+        <span style="font-size: 0.75rem; color: var(--text-muted);" id="archive-count">Loading...</span>
+      </div>
+      
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <select id="puzzle-selector" style="width: 100%; padding: 10px 12px; background: #0b0f19; color: var(--text-main); border: 1px solid var(--border); border-radius: 8px; font-size: 0.85rem;">
+          <option value="mini-2026-12-09">Today's Mini · 5x5</option>
         </select>
-        <button id="btn-solo-play" class="btn btn-secondary" style="white-space: nowrap;">Load</button>
+        <button id="btn-solo-play" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Play Selected Puzzle</button>
       </div>
     </div>
   </div>
 
   <!-- GAME VIEW -->
   <div id="game-view">
-    <div id="game-nav-bar" style="display: flex; justify-content: space-between; align-items: center; background: #0b0f19; padding: 10px 16px; border-bottom: 1px solid var(--border);">
-      <button id="btn-return-lobby" class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.8rem; margin: 0;">← Lobby</button>
-      <div id="active-puzzle-name" style="font-size: 0.85rem; font-weight: 600; color: #94a3b8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 60%;">Crossword Duo</div>
-    </div>
-
     <div id="finished-review-bar">
       <span style="color: #60a5fa; font-weight: 600;">Finished Puzzle Review</span>
       <button id="btn-back-to-win" class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.8rem; margin: 0;">Summary Screen</button>
@@ -1050,13 +1055,26 @@
       }
       gameView.style.display = 'none';
       lobbyView.style.display = 'flex';
+      
+      // Reset Co-op panels if they were left open
+      const hostStart = document.getElementById('host-start-panel');
+      if (hostStart) hostStart.style.display = 'flex';
+      const hostCode = document.getElementById('host-code-panel');
+      if (hostCode) hostCode.style.display = 'none';
+
+      // Update top header for lobby mode
+      const exitBtn = document.getElementById('btn-exit-game');
+      if (exitBtn) exitBtn.style.display = 'none';
+      const hdrTitle = document.getElementById('header-puzzle-title');
+      if (hdrTitle) hdrTitle.style.display = 'none';
+      
       statusBadge.style.display = 'none';
       statusBadge.textContent = 'Offline';
     }
 
-    const btnReturnLobby = document.getElementById('btn-return-lobby');
-    if (btnReturnLobby) {
-      btnReturnLobby.onclick = returnToLobby;
+    const btnExit = document.getElementById('btn-exit-game');
+    if (btnExit) {
+      btnExit.onclick = returnToLobby;
     }
 
     /* --- GAME LAUNCH & UI SETUP --- */
@@ -1066,9 +1084,13 @@
       lobbyView.style.display = 'none';
       gameView.style.display = 'flex';
       
-      const titleEl = document.getElementById('active-puzzle-name');
-      if (titleEl && puzzle) {
-        titleEl.textContent = puzzle.title || 'Crossword Duo';
+      // Update top header for in-game mode
+      const exitBtn = document.getElementById('btn-exit-game');
+      if (exitBtn) exitBtn.style.display = 'inline-block';
+      const hdrTitle = document.getElementById('header-puzzle-title');
+      if (hdrTitle && puzzle) {
+        hdrTitle.textContent = puzzle.title || '';
+        hdrTitle.style.display = 'inline-block';
       }
 
       // Always initialize empty grid letters for the new puzzle
