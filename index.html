@@ -236,7 +236,8 @@
       transform-origin: top left;
     }
     .cell.black {
-      background: var(--cell-black);
+      background: var(--cell-black) !important;
+      border-color: #1e293b !important;
       cursor: default;
     }
     .cell.highlight {
@@ -403,7 +404,7 @@
 
   <header>
     <div class="brand">CROSSWORD <span>DUO</span></div>
-    <div id="connection-status" class="status-badge">Offline</div>
+    <div id="connection-status" class="status-badge" style="display: none;">Solo</div>
   </header>
 
   <!-- LOBBY VIEW -->
@@ -680,6 +681,7 @@
     };
 
     /* --- GAME STATE --- */
+    let puzzle = NYT_MINI_PUZZLE;
     let puzzleManifest = [];
     let userRole = 'all'; // 'across', 'down', or 'all'
     let currentLetters = [];
@@ -738,7 +740,22 @@
     }
 
     function normalizePuzzle(p) {
-      if (!p || !p.clues) return;
+      if (!p) return;
+      
+      // Auto-extract blackCells from grid array if not present
+      if (!p.blackCells && p.grid) {
+        p.blackCells = [];
+        for (let r = 0; r < p.size.rows; r++) {
+          for (let c = 0; c < p.size.cols; c++) {
+            const v = p.grid[r][c];
+            if (v === '.' || v === ':' || v === '#') {
+              p.blackCells.push([r, c]);
+            }
+          }
+        }
+      }
+
+      if (!p.clues) return;
       if (p.clues.across) {
         p.clues.across.forEach(c => { c.dir = 'across'; });
       }
@@ -765,6 +782,7 @@
     const clueProgressEl = document.getElementById('clue-progress');
     const swapBtn = document.getElementById('btn-request-swap');
     const swapBanner = document.getElementById('swap-banner');
+    const roleBanner = document.querySelector('.role-banner');
 
     /* --- SERVICE WORKER & CACHE CLEARING --- */
     if ('serviceWorker' in navigator) {
@@ -791,6 +809,7 @@
     // Host Game (Defaults to Today's Mini)
     document.getElementById('btn-create-room').onclick = async () => {
       const selectedId = document.getElementById('puzzle-selector').value || 'mini';
+      statusBadge.style.display = 'inline-block';
       statusBadge.textContent = 'Loading puzzle...';
       puzzle = await pickAndLoadPuzzle(selectedId);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
@@ -826,11 +845,12 @@
     // Join Game
     document.getElementById('btn-join-room').onclick = () => {
       const code = document.getElementById('join-room-code').value.trim().toUpperCase();
-      if (code.length < 4) {
-        alert('Please enter a 4-letter room code.');
+      if (code.length !== 4) {
+        alert('Please enter a valid 4-letter room code.');
         return;
       }
       
+      statusBadge.style.display = 'inline-block';
       statusBadge.textContent = 'Connecting...';
       statusBadge.className = 'status-badge connecting';
 
@@ -851,22 +871,29 @@
     const btnPlayToday = document.getElementById('btn-play-today');
     if (btnPlayToday) {
       btnPlayToday.onclick = async () => {
-        statusBadge.textContent = 'Loading today...';
+        btnPlayToday.textContent = 'Loading...';
+        btnPlayToday.disabled = true;
         puzzle = await pickAndLoadPuzzle('mini');
         currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
         userRole = 'all';
         launchGame('all');
+        btnPlayToday.textContent = "Play Today's Puzzle";
+        btnPlayToday.disabled = false;
       };
     }
 
     // Play Solo from Archive
     document.getElementById('btn-solo-play').onclick = async () => {
       const selectedId = document.getElementById('puzzle-selector').value;
-      statusBadge.textContent = 'Loading puzzle...';
+      const btn = document.getElementById('btn-solo-play');
+      btn.textContent = 'Loading...';
+      btn.disabled = true;
       puzzle = await pickAndLoadPuzzle(selectedId);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
       userRole = 'all';
       launchGame('all');
+      btn.textContent = 'Load';
+      btn.disabled = false;
     };
 
     function setupConnectionHandlers() {
@@ -937,6 +964,13 @@
       lobbyView.style.display = 'none';
       gameView.style.display = 'flex';
       
+      // Update top status badge to show active game mode
+      if (role === 'all') {
+        statusBadge.style.display = 'none';
+      } else {
+        statusBadge.style.display = 'inline-block';
+      }
+      
       updateRoleUI();
       buildGrid();
       initClueList();
@@ -964,15 +998,18 @@
         roleIndicator.className = 'role-tag role-across';
         activeDirection = 'across';
         swapBanner.style.display = 'flex';
+        roleBanner.style.display = 'flex';
       } else if (userRole === 'down') {
         roleIndicator.textContent = 'Down Clues';
         roleIndicator.className = 'role-tag role-down';
         activeDirection = 'down';
         swapBanner.style.display = 'flex';
+        roleBanner.style.display = 'flex';
       } else {
-        roleIndicator.textContent = 'Solo (All Clues)';
+        roleIndicator.textContent = 'Solo Play';
         roleIndicator.className = 'role-tag';
         swapBanner.style.display = 'none';
+        roleBanner.style.display = 'none';
       }
       document.getElementById('clue-list-title').textContent = 
         userRole === 'across' ? 'Your Clues (Across)' : 
@@ -981,8 +1018,14 @@
 
     /* --- GRID BUILDING & CELL SELECTION --- */
     function isBlackCell(r, c) {
-      if (!puzzle.blackCells) return false;
-      return puzzle.blackCells.some(([br, bc]) => br === r && bc === c);
+      if (puzzle.blackCells && puzzle.blackCells.length > 0) {
+        return puzzle.blackCells.some(([br, bc]) => br === r && bc === c);
+      }
+      if (puzzle.grid && puzzle.grid[r]) {
+        const val = puzzle.grid[r][c];
+        return val === '.' || val === ':' || val === '#';
+      }
+      return false;
     }
 
     function buildGrid() {
@@ -1025,7 +1068,7 @@
 
           const letterEl = document.createElement('span');
           letterEl.className = 'cell-letter';
-          letterEl.textContent = currentLetters[r][c];
+          letterEl.textContent = (currentLetters && currentLetters[r]) ? currentLetters[r][c] || '' : '';
           cell.appendChild(letterEl);
 
           cell.onclick = () => onCellClicked(r, c);
@@ -1191,9 +1234,9 @@
       for (let i = 0; i < clue.len; i++) {
         const r = clue.dir === 'across' ? clue.row : clue.row + i;
         const c = clue.dir === 'across' ? clue.col + i : clue.col;
-        word += currentLetters[r][c];
+        word += (currentLetters[r][c] || '');
       }
-      return word === clue.answer;
+      return word.toUpperCase() === (clue.answer || '').toUpperCase();
     }
 
     /* --- KEYBOARD & INPUT HANDLING --- */
