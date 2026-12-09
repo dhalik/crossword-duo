@@ -150,45 +150,66 @@ def gemini_json_request(prompt, api_key, timeout=30):
 
 
 def generate_theme_with_gemini(slot_lengths, api_key):
-    """Ask Gemini for a clever theme title, exact-length seed entries, and clues."""
+    """Ask Gemini to brainstorm a rich pool of theme entries, then let Python match exact slot lengths."""
+    if not api_key or not slot_lengths:
+        return None
+    unique_lens = sorted(set(slot_lengths))
     lengths_desc = ", ".join(str(l) for l in slot_lengths)
     prompt = f"""You are a witty, modern crossword constructor for Crossword Duo (think NYT Wednesday / Puzzmo).
-Propose a fresh, clever 15x15 crossword theme with {len(slot_lengths)} cohesive theme entries.
-Draw from pop culture, movies, music, TV, modern idioms, food, or clever wordplay/puns!
-The theme entries MUST have these exact letter counts (spaces and punctuation removed, A-Z only): [{lengths_desc}].
-Prefer lively multi-word phrases with normal English letters (avoid Q, X, Z, J where possible so crossings fill cleanly).
-CRITICAL: NEVER pad a word or phrase with extra dummy letters (like a trailing X, Z, or Q) to hit the letter count. Every entry must be a 100% real, natural English word or phrase — if a phrase is 14 letters, pick a different real 15-letter phrase instead!
+Propose a fresh, clever 15x15 crossword theme with a catchy title.
+Draw from pop culture, movies, music, TV, modern idioms, food, travel, or clever wordplay/puns!
+
+To make sure we have exact fits for our grid slots (target lengths: [{lengths_desc}]), brainstorm a pool of 16 cohesive theme entries (real, everyday words or lively multi-word phrases, spaces removed, A-Z only) aiming for lengths in {unique_lens}.
+CRITICAL: NEVER pad a word or phrase with extra dummy letters (like trailing X, Z, or Q). Every entry must be 100% real and natural!
 
 Return ONLY valid JSON in this exact format:
 {{
   "title": "Short Catchy Puzzle Title",
-  "entries": ["EXACTLENGTHENTRYONE", "EXACTLENGTHENTRYTWO"],
-  "clues": {{
-    "EXACTLENGTHENTRYONE": "Clever themed clue (max 10 words)",
-    "EXACTLENGTHENTRYTWO": "Clever themed clue (max 10 words)"
-  }}
+  "candidates": [
+    {{"entry": "REALPHRASEONE", "clue": "Clever themed clue (max 10 words)"}},
+    {{"entry": "REALPHRASETWO", "clue": "Clever themed clue (max 10 words)"}}
+  ]
 }}
 """
-    try:
-        res = gemini_json_request(prompt, api_key, timeout=25)
-        entries = [re.sub(r"[^A-Z]", "", e.upper()) for e in res.get("entries", [])]
-        # Reject any bogus trailing X/Q/Z padding (e.g. FIFTYFIFTYODDSX)
-        has_padding = any(len(e) >= 8 and e.endswith(("X", "Q")) and not e.endswith(("BOX", "FOX", "TAX", "MAX", "SIX", "MIX", "FIX", "WAX", "HEX", "VEX", "PIX", "TUX", "LUX", "SOX", "LOX", "REMIX", "MATRIX", "NETFLIX", "PHOENIX", "COMPLEX", "CLIMAX", "PARADOX", "SANDBOX", "JUKEBOX", "TOOLBOX", "MAILBOX", "CHATBOX", "BEATBOX")) for e in entries)
-        if has_padding:
-            print(f"[WARN] Rejected padded Gemini theme entries: {entries}", file=sys.stderr)
-            return None
-        if len(entries) == len(slot_lengths) and all(len(e) == l for e, l in zip(entries, slot_lengths)):
-            clues = {}
-            for k, v in res.get("clues", {}).items():
-                clues[re.sub(r"[^A-Z]", "", k.upper())] = v
-            return {
-                "title": res.get("title", "Crossword Duo Standard"),
-                "entries": entries,
-                "clues": clues,
-            }
-        print(f"[WARN] Gemini theme lengths mismatch: got {[len(e) for e in entries]}, wanted {slot_lengths}", file=sys.stderr)
-    except Exception as e:
-        print(f"[WARN] Gemini theme generation failed: {e}", file=sys.stderr)
+    for attempt in range(2):
+        try:
+            res = gemini_json_request(prompt, api_key, timeout=30)
+            raw_cands = res.get("candidates", [])
+            by_len = {}
+            for item in raw_cands:
+                e = re.sub(r"[^A-Z]", "", str(item.get("entry", "")).upper())
+                clue = str(item.get("clue", "")).strip()
+                if not e or len(e) < 8:
+                    continue
+                if e.endswith(("X", "Q")) and not e.endswith(("BOX", "FOX", "TAX", "MAX", "SIX", "MIX", "FIX", "WAX", "HEX", "VEX", "PIX", "TUX", "LUX", "SOX", "LOX", "REMIX", "MATRIX", "NETFLIX", "PHOENIX", "COMPLEX", "CLIMAX", "PARADOX", "SANDBOX", "JUKEBOX", "TOOLBOX", "MAILBOX", "CHATBOX", "BEATBOX")):
+                    continue
+                by_len.setdefault(len(e), []).append((e, clue))
+
+            used = set()
+            matched_entries = []
+            matched_clues = {}
+            ok = True
+            for target_l in slot_lengths:
+                pool = [x for x in by_len.get(target_l, []) if x[0] not in used]
+                if not pool:
+                    ok = False
+                    break
+                chosen_e, chosen_c = random.choice(pool)
+                used.add(chosen_e)
+                matched_entries.append(chosen_e)
+                if chosen_c:
+                    matched_clues[chosen_e] = chosen_c
+
+            if ok:
+                return {
+                    "title": res.get("title", "Crossword Duo Standard"),
+                    "entries": matched_entries,
+                    "clues": matched_clues,
+                }
+            got_lens = sorted(by_len.keys())
+            print(f"[WARN] Gemini theme pool attempt {attempt + 1} missed lengths {slot_lengths} (got {got_lens})", file=sys.stderr)
+        except Exception as e:
+            print(f"[WARN] Gemini theme generation attempt {attempt + 1} failed: {e}", file=sys.stderr)
     return None
 
 
