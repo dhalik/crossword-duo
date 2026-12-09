@@ -498,9 +498,14 @@
 
   <!-- GAME VIEW -->
   <div id="game-view">
+    <div id="game-nav-bar" style="display: flex; justify-content: space-between; align-items: center; background: #0b0f19; padding: 10px 16px; border-bottom: 1px solid var(--border);">
+      <button id="btn-return-lobby" class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.8rem; margin: 0;">← Lobby</button>
+      <div id="active-puzzle-name" style="font-size: 0.85rem; font-weight: 600; color: #94a3b8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 60%;">Crossword Duo</div>
+    </div>
+
     <div id="finished-review-bar">
       <span style="color: #60a5fa; font-weight: 600;">Finished Puzzle Review</span>
-      <button id="btn-back-to-win" class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.8rem;">Summary Screen</button>
+      <button id="btn-back-to-win" class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.8rem; margin: 0;">Summary Screen</button>
     </div>
 
     <div class="role-banner">
@@ -599,7 +604,7 @@
         <!-- View Finished Puzzle -->
         <button id="btn-view-finished" class="btn btn-secondary" style="flex: 1; padding: 10px 8px; font-size: 0.85rem;">View Board</button>
         <!-- Return to Menu -->
-        <button id="btn-win-restart" class="btn btn-secondary" onclick="location.reload()" style="flex: 1; padding: 10px 8px; font-size: 0.85rem;">New Puzzle</button>
+        <button id="btn-win-restart" class="btn btn-secondary" style="flex: 1; padding: 10px 8px; font-size: 0.85rem;">New Puzzle</button>
       </div>
 
       <!-- Wordle-like Game Link preview -->
@@ -756,7 +761,7 @@
     let activeDirection = 'across'; // 'across' or 'down'
 
     // Fetch puzzle manifest (lightweight index)
-    fetch('./puzzles/manifest.json?t=' + Date.now())
+    fetch('puzzles/manifest.json?t=' + Date.now())
       .then(res => res.json())
       .then(list => {
         puzzleManifest = list;
@@ -794,7 +799,7 @@
           choice = matching.length > 0 ? matching[0] : puzzleManifest[0];
         }
         try {
-          const res = await fetch('./' + choice.path + '?t=' + Date.now());
+          const res = await fetch(choice.path + '?t=' + Date.now());
           const data = await res.json();
           normalizePuzzle(data);
           return data;
@@ -1025,6 +1030,35 @@
       }
     }
 
+    function resetGameState() {
+      if (timerInterval) clearInterval(timerInterval);
+      isPuzzleSolved = false;
+      startTime = null;
+      totalSolveSeconds = 0;
+      selectedCell = { r: 0, c: 0 };
+      activeDirection = 'across';
+      currentLetters = [];
+      document.getElementById('win-modal').style.display = 'none';
+      const reviewBar = document.getElementById('finished-review-bar');
+      if (reviewBar) reviewBar.style.display = 'none';
+    }
+
+    function returnToLobby() {
+      resetGameState();
+      if (conn && conn.open) {
+        conn.close();
+      }
+      gameView.style.display = 'none';
+      lobbyView.style.display = 'flex';
+      statusBadge.style.display = 'none';
+      statusBadge.textContent = 'Offline';
+    }
+
+    const btnReturnLobby = document.getElementById('btn-return-lobby');
+    if (btnReturnLobby) {
+      btnReturnLobby.onclick = returnToLobby;
+    }
+
     /* --- GAME LAUNCH & UI SETUP --- */
     function launchGame(role) {
       userRole = role;
@@ -1032,6 +1066,14 @@
       lobbyView.style.display = 'none';
       gameView.style.display = 'flex';
       
+      const titleEl = document.getElementById('active-puzzle-name');
+      if (titleEl && puzzle) {
+        titleEl.textContent = puzzle.title || 'Crossword Duo';
+      }
+
+      // Always initialize empty grid letters for the new puzzle
+      currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
+
       // Start solve timer
       startTime = Date.now();
       if (timerInterval) clearInterval(timerInterval);
@@ -1044,6 +1086,7 @@
       // Reset review bar
       const reviewBar = document.getElementById('finished-review-bar');
       if (reviewBar) reviewBar.style.display = 'none';
+      document.getElementById('win-modal').style.display = 'none';
       
       // Update top status badge to show active game mode
       if (role === 'all') {
@@ -1619,6 +1662,12 @@
           alert('Share text:\n\n' + text);
         }
       };
+    }
+
+    // New Puzzle / Return to Menu
+    const btnWinRestart = document.getElementById('btn-win-restart');
+    if (btnWinRestart) {
+      btnWinRestart.onclick = returnToLobby;
     }
 
     // View Finished Puzzle (hides modal and exposes completed board)
