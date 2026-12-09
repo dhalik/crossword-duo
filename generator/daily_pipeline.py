@@ -71,15 +71,16 @@ FALLBACK_CLUES = {
 }
 
 def load_vocabulary(repo_root):
-    scored_path = os.path.join(repo_root, 'generator', 'scored_words.json')
-    with open(scored_path, 'r') as f:
+    wl_path = os.path.join(repo_root, 'generator', 'standard_wordlist.json')
+    with open(wl_path, 'r') as f:
         data = json.load(f)
-    common = set(data.get('common', []))
-    words_5 = [w for w in data.get('5', []) if w in common]
-    return words_5
+    tier1 = data.get('tier1', {})
+    words_3 = set(tier1.get('3', []))
+    words_5 = list(tier1.get('5', []))
+    return words_3, words_5
 
-def generate_5x5_matrix(words_5):
-    """Generates a 5x5 symmetrical mini grid with vetted common vocabulary."""
+def generate_5x5_matrix(words_3, words_5):
+    """Generates a 5x5 symmetrical mini grid using Spread the Word(list) Tier-1 vocabulary."""
     f5_pos = [{c: [] for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'} for _ in range(5)]
     for w in words_5:
         for i, ch in enumerate(w):
@@ -94,9 +95,9 @@ def generate_5x5_matrix(words_5):
             for w_r3 in shuffled:
                 if w_r3 in (w_r1, w_r2): continue
                 d0 = w_r1[0] + w_r2[0] + w_r3[0]
-                if d0 not in VETTED_3: continue
+                if d0 not in words_3: continue
                 d4 = w_r1[4] + w_r2[4] + w_r3[4]
-                if d4 not in VETTED_3: continue
+                if d4 not in words_3: continue
 
                 c1 = [w for w in f5_pos[1][w_r1[1]] if w[2] == w_r2[1] and w[3] == w_r3[1]]
                 if not c1: continue
@@ -109,9 +110,9 @@ def generate_5x5_matrix(words_5):
                     for d2 in c2:
                         for d3 in c3:
                             r0 = d1[0] + d2[0] + d3[0]
-                            if r0 not in VETTED_3: continue
+                            if r0 not in words_3: continue
                             r4 = d1[4] + d2[4] + d3[4]
-                            if r4 not in VETTED_3: continue
+                            if r4 not in words_3: continue
 
                             all_words = [r0, w_r1, w_r2, w_r3, r4, d0, d1, d2, d3, d4]
                             if len(set(all_words)) == 10:
@@ -148,7 +149,9 @@ Write concise, clever, accurate crossword clues (max 8 words each) for the follo
 
 CRITICAL RULES:
 1. NEVER include the answer word or any direct derivative in the clue.
-2. Return ONLY a valid JSON object mapping each UPPERCASE word to its clue string.
+2. Use fun pop culture, movies, music, TV, and wordplay angles whenever an answer fits.
+3. Some entries are multi-word phrases run together without spaces (e.g., ATALL = "at all", NOWAY = "no way"); recognize and clue them naturally as phrases.
+4. Return ONLY a valid JSON object mapping each UPPERCASE word to its clue string.
 Example format:
 {{"WORD": "A short clever clue here"}}
 """
@@ -175,10 +178,10 @@ Example format:
 
 def build_puzzle(target_date_str=None):
     repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-    words_5 = load_vocabulary(repo_root)
+    words_3, words_5 = load_vocabulary(repo_root)
     
     print("[1/4] Generating 5x5 matrix...")
-    matrix = generate_5x5_matrix(words_5)
+    matrix = generate_5x5_matrix(words_3, words_5)
     if not matrix:
         raise RuntimeError("Could not find a valid 5x5 matrix configuration.")
 
