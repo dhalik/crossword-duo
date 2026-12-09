@@ -1268,11 +1268,19 @@
         hdrTitle.style.display = 'inline-block';
       }
 
-      // Always initialize empty grid letters for the new puzzle
-      currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
+      // Restore saved progress from localStorage if available, otherwise start empty
+      let savedElapsed = 0;
+      const saved = loadPuzzleProgress(puzzle.id);
+      if (saved && Array.isArray(saved.letters) && saved.letters.length === puzzle.size.rows && saved.letters[0].length === puzzle.size.cols) {
+        currentLetters = saved.letters;
+        savedElapsed = saved.elapsed || 0;
+      } else {
+        currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
+      }
 
-      // Start solve timer
-      startTime = Date.now();
+      // Start solve timer (resuming from savedElapsed if any)
+      startTime = Date.now() - savedElapsed * 1000;
+      totalSolveSeconds = savedElapsed;
       if (timerInterval) clearInterval(timerInterval);
       timerInterval = setInterval(() => {
         if (!isPuzzleSolved && startTime) {
@@ -1511,7 +1519,7 @@
           for (let i = 0; i < clue.len; i++) {
             const r = clue.dir === 'across' ? clue.row : clue.row + i;
             const c = clue.dir === 'across' ? clue.col + i : clue.col;
-            if (!gridState[r] || !gridState[r][c]) {
+            if (!currentLetters[r] || !currentLetters[r][c]) {
               targetR = r;
               targetC = c;
               break;
@@ -1611,9 +1619,30 @@
       }
     });
 
+    function savePuzzleProgress() {
+      if (!puzzle || !puzzle.id || !currentLetters || !currentLetters.length) return;
+      try {
+        localStorage.setItem('crossword_duo_progress_' + puzzle.id, JSON.stringify({
+          letters: currentLetters,
+          elapsed: totalSolveSeconds || 0
+        }));
+      } catch (e) {}
+    }
+
+    function loadPuzzleProgress(puzzleId) {
+      if (!puzzleId) return null;
+      try {
+        const raw = localStorage.getItem('crossword_duo_progress_' + puzzleId);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        return null;
+      }
+    }
+
     function setLetter(r, c, letter) {
       currentLetters[r][c] = letter;
       updateCellDisplay(r, c);
+      savePuzzleProgress();
       
       // Broadcast to partner over WebRTC
       if (conn && conn.open) {
