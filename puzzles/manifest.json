@@ -26,12 +26,12 @@
     "path": "puzzles/minis/flower-power.json"
   },
   {
-    "id": "standard-escape-claws",
+    "id": "escape-claws",
     "title": "Escape Claws",
     "author": "Richard Strong Bowen\n",
     "type": "standard",
     "difficulty": "Medium",
-    "rating": 4.7,
+    "rating": 4.8,
     "size": {
       "rows": 15,
       "cols": 15
@@ -39,12 +39,12 @@
     "path": "puzzles/standard/escape-claws.json"
   },
   {
-    "id": "standard-fruit-loops",
+    "id": "fruit-loops",
     "title": "Fruit Loops",
     "author": "Richard Strong Bowen",
     "type": "standard",
     "difficulty": "Medium",
-    "rating": 4.7,
+    "rating": 4.8,
     "size": {
       "rows": 15,
       "cols": 15
@@ -52,12 +52,12 @@
     "path": "puzzles/standard/fruit-loops.json"
   },
   {
-    "id": "standard-great-abs",
+    "id": "great-abs",
     "title": "Great Abs!",
     "author": "Richard Strong Bowen",
     "type": "standard",
     "difficulty": "Medium",
-    "rating": 4.7,
+    "rating": 4.8,
     "size": {
       "rows": 15,
       "cols": 15
@@ -65,12 +65,12 @@
     "path": "puzzles/standard/great-abs.json"
   },
   {
-    "id": "standard-ohio",
+    "id": "ohio",
     "title": "Ohio",
     "author": "Rob Sale and Richard Strong Bowen",
     "type": "standard",
     "difficulty": "Medium",
-    "rating": 4.7,
+    "rating": 4.8,
     "size": {
       "rows": 15,
       "cols": 15
@@ -78,51 +78,51 @@
     "path": "puzzles/standard/ohio.json"
   },
   {
-    "id": "standard-standard-crossing-the-line",
+    "id": "standard-crossing-the-line",
     "title": "Crossing the Line",
     "author": "David Alfred Bywaters",
     "type": "standard",
     "difficulty": "Medium",
     "rating": 4.8,
     "size": {
-      "cols": 15,
-      "rows": 15
+      "rows": 15,
+      "cols": 15
     },
     "path": "puzzles/standard/standard-crossing-the-line.json"
   },
   {
-    "id": "standard-standard-don-honey-bee",
+    "id": "standard-don-honey-bee",
     "title": "Bee Ball",
     "author": "Samuel A. Donaldson",
     "type": "standard",
     "difficulty": "Medium",
     "rating": 4.9,
     "size": {
-      "cols": 15,
-      "rows": 15
+      "rows": 15,
+      "cols": 15
     },
     "path": "puzzles/standard/standard-don-honey-bee.json"
   },
   {
-    "id": "standard-standard-high-school-drama",
+    "id": "standard-high-school-drama",
     "title": "High School Drama",
     "author": "Todd Gross",
     "type": "standard",
     "difficulty": "Medium",
     "rating": 4.8,
     "size": {
-      "cols": 15,
-      "rows": 15
+      "rows": 15,
+      "cols": 15
     },
     "path": "puzzles/standard/standard-high-school-drama.json"
   },
   {
-    "id": "standard-what-a-show",
+    "id": "what-a-show",
     "title": "What a show!",
     "author": "Richard Strong Bowen",
     "type": "standard",
     "difficulty": "Medium",
-    "rating": 4.7,
+    "rating": 4.8,
     "size": {
       "rows": 15,
       "cols": 15
