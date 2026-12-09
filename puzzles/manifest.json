@@ -189,5 +189,19 @@
       "cols": 15
     },
     "path": "puzzles/standard/standard-2026-12-17.json"
+  },
+  {
+    "id": "standard-2026-12-18",
+    "title": "Lucky Thirteen",
+    "author": "Crossword Duo",
+    "date": "2026-12-18",
+    "type": "standard",
+    "difficulty": "Medium",
+    "rating": 4.8,
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/standard-2026-12-18.json"
   }
 ]
