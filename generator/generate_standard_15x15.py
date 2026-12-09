@@ -174,7 +174,7 @@ Return ONLY valid JSON in this exact format:
 }
 """
     try:
-        res = gemini_json_request(prompt, api_key, timeout=30)
+        res = gemini_json_request(prompt, api_key, timeout=90)
         raw_cands = res.get("candidates", [])
         by_len = {}
         for item in raw_cands:
@@ -239,7 +239,7 @@ Return ONLY valid JSON in this exact format:
 """
     for attempt in range(2):
         try:
-            res = gemini_json_request(prompt, api_key, timeout=30)
+            res = gemini_json_request(prompt, api_key, timeout=90)
             raw_cands = res.get("candidates", [])
             by_len = {}
             for item in raw_cands:
