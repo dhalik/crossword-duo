@@ -292,11 +292,13 @@
 
     /* Hidden input to drive mobile keyboard */
     #mobile-key-input {
-      position: absolute;
+      position: fixed;
       opacity: 0;
       pointer-events: none;
-      top: -100px;
-      left: -100px;
+      bottom: 0;
+      left: 0;
+      width: 1px;
+      height: 1px;
     }
 
     /* Modal / Switch Banner */
@@ -346,15 +348,11 @@
   <!-- LOBBY VIEW -->
   <div id="lobby-view">
     <div class="card">
-      <h2>Select Puzzle</h2>
-      <p>Choose a quick 5x5 Mini or a classic 15x15 standard crossword (from .puz files):</p>
+      <h2>Puzzle Size</h2>
+      <p>Select puzzle type (a random puzzle will be chosen):</p>
       <select id="puzzle-selector" class="input-code" style="text-align: left; letter-spacing: normal; font-size: 0.95rem; padding: 10px; cursor: pointer;">
-        <option value="mini">⚡ NYT Mini (5x5) - Flower Power</option>
-        <option value="what_a_show">🎭 What a show! (15x15) by R.S. Bowen</option>
-        <option value="fruitloops">🥣 Fruit Loops (15x15) by R.S. Bowen</option>
-        <option value="great_abs">💪 Great Abs! (15x15) by R.S. Bowen</option>
-        <option value="escape_claws">🐾 Escape Claws (15x15) by R.S. Bowen</option>
-        <option value="ohio">🌰 Ohio (15x15) by R. Sale & R.S. Bowen</option>
+        <option value="mini">Mini (5x5)</option>
+        <option value="standard">Standard Full (15x15)</option>
       </select>
     </div>
 
@@ -557,7 +555,7 @@
 
     /* --- GAME STATE --- */
     let puzzle = NYT_MINI_PUZZLE;
-    let loadedPuzzles = { mini: NYT_MINI_PUZZLE };
+    let standardPuzzles = [];
     let userRole = 'all'; // 'across', 'down', or 'all'
     let currentLetters = [];
     let selectedCell = { r: 0, c: 0 };
@@ -567,15 +565,17 @@
     fetch('./puzzles.json')
       .then(res => res.json())
       .then(list => {
-        list.forEach(p => {
-          if (p.title.includes('What a show')) loadedPuzzles['what_a_show'] = p;
-          else if (p.title.includes('Fruit Loops')) loadedPuzzles['fruitloops'] = p;
-          else if (p.title.includes('Great Abs')) loadedPuzzles['great_abs'] = p;
-          else if (p.title.includes('Escape Claws')) loadedPuzzles['escape_claws'] = p;
-          else if (p.title.includes('Ohio')) loadedPuzzles['ohio'] = p;
-        });
+        standardPuzzles = list;
       })
       .catch(e => console.log('Loaded without external puzzles:', e));
+
+    function pickRandomPuzzle(type) {
+      if (type === 'standard' && standardPuzzles.length > 0) {
+        const idx = Math.floor(Math.random() * standardPuzzles.length);
+        return standardPuzzles[idx];
+      }
+      return NYT_MINI_PUZZLE;
+    }
 
     // PeerJS instance & connection
     let peer = null;
@@ -597,9 +597,18 @@
     const swapBtn = document.getElementById('btn-request-swap');
     const swapBanner = document.getElementById('swap-banner');
 
-    /* --- INITIALIZATION & NETWORKING --- */
+    /* --- SERVICE WORKER & CACHE CLEARING --- */
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.getRegistrations().then(regs => {
+        for (let reg of regs) {
+          reg.unregister();
+        }
+      });
+      if ('caches' in window) {
+        caches.keys().then(names => {
+          for (let name of names) caches.delete(name);
+        });
+      }
     }
     function generateRoomCode() {
       const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -612,10 +621,8 @@
 
     // Host Game
     document.getElementById('btn-create-room').onclick = () => {
-      const selectedKey = document.getElementById('puzzle-selector').value;
-      if (loadedPuzzles[selectedKey]) {
-        puzzle = loadedPuzzles[selectedKey];
-      }
+      const selectedType = document.getElementById('puzzle-selector').value;
+      puzzle = pickRandomPuzzle(selectedType);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
 
       const roomCode = generateRoomCode();
@@ -683,10 +690,8 @@
 
     // Play Solo
     document.getElementById('btn-solo-play').onclick = () => {
-      const selectedKey = document.getElementById('puzzle-selector').value;
-      if (loadedPuzzles[selectedKey]) {
-        puzzle = loadedPuzzles[selectedKey];
-      }
+      const selectedType = document.getElementById('puzzle-selector').value;
+      puzzle = pickRandomPuzzle(selectedType);
       currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
       userRole = 'all';
       launchGame('all');
@@ -909,7 +914,10 @@
         const listItem = document.getElementById(`clue-${clue.dir}-${clue.num}`);
         if (listItem) {
           listItem.classList.add('active');
-          listItem.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          // Scroll inside the clue container only without jumping the main window
+          const container = clueListEl;
+          const topPos = listItem.offsetTop - container.offsetTop;
+          container.scrollTo({ top: topPos, behavior: 'smooth' });
         }
       } else {
         activeClueLabel.textContent = "CO-OP DUO";
@@ -964,7 +972,7 @@
 
     /* --- KEYBOARD & INPUT HANDLING --- */
     function focusKeyboard() {
-      mobileKeyInput.focus();
+      mobileKeyInput.focus({ preventScroll: true });
     }
 
     function setLetter(r, c, letter) {
