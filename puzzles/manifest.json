@@ -39,19 +39,6 @@
     "author": "Crossword Duo"
   },
   {
-    "id": "mini-fresh-start",
-    "title": "Fresh Start",
-    "date": "2026-12-10",
-    "type": "mini",
-    "difficulty": "Easy",
-    "size": {
-      "rows": 5,
-      "cols": 5
-    },
-    "path": "puzzles/minis/fresh-start.json",
-    "author": "Crossword Duo"
-  },
-  {
     "id": "mini-2026-12-08",
     "title": "Flower Power",
     "date": "2026-12-08",
