@@ -150,8 +150,8 @@ def gemini_json_request(prompt, api_key, timeout=30):
         return json.loads(text)
 
 
-def brainstorm_theme_pool_with_gemini(api_key):
-    """Ask Gemini to brainstorm a fresh theme + 24 cohesive entries (8-15 letters), zero padding."""
+def brainstorm_theme_pool_with_gemini(api_key, valid_by_len=None):
+    """Ask Gemini to brainstorm a fresh theme + 26 cohesive entries, strictly validated against Spread the Word(list)."""
     if not api_key:
         return None
     prompt = """You are a witty, modern crossword constructor for Crossword Duo (think NYT Wednesday / Puzzmo).
@@ -163,7 +163,7 @@ Brainstorm a pool of cohesive theme entries (real, everyday words or lively mult
 - 10 entries that are 8 letters long
 - 6 entries that are 13 letters long
 
-CRITICAL: NEVER pad a word or phrase with extra dummy letters (like trailing X, Z, or Q). Every entry must be 100% real and natural!
+CRITICAL: NEVER pad or clip/truncate a word or phrase to hit the letter count. Every entry must be 100% real, complete, and spelled properly!
 
 Return ONLY valid JSON in this exact format:
 {
@@ -174,22 +174,27 @@ Return ONLY valid JSON in this exact format:
   ]
 }
 """
-    try:
-        res = gemini_json_request(prompt, api_key, timeout=90)
-        raw_cands = res.get("candidates", [])
-        by_len = {}
-        for item in raw_cands:
-            e = re.sub(r"[^A-Z]", "", str(item.get("entry", "")).upper())
-            clue = str(item.get("clue", "")).strip()
-            if not e or not (8 <= len(e) <= 15):
-                continue
-            if e.endswith(("X", "Q")) and not e.endswith(("BOX", "FOX", "TAX", "MAX", "SIX", "MIX", "FIX", "WAX", "HEX", "VEX", "PIX", "TUX", "LUX", "SOX", "LOX", "REMIX", "MATRIX", "NETFLIX", "PHOENIX", "COMPLEX", "CLIMAX", "PARADOX", "SANDBOX", "JUKEBOX", "TOOLBOX", "MAILBOX", "CHATBOX", "BEATBOX")):
-                continue
-            by_len.setdefault(len(e), []).append((e, clue))
-        return {"title": res.get("title", "Crossword Duo Standard"), "by_len": by_len}
-    except Exception as e:
-        print(f"[WARN] Gemini theme pool brainstorm failed: {e}", file=sys.stderr)
-        return None
+    valid_sets = {l: set(ws) for l, ws in (valid_by_len or {}).items()}
+    for attempt in range(2):
+        try:
+            res = gemini_json_request(prompt, api_key, timeout=90)
+            raw_cands = res.get("candidates", [])
+            by_len = {}
+            for item in raw_cands:
+                e = re.sub(r"[^A-Z]", "", str(item.get("entry", "")).upper())
+                clue = str(item.get("clue", "")).strip()
+                if not e or not (8 <= len(e) <= 15):
+                    continue
+                # Strict dictionary check: must be a real, complete entry in Spread the Word(list)
+                if valid_sets and e not in valid_sets.get(len(e), set()):
+                    continue
+                by_len.setdefault(len(e), []).append((e, clue))
+            if any(len(v) >= 2 for v in by_len.values()):
+                return {"title": res.get("title", "Crossword Duo Standard"), "by_len": by_len}
+            print(f"[WARN] Gemini theme pool attempt {attempt + 1} had no verified pairs after dictionary check", file=sys.stderr)
+        except Exception as e:
+            print(f"[WARN] Gemini theme pool brainstorm attempt {attempt + 1} failed: {e}", file=sys.stderr)
+    return None
 
 
 def match_pool_to_lengths(pool_data, slot_lengths):
@@ -529,7 +534,7 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
         slots, theme_slot_indices, theme_lengths = [], [], []
         if api_key:
             print("[1/4] Brainstorming fresh theme pool with Gemini (theme-first)...")
-            pool_data = brainstorm_theme_pool_with_gemini(api_key)
+            pool_data = brainstorm_theme_pool_with_gemini(api_key, valid_by_len=all_by_len)
             if pool_data:
                 # Prefer 4-slot template first, then 2-slot templates
                 ordered = sorted(themed_tmpls, key=lambda t: -len(get_theme_slots(t)[1]))
