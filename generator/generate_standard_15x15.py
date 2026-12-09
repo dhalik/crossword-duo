@@ -528,8 +528,9 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
             print(f"[2/4] Asking Gemini for a theme matching lengths {theme_lengths}...")
             theme_data = generate_theme_with_gemini(theme_lengths, api_key)
     else:
-        # Theme-first! Brainstorm 24 cohesive entries, then pick the template whose slots match!
-        themed_tmpls = [t for t in templates if t["name"] in ("What a show!", "Fruit Loops", "Ohio")]
+        # Theme-first! Brainstorm cohesive entries, then pick ANY matching template from all verified templates!
+        themed_tmpls = list(templates)
+        random.shuffle(themed_tmpls)
         tmpl = None
         slots, theme_slot_indices, theme_lengths = [], [], []
         if api_key:
