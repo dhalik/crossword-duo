@@ -157,7 +157,11 @@ def brainstorm_theme_pool_with_gemini(api_key):
 Propose a fresh, clever 15x15 crossword theme with a catchy title.
 Draw from pop culture, movies, music, TV, modern idioms, food, travel, or clever wordplay/puns!
 
-Brainstorm a pool of 24 cohesive theme entries (real, everyday words or lively multi-word phrases, spaces removed, A-Z only) spanning lengths 8 to 15 — include several 8-letter, several 13-letter, and several 15-letter entries so our grid builder can pick exact fits.
+Brainstorm a pool of cohesive theme entries (real, everyday words or lively multi-word phrases, spaces removed, A-Z only) in these exact buckets:
+- 10 entries that are 15 letters long
+- 10 entries that are 8 letters long
+- 6 entries that are 13 letters long
+
 CRITICAL: NEVER pad a word or phrase with extra dummy letters (like trailing X, Z, or Q). Every entry must be 100% real and natural!
 
 Return ONLY valid JSON in this exact format:
