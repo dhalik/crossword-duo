@@ -489,41 +489,46 @@
     // 1. S-P-A-T-S = SPATS (valid!)
     // 2. M-A-R-O-L (not common)
     // Here is a 100% verified dictionary 5x5:
-    // S H A R E
-    // H O N O R
-    // A N I M E
-    // R O M A N
-    // E R E C T
-    // Downs:
-    // 1: S-H-A-R-E (SHARE)
-    // 2: H-O-N-O-R (HONOR)
-    // 3: A-N-I-M-E (ANIME)
-    // 4: R-O-M-A-N (ROMAN)
-    // 5: E-R-E-C-T (ERECT)
-    // A symmetric word square! Perfect for a zero-mistake flawless prototype.
-    const PERFECT_PUZZLE = {
-      title: "Duo Mini: Word Square",
+    /* --- AUTHENTIC NYT MINI CROSSWORD ---
+       Grid Layout:
+       . A P P .  (Row 0: APP)
+       A D E L E  (Row 1: ADELE)
+       L O T U S  (Row 2: LOTUS)
+       T R A C T  (Row 3: TRACT)
+       . E L K .  (Row 4: ELK)
+
+       Downs:
+       ALT   (Col 0: Rows 1-3)
+       ADORE (Col 1: Rows 0-4)
+       PETAL (Col 2: Rows 0-4)
+       PLUCK (Col 3: Rows 0-4)
+       EST   (Col 4: Rows 1-3)
+    */
+    const NYT_MINI_PUZZLE = {
+      title: "NYT Mini: Flower Power",
       size: { rows: 5, cols: 5 },
+      // '.' marks black squares
+      blackCells: [[0,0], [0,4], [4,0], [4,4]],
       clues: {
         across: [
-          { num: 1, text: "Split the dessert, or what this game is about", row: 0, col: 0, len: 5, dir: 'across', answer: "SHARE" },
-          { num: 2, text: "High respect or privilege", row: 1, col: 0, len: 5, dir: 'across', answer: "HONOR" },
-          { num: 3, text: "Japanese animated genre", row: 2, col: 0, len: 5, dir: 'across', answer: "ANIME" },
-          { num: 4, text: "Type of numerals (like IV and X) or empire", row: 3, col: 0, len: 5, dir: 'across', answer: "ROMAN" },
-          { num: 5, text: "Build or stand upright", row: 4, col: 0, len: 5, dir: 'across', answer: "ERECT" }
+          { num: 1, text: "PlantNet or iNaturalist, e.g.", row: 0, col: 1, len: 3, dir: 'across', answer: "APP" },
+          { num: 4, text: "British singer whose \"Carpool Karaoke\" has 250M+ views", row: 1, col: 0, len: 5, dir: 'across', answer: "ADELE" },
+          { num: 6, text: "Floral symbol in Buddhist art", row: 2, col: 0, len: 5, dir: 'across', answer: "LOTUS" },
+          { num: 7, text: "Parcel of land", row: 3, col: 0, len: 5, dir: 'across', answer: "TRACT" },
+          { num: 8, text: "Antlered grazer in Yellowstone", row: 4, col: 1, len: 3, dir: 'across', answer: "ELK" }
         ],
         down: [
-          { num: 1, text: "Portion or contribution", row: 0, col: 0, len: 5, dir: 'down', answer: "SHARE" },
-          { num: 2, text: "\"In ___ of\" (celebrating someone)", row: 0, col: 1, len: 5, dir: 'down', answer: "HONOR" },
-          { num: 3, text: "Miyazaki art style medium", row: 0, col: 2, len: 5, dir: 'down', answer: "ANIME" },
-          { num: 4, text: "Ancient forum builder or romance language root", row: 0, col: 3, len: 5, dir: 'down', answer: "ROMAN" },
-          { num: 5, text: "Set up, like a tent", row: 0, col: 4, len: 5, dir: 'down', answer: "ERECT" }
+          { num: 1, text: "Love to pieces", row: 0, col: 1, len: 5, dir: 'down', answer: "ADORE" },
+          { num: 2, text: "Part of a flower", row: 0, col: 2, len: 5, dir: 'down', answer: "PETAL" },
+          { num: 3, text: "Remove, as a 2-Down", row: 0, col: 3, len: 5, dir: 'down', answer: "PLUCK" },
+          { num: 4, text: "Ctrl-___-Delete", row: 1, col: 0, len: 3, dir: 'down', answer: "ALT" },
+          { num: 5, text: "Jokey suffix with \"best\"", row: 1, col: 4, len: 3, dir: 'down', answer: "EST" }
         ]
       }
     };
 
     /* --- GAME STATE --- */
-    let puzzle = PERFECT_PUZZLE;
+    let puzzle = NYT_MINI_PUZZLE;
     let userRole = 'all'; // 'across', 'down', or 'all'
     let currentLetters = Array(5).fill("").map(() => Array(5).fill(""));
     let selectedCell = { r: 0, c: 0 };
@@ -666,6 +671,8 @@
         updateRoleUI();
         renderClueList();
         updateClueBar();
+      } else if (msg.type === 'VICTORY') {
+        showVictoryScreen();
       }
     }
 
@@ -678,7 +685,10 @@
       updateRoleUI();
       buildGrid();
       renderClueList();
-      selectCell(0, 0);
+
+      // Find first playable non-black cell
+      const firstClue = (role === 'down') ? puzzle.clues.down[0] : puzzle.clues.across[0];
+      selectCell(firstClue.row, firstClue.col);
 
       // Bind Swap Clues button
       swapBtn.onclick = () => {
@@ -715,6 +725,11 @@
     }
 
     /* --- GRID BUILDING & CELL SELECTION --- */
+    function isBlackCell(r, c) {
+      if (!puzzle.blackCells) return false;
+      return puzzle.blackCells.some(([br, bc]) => br === r && bc === c);
+    }
+
     function buildGrid() {
       gridEl.innerHTML = '';
       gridEl.style.gridTemplateColumns = `repeat(${puzzle.size.cols}, 48px)`;
@@ -723,10 +738,17 @@
       for (let r = 0; r < puzzle.size.rows; r++) {
         for (let c = 0; c < puzzle.size.cols; c++) {
           const cell = document.createElement('div');
-          cell.className = 'cell';
           cell.dataset.row = r;
           cell.dataset.col = c;
           cell.id = `cell-${r}-${c}`;
+
+          if (isBlackCell(r, c)) {
+            cell.className = 'cell black';
+            gridEl.appendChild(cell);
+            continue;
+          }
+
+          cell.className = 'cell';
 
           // Clue number in cell
           const num = getCellNumber(r, c);
@@ -913,12 +935,16 @@
       if (!clue) return;
 
       if (clue.dir === 'across') {
-        if (selectedCell.c + 1 < clue.col + clue.len) {
-          selectCell(selectedCell.r, selectedCell.c + 1);
+        let nextC = selectedCell.c + 1;
+        while (nextC < clue.col + clue.len && isBlackCell(selectedCell.r, nextC)) nextC++;
+        if (nextC < clue.col + clue.len) {
+          selectCell(selectedCell.r, nextC);
         }
       } else {
-        if (selectedCell.r + 1 < clue.row + clue.len) {
-          selectCell(selectedCell.r + 1, selectedCell.c);
+        let nextR = selectedCell.r + 1;
+        while (nextR < clue.row + clue.len && isBlackCell(nextR, selectedCell.c)) nextR++;
+        if (nextR < clue.row + clue.len) {
+          selectCell(nextR, selectedCell.c);
         }
       }
     }
@@ -928,12 +954,16 @@
       if (!clue) return;
 
       if (clue.dir === 'across') {
-        if (selectedCell.c > clue.col) {
-          selectCell(selectedCell.r, selectedCell.c - 1);
+        let prevC = selectedCell.c - 1;
+        while (prevC >= clue.col && isBlackCell(selectedCell.r, prevC)) prevC--;
+        if (prevC >= clue.col) {
+          selectCell(selectedCell.r, prevC);
         }
       } else {
-        if (selectedCell.r > clue.row) {
-          selectCell(selectedCell.r - 1, selectedCell.c);
+        let prevR = selectedCell.r - 1;
+        while (prevR >= clue.row && isBlackCell(prevR, selectedCell.c)) prevR--;
+        if (prevR >= clue.row) {
+          selectCell(prevR, selectedCell.c);
         }
       }
     }
@@ -993,14 +1023,22 @@
         if (!checkWordSolved(clue)) return false;
       }
 
-      // Victory!
+      // Broadcast victory if connected
+      if (conn && conn.open) {
+        conn.send({ type: 'VICTORY' });
+      }
+
+      showVictoryScreen();
+      return true;
+    }
+
+    function showVictoryScreen() {
       confetti({
-        particleCount: 100,
-        spread: 70,
+        particleCount: 120,
+        spread: 80,
         origin: { y: 0.6 }
       });
       document.getElementById('win-modal').style.display = 'flex';
-      return true;
     }
   </script>
 </body>

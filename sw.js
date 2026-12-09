@@ -1,4 +1,4 @@
-const CACHE_NAME = 'crossword-duo-v1';
+const CACHE_NAME = 'crossword-duo-v2';
 const ASSETS = [
   './',
   './index.html',
