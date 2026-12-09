@@ -752,17 +752,6 @@
       peer.on('connection', (c) => {
         conn = c;
         setupConnectionHandlers();
-        // Send initial puzzle & state
-        setTimeout(() => {
-          conn.send({
-            type: 'INIT',
-            puzzle: puzzle,
-            letters: currentLetters,
-            hostRole: 'across',
-            guestRole: 'down'
-          });
-          launchGame('across');
-        }, 300);
       });
 
       peer.on('error', (err) => {
@@ -808,6 +797,21 @@
       conn.on('open', () => {
         statusBadge.textContent = 'Connected';
         statusBadge.className = 'status-badge connected';
+
+        // When connection is fully open:
+        if (isHost) {
+          // Host sends INIT payload and launches game
+          conn.send({
+            type: 'INIT',
+            puzzle: puzzle,
+            letters: currentLetters,
+            guestRole: 'down'
+          });
+          launchGame('across');
+        } else {
+          // Guest sends request in case Host opened first
+          conn.send({ type: 'READY_FOR_INIT' });
+        }
       });
 
       conn.on('data', (data) => {
@@ -822,7 +826,14 @@
     }
 
     function handleIncomingMessage(msg) {
-      if (msg.type === 'INIT') {
+      if (msg.type === 'READY_FOR_INIT' && isHost) {
+        conn.send({
+          type: 'INIT',
+          puzzle: puzzle,
+          letters: currentLetters,
+          guestRole: 'down'
+        });
+      } else if (msg.type === 'INIT') {
         userRole = msg.guestRole;
         puzzle = msg.puzzle;
         currentLetters = msg.letters;
@@ -836,7 +847,7 @@
         if (userRole === 'across') userRole = 'down';
         else if (userRole === 'down') userRole = 'across';
         updateRoleUI();
-        renderClueList();
+        initClueList();
         updateClueBar();
       } else if (msg.type === 'VICTORY') {
         showVictoryScreen();
@@ -851,7 +862,7 @@
       
       updateRoleUI();
       buildGrid();
-      renderClueList();
+      initClueList();
 
       // Find first playable non-black cell
       const firstClue = (role === 'down') ? puzzle.clues.down[0] : puzzle.clues.across[0];
@@ -865,7 +876,7 @@
         if (userRole === 'across') userRole = 'down';
         else if (userRole === 'down') userRole = 'across';
         updateRoleUI();
-        renderClueList();
+        initClueList();
         updateClueBar();
       };
     }
@@ -1034,23 +1045,17 @@
       }
     }
 
-    /* --- CLUE LIST RENDERING --- */
-    function renderClueList() {
+    // Clue List Items are built once; we update their completed class in-place
+    function initClueList() {
       clueListEl.innerHTML = '';
-      
       let cluesToDisplay = [];
       if (userRole === 'across') cluesToDisplay = puzzle.clues.across;
       else if (userRole === 'down') cluesToDisplay = puzzle.clues.down;
       else cluesToDisplay = [...puzzle.clues.across, ...puzzle.clues.down];
 
-      let filledCount = 0;
-
       cluesToDisplay.forEach(clue => {
-        const isFilled = checkWordFilled(clue);
-        if (isFilled) filledCount++;
-
         const item = document.createElement('div');
-        item.className = `clue-item ${isFilled ? 'completed' : ''}`;
+        item.className = 'clue-item';
         item.id = `clue-${clue.dir}-${clue.num}`;
         item.innerHTML = `
           <span class="clue-num">${clue.num}${clue.dir[0].toUpperCase()}</span>
@@ -1059,9 +1064,28 @@
         item.onclick = () => {
           activeDirection = clue.dir;
           selectCell(clue.row, clue.col);
-          focusKeyboard();
         };
         clueListEl.appendChild(item);
+      });
+
+      updateClueListProgress();
+    }
+
+    function updateClueListProgress() {
+      let cluesToDisplay = [];
+      if (userRole === 'across') cluesToDisplay = puzzle.clues.across;
+      else if (userRole === 'down') cluesToDisplay = puzzle.clues.down;
+      else cluesToDisplay = [...puzzle.clues.across, ...puzzle.clues.down];
+
+      let filledCount = 0;
+      cluesToDisplay.forEach(clue => {
+        const isFilled = checkWordFilled(clue);
+        if (isFilled) filledCount++;
+        const item = document.getElementById(`clue-${clue.dir}-${clue.num}`);
+        if (item) {
+          if (isFilled) item.classList.add('completed');
+          else item.classList.remove('completed');
+        }
       });
 
       clueProgressEl.textContent = `${filledCount}/${cluesToDisplay.length} filled`;
@@ -1144,7 +1168,7 @@
         });
       }
 
-      renderClueList();
+      updateClueListProgress();
       checkVictoryCondition();
     }
 
