@@ -159,18 +159,21 @@
     /* Grid Area */
     .grid-container {
       width: 100%;
+      max-width: 500px;
       display: flex;
       justify-content: center;
-      padding: 14px 12px 6px 12px;
+      padding: 10px 8px 6px 8px;
+      overflow-x: auto;
     }
     #crossword-grid {
       display: grid;
       gap: 1px;
-      background: #4b5563;
+      background: #374151;
       border: 2px solid #111827;
       border-radius: 4px;
       user-select: none;
       touch-action: manipulation;
+      max-width: 100vw;
     }
     .cell {
       position: relative;
@@ -179,10 +182,22 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.25rem;
+      font-size: 1.15rem;
       font-weight: 700;
       text-transform: uppercase;
       cursor: pointer;
+    }
+    /* Dynamic scaling for large 15x15 grids */
+    .grid-15 .cell {
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+    .grid-15 .cell-num {
+      font-size: 0.38rem !important;
+      top: 0px !important;
+      left: 1px !important;
+      transform: scale(0.9);
+      transform-origin: top left;
     }
     .cell.black {
       background: var(--cell-black);
@@ -330,6 +345,19 @@
 
   <!-- LOBBY VIEW -->
   <div id="lobby-view">
+    <div class="card">
+      <h2>Select Puzzle</h2>
+      <p>Choose a quick 5x5 Mini or a classic 15x15 standard crossword (from .puz files):</p>
+      <select id="puzzle-selector" class="input-code" style="text-align: left; letter-spacing: normal; font-size: 0.95rem; padding: 10px; cursor: pointer;">
+        <option value="mini">⚡ NYT Mini (5x5) - Flower Power</option>
+        <option value="what_a_show">🎭 What a show! (15x15) by R.S. Bowen</option>
+        <option value="fruitloops">🥣 Fruit Loops (15x15) by R.S. Bowen</option>
+        <option value="great_abs">💪 Great Abs! (15x15) by R.S. Bowen</option>
+        <option value="escape_claws">🐾 Escape Claws (15x15) by R.S. Bowen</option>
+        <option value="ohio">🌰 Ohio (15x15) by R. Sale & R.S. Bowen</option>
+      </select>
+    </div>
+
     <div class="card">
       <h2>1. Host a Couch Co-Op Game</h2>
       <p>Host gets <b>Across</b> clues first, guest gets <b>Down</b> clues. You can swap anytime!</p>
@@ -529,10 +557,25 @@
 
     /* --- GAME STATE --- */
     let puzzle = NYT_MINI_PUZZLE;
+    let loadedPuzzles = { mini: NYT_MINI_PUZZLE };
     let userRole = 'all'; // 'across', 'down', or 'all'
-    let currentLetters = Array(5).fill("").map(() => Array(5).fill(""));
+    let currentLetters = [];
     let selectedCell = { r: 0, c: 0 };
     let activeDirection = 'across'; // 'across' or 'down'
+
+    // Fetch bundled 15x15 PUZ collection
+    fetch('./puzzles.json')
+      .then(res => res.json())
+      .then(list => {
+        list.forEach(p => {
+          if (p.title.includes('What a show')) loadedPuzzles['what_a_show'] = p;
+          else if (p.title.includes('Fruit Loops')) loadedPuzzles['fruitloops'] = p;
+          else if (p.title.includes('Great Abs')) loadedPuzzles['great_abs'] = p;
+          else if (p.title.includes('Escape Claws')) loadedPuzzles['escape_claws'] = p;
+          else if (p.title.includes('Ohio')) loadedPuzzles['ohio'] = p;
+        });
+      })
+      .catch(e => console.log('Loaded without external puzzles:', e));
 
     // PeerJS instance & connection
     let peer = null;
@@ -569,6 +612,12 @@
 
     // Host Game
     document.getElementById('btn-create-room').onclick = () => {
+      const selectedKey = document.getElementById('puzzle-selector').value;
+      if (loadedPuzzles[selectedKey]) {
+        puzzle = loadedPuzzles[selectedKey];
+      }
+      currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
+
       const roomCode = generateRoomCode();
       const peerId = 'xword-duo-' + roomCode;
       
@@ -634,6 +683,11 @@
 
     // Play Solo
     document.getElementById('btn-solo-play').onclick = () => {
+      const selectedKey = document.getElementById('puzzle-selector').value;
+      if (loadedPuzzles[selectedKey]) {
+        puzzle = loadedPuzzles[selectedKey];
+      }
+      currentLetters = Array(puzzle.size.rows).fill("").map(() => Array(puzzle.size.cols).fill(""));
       userRole = 'all';
       launchGame('all');
     };
@@ -658,6 +712,7 @@
     function handleIncomingMessage(msg) {
       if (msg.type === 'INIT') {
         userRole = msg.guestRole;
+        puzzle = msg.puzzle;
         currentLetters = msg.letters;
         launchGame(userRole);
       } else if (msg.type === 'CELL_UPDATE') {
@@ -732,8 +787,17 @@
 
     function buildGrid() {
       gridEl.innerHTML = '';
-      gridEl.style.gridTemplateColumns = `repeat(${puzzle.size.cols}, 48px)`;
-      gridEl.style.gridTemplateRows = `repeat(${puzzle.size.rows}, 48px)`;
+      const isLarge = puzzle.size.cols > 8;
+      const cellSize = isLarge ? 24 : 48;
+
+      if (isLarge) {
+        gridEl.classList.add('grid-15');
+      } else {
+        gridEl.classList.remove('grid-15');
+      }
+
+      gridEl.style.gridTemplateColumns = `repeat(${puzzle.size.cols}, ${cellSize}px)`;
+      gridEl.style.gridTemplateRows = `repeat(${puzzle.size.rows}, ${cellSize}px)`;
 
       for (let r = 0; r < puzzle.size.rows; r++) {
         for (let c = 0; c < puzzle.size.cols; c++) {

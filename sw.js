@@ -1,8 +1,9 @@
-const CACHE_NAME = 'crossword-duo-v2';
+const CACHE_NAME = 'crossword-duo-v3';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
+  './puzzles.json',
   'https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js',
   'https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js'
 ];
