@@ -1,0 +1,42 @@
+name: Daily Mini Crossword Generator
+
+on:
+  schedule:
+    # Runs daily at 05:00 UTC (Midnight EST)
+    - cron: '0 5 * * *'
+  workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish-mini:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate Today's Mini Puzzle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 generator/daily_pipeline.py
+
+      - name: Commit and Push New Daily Puzzle
+        run: |
+          git config --global user.name "Crossword Duo Bot"
+          git config --global user.email "bot@crossword-duo.local"
+          git add puzzles/minis/ puzzles/manifest.json
+          if git diff --staged --quiet; then
+            echo "No new puzzle generated or already exists."
+          else
+            git commit -m "Add automated daily mini puzzle [skip ci]"
+            git push origin main
+          fi
