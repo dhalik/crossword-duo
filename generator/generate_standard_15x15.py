@@ -393,7 +393,8 @@ RULES:
 1. NEVER include the answer word or its root in the clue.
 2. Match part of speech and tense (plural answers get plural clues, past tense gets past tense).
 3. Use fun pop culture, movies, music, TV, and wordplay angles whenever an answer fits (e.g., MARIO -> "Mushroom Kingdom plumber", ARIA -> "Met highlight").
-4. Return ONLY a valid JSON object mapping each UPPERCASE answer to its clue string.
+4. Some entries are multi-word phrases run together without spaces (e.g., ATALL = "at all", INAJAM = "in a jam", NOWAY = "no way", ONICE = "on ice"); recognize and clue them naturally as phrases.
+5. Return ONLY a valid JSON object mapping each UPPERCASE answer to its clue string.
 """
         try:
             res = gemini_json_request(prompt, api_key, timeout=45)
