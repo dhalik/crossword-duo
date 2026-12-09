@@ -39,18 +39,20 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      min-height: 100vh;
+      height: 100vh;
+      height: 100dvh;
       overflow-x: hidden;
     }
 
     header {
       width: 100%;
       max-width: 500px;
-      padding: 12px 16px;
+      padding: 10px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
     }
     .brand { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.5px; }
     .brand span { color: var(--accent); }
@@ -135,7 +137,10 @@
       max-width: 500px;
       flex-direction: column;
       align-items: center;
-      padding-bottom: 30px;
+      flex: 1;
+      height: 100%;
+      min-height: 0;
+      position: relative;
     }
 
     /* Role banner */
@@ -144,10 +149,11 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 16px;
+      padding: 8px 16px;
       background: var(--card-bg);
       border-bottom: 1px solid var(--border);
       font-size: 0.85rem;
+      flex-shrink: 0;
     }
     .role-tag {
       font-weight: 700;
@@ -158,6 +164,33 @@
     }
     .role-across { background: #1e3a8a; color: #93c5fd; }
     .role-down { background: #064e3b; color: #6ee7b7; }
+
+    /* Modal / Switch Banner */
+    .banner-swap {
+      margin: 6px 12px;
+      background: #312e81;
+      border: 1px solid #6366f1;
+      border-radius: 8px;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .banner-swap p { margin: 0; font-size: 0.85rem; color: #e0e7ff; }
+
+    /* Scrollable play area between top banners and bottom keyboard */
+    .game-content-scroll {
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      -webkit-overflow-scrolling: touch;
+    }
 
     /* Grid Area */
     .grid-container {
@@ -293,20 +326,20 @@
     .clue-item.completed { opacity: 0.5; text-decoration: line-through; }
     .clue-num { font-weight: 700; color: var(--accent); min-width: 24px; }
 
-    /* Virtual On-Screen Keyboard */
+    /* Virtual On-Screen Keyboard: Locked to Bottom of Screen */
     .virtual-keyboard {
       width: 100%;
       max-width: 500px;
-      padding: 6px 4px;
-      background: #181a20;
+      padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px)) 4px;
+      background: #16181e;
       border-top: 1px solid var(--border);
-      position: sticky;
-      bottom: 0;
-      z-index: 50;
+      flex-shrink: 0;
       display: flex;
       flex-direction: column;
       gap: 5px;
       user-select: none;
+      box-shadow: 0 -4px 12px rgba(0,0,0,0.4);
+      z-index: 50;
     }
     .kb-row {
       display: flex;
@@ -342,20 +375,6 @@
       background: #374151;
       font-size: 0.85rem;
     }
-
-    /* Modal / Switch Banner */
-    .banner-swap {
-      margin: 10px 12px;
-      background: #312e81;
-      border: 1px solid #6366f1;
-      border-radius: 8px;
-      padding: 10px 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .banner-swap p { margin: 0; font-size: 0.85rem; color: #e0e7ff; }
 
     /* Victory Modal */
     #win-modal {
@@ -439,26 +458,29 @@
       <button id="btn-request-swap" class="btn btn-switch">Swap Clues</button>
     </div>
 
-    <div class="grid-container">
-      <div id="crossword-grid"></div>
-    </div>
-
-    <div class="current-clue-bar">
-      <div id="active-clue-label" class="clue-label">Select a cell</div>
-      <div id="active-clue-text" class="clue-text">Tap on the grid to highlight a clue.</div>
-    </div>
-
-    <div class="clues-section">
-      <div class="section-header">
-        <div class="section-title" id="clue-list-title">Your Assigned Clues</div>
-        <div style="font-size: 0.8rem; color: var(--text-muted);" id="clue-progress">0/0 solved</div>
+    <!-- Scrollable main game content (Grid + Clue Bar + Clue List) -->
+    <div class="game-content-scroll">
+      <div class="grid-container">
+        <div id="crossword-grid"></div>
       </div>
-      <div id="clue-list" class="clue-list">
-        <!-- Clues rendered here -->
+
+      <div class="current-clue-bar">
+        <div id="active-clue-label" class="clue-label">Select a cell</div>
+        <div id="active-clue-text" class="clue-text">Tap on the grid to highlight a clue.</div>
+      </div>
+
+      <div class="clues-section">
+        <div class="section-header">
+          <div class="section-title" id="clue-list-title">Your Assigned Clues</div>
+          <div style="font-size: 0.8rem; color: var(--text-muted);" id="clue-progress">0/0 filled</div>
+        </div>
+        <div id="clue-list" class="clue-list">
+          <!-- Clues rendered here -->
+        </div>
       </div>
     </div>
 
-    <!-- Clean In-App Keyboard (No system viewport jump/hiding) -->
+    <!-- Sticky Bottom In-App Keyboard -->
     <div class="virtual-keyboard" id="virtual-keyboard">
       <div class="kb-row">
         <button class="kb-key" data-key="Q">Q</button>
