@@ -1,0 +1,564 @@
+#!/usr/bin/env python3
+"""
+15x15 Standard Crossword Generator for Crossword Duo
+
+Pipeline:
+  1. Select a 180-degree symmetric 15x15 template & identify long theme slots.
+  2. (Optional, with GEMINI_API_KEY) Prompt Gemini to brainstorm a theme title
+     and exact-length seed entries for the long theme slots.
+  3. Run a Constraint Satisfaction (CSP) backtracking solver with:
+       - Minimum Remaining Values (MRV) slot selection
+       - O(1) bitmask/set-intersection candidate filtering
+       - Forward checking (instant backtrack on dead ends)
+       - Common-word prioritization for clean, everyday fill
+  4. (With GEMINI_API_KEY) Batch-generate witty editorial clues via Gemini.
+  5. Export standard Crossword Duo JSON and optionally update puzzles/manifest.json.
+"""
+
+import argparse
+import datetime
+import json
+import os
+import random
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+
+
+# Built-in fallback themes for offline / no-API-key runs
+FALLBACK_THEMES = {
+    (15, 15): [
+        {
+            "title": "Double Feature",
+            "entries": ["WINWINSITUATION", "FIFTYFIFTYODDSX"],  # validated below
+            "clues": {}
+        },
+        {
+            "title": "Around the World",
+            "entries": ["INTERNATIONALTY", "TRANSCONTINENTA"],
+            "clues": {}
+        },
+    ],
+    (13, 13): [
+        {
+            "title": "Lucky Thirteen",
+            "entries": ["ENTERTAINMENT", "EXTRAORDINARY"],
+            "clues": {
+                "ENTERTAINMENT": "Movies, music, and theater, collectively",
+                "EXTRAORDINARY": "Far beyond the usual",
+            },
+        },
+        {
+            "title": "Big Picture",
+            "entries": ["INTERNATIONAL", "COMMUNICATION"],
+            "clues": {
+                "INTERNATIONAL": "Spanning multiple countries",
+                "COMMUNICATION": "Key to any good relationship",
+            },
+        },
+    ],
+}
+
+
+def load_wordlist(repo_root):
+    path = os.path.join(repo_root, "generator", "standard_wordlist.json")
+    with open(path, "r") as f:
+        data = json.load(f)
+    all_by_len = {int(k): v for k, v in data["all"].items()}
+    common_by_len = {int(k): set(v) for k, v in data["common"].items()}
+    return all_by_len, common_by_len
+
+
+def load_templates(repo_root):
+    path = os.path.join(repo_root, "generator", "standard_templates.json")
+    with open(path, "r") as f:
+        return json.load(f)
+
+
+def extract_slots(black_cells, rows=15, cols=15):
+    """Extract all Across and Down slots (len >= 3) and standard crossword numbers."""
+    bset = set((r, c) for r, c in black_cells)
+    slots = []
+    cell_nums = {}
+    num = 1
+
+    for r in range(rows):
+        for c in range(cols):
+            if (r, c) in bset:
+                continue
+            starts_across = (c == 0 or (r, c - 1) in bset) and (c + 1 < cols and (r, c + 1) not in bset)
+            starts_down = (r == 0 or (r - 1, c) in bset) and (r + 1 < rows and (r + 1, c) not in bset)
+            if starts_across or starts_down:
+                cell_nums[(r, c)] = num
+                if starts_across:
+                    cells = []
+                    cc = c
+                    while cc < cols and (r, cc) not in bset:
+                        cells.append((r, cc))
+                        cc += 1
+                    if len(cells) >= 3:
+                        slots.append({
+                            "id": f"{num}A",
+                            "num": num,
+                            "dir": "across",
+                            "row": r,
+                            "col": c,
+                            "len": len(cells),
+                            "cells": cells,
+                        })
+                if starts_down:
+                    cells = []
+                    rr = r
+                    while rr < rows and (rr, c) not in bset:
+                        cells.append((rr, c))
+                        rr += 1
+                    if len(cells) >= 3:
+                        slots.append({
+                            "id": f"{num}D",
+                            "num": num,
+                            "dir": "down",
+                            "row": r,
+                            "col": c,
+                            "len": len(cells),
+                            "cells": cells,
+                        })
+                num += 1
+    return slots
+
+
+def gemini_json_request(prompt, api_key, timeout=30):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.8,
+            "responseMimeType": "application/json",
+        },
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+        text = data["candidates"][0]["content"]["parts"][0]["text"]
+        return json.loads(text)
+
+
+def generate_theme_with_gemini(slot_lengths, api_key):
+    """Ask Gemini for a clever theme title, exact-length seed entries, and clues."""
+    lengths_desc = ", ".join(str(l) for l in slot_lengths)
+    prompt = f"""You are a crossword constructor for Crossword Duo.
+Propose a fun, cohesive 15x15 crossword theme with {len(slot_lengths)} theme entries.
+The theme entries MUST have these exact letter counts (spaces and punctuation removed, A-Z only): [{lengths_desc}].
+Prefer common, lively multi-word phrases or everyday words with standard English letter distributions (avoid rare letters like Q, X, Z, J if possible so crossings are easy to fill).
+
+Return ONLY valid JSON in this exact format:
+{{
+  "title": "Short Catchy Puzzle Title",
+  "entries": ["EXACTLENGTHENTRYONE", "EXACTLENGTHENTRYTWO"],
+  "clues": {{
+    "EXACTLENGTHENTRYONE": "Clever themed clue (max 10 words)",
+    "EXACTLENGTHENTRYTWO": "Clever themed clue (max 10 words)"
+  }}
+}}
+"""
+    try:
+        res = gemini_json_request(prompt, api_key, timeout=25)
+        entries = [re.sub(r"[^A-Z]", "", e.upper()) for e in res.get("entries", [])]
+        if len(entries) == len(slot_lengths) and all(len(e) == l for e, l in zip(entries, slot_lengths)):
+            clues = {}
+            for k, v in res.get("clues", {}).items():
+                clues[re.sub(r"[^A-Z]", "", k.upper())] = v
+            return {
+                "title": res.get("title", "Crossword Duo Standard"),
+                "entries": entries,
+                "clues": clues,
+            }
+        print(f"[WARN] Gemini theme lengths mismatch: got {[len(e) for e in entries]}, wanted {slot_lengths}", file=sys.stderr)
+    except Exception as e:
+        print(f"[WARN] Gemini theme generation failed: {e}", file=sys.stderr)
+    return None
+
+
+class CrosswordCSPSolver:
+    """
+    Fast 15x15 CSP solver using:
+      - Pre-indexed (length, pos, letter) -> set of word indices
+      - MRV (Minimum Remaining Values) + Degree tie-breaking
+      - Forward checking on crossing slots
+      - Common-word prioritization with randomized tie-breaking
+    """
+
+    def __init__(self, slots, all_by_len, common_by_len, seed_assignments=None, time_limit=15.0):
+        self.slots = slots
+        self.num_slots = len(slots)
+        self.time_limit = time_limit
+        self.seed_assignments = seed_assignments or {}  # slot_idx -> word
+
+        # Build word tables per required length
+        needed_lengths = set(s["len"] for s in slots)
+        self.words_by_len = {}
+        self.pos_index = {}  # (length, pos, ch) -> set of word indices
+        self.is_common = {}  # length -> set of common word indices
+
+        for length in needed_lengths:
+            common_set = common_by_len.get(length, set())
+            all_words = list(all_by_len.get(length, []))
+            # Put common words first, then remaining dictionary words
+            common_list = [w for w in all_words if w in common_set]
+            other_list = [w for w in all_words if w not in common_set]
+            random.shuffle(common_list)
+            random.shuffle(other_list)
+            ordered = common_list + other_list
+
+            # Ensure any seed word of this length is in the table
+            for s_idx, w in self.seed_assignments.items():
+                if len(w) == length and w not in ordered:
+                    ordered.insert(0, w)
+
+            self.words_by_len[length] = ordered
+            self.is_common[length] = set(range(len(common_list)))
+
+            # Build (length, pos, ch) -> set of indices
+            for pos in range(length):
+                buckets = {ch: set() for ch in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"}
+                for idx, w in enumerate(ordered):
+                    buckets[w[pos]].add(idx)
+                for ch, s in buckets.items():
+                    self.pos_index[(length, pos, ch)] = s
+
+        # Precompute crossings between slots:
+        # crossings[i] = list of (pos_in_i, other_slot_j, pos_in_j)
+        cell_to_slots = {}
+        for i, s in enumerate(slots):
+            for pos, cell in enumerate(s["cells"]):
+                cell_to_slots.setdefault(cell, []).append((i, pos))
+
+        self.crossings = [[] for _ in range(self.num_slots)]
+        for cell, entries in cell_to_slots.items():
+            if len(entries) == 2:
+                (i, pi), (j, pj) = entries
+                self.crossings[i].append((pi, j, pj))
+                self.crossings[j].append((pj, i, pi))
+
+    def get_candidates(self, slot_idx, grid):
+        slot = self.slots[slot_idx]
+        length = slot["len"]
+        cand = None
+        for pos, (r, c) in enumerate(slot["cells"]):
+            ch = grid[r][c]
+            if ch != "":
+                bucket = self.pos_index[(length, pos, ch)]
+                if cand is None:
+                    cand = bucket.copy()
+                else:
+                    cand &= bucket
+                if not cand:
+                    return set()
+        if cand is None:
+            return set(range(len(self.words_by_len[length])))
+        return cand
+
+    def solve(self):
+        grid = [["" for _ in range(15)] for _ in range(15)]
+        assigned = [None] * self.num_slots
+        used_words = set()
+
+        # Apply seed assignments
+        for s_idx, word in self.seed_assignments.items():
+            slot = self.slots[s_idx]
+            if len(word) != slot["len"]:
+                return None
+            for (r, c), ch in zip(slot["cells"], word):
+                if grid[r][c] not in ("", ch):
+                    return None
+                grid[r][c] = ch
+            assigned[s_idx] = word
+            used_words.add(word)
+
+        self.start_time = time.time()
+        self.nodes = 0
+        self.timed_out = False
+
+        if self._backtrack(grid, assigned, used_words):
+            return grid, assigned
+        return None
+
+    def _backtrack(self, grid, assigned, used_words):
+        self.nodes += 1
+        if self.nodes % 200 == 0 and (time.time() - self.start_time) > self.time_limit:
+            self.timed_out = True
+            return False
+
+        # MRV: find unassigned slot with fewest candidates
+        best_slot = -1
+        best_cands = None
+        best_count = 10**9
+
+        for i in range(self.num_slots):
+            if assigned[i] is not None:
+                continue
+            cands = self.get_candidates(i, grid)
+            cnt = len(cands)
+            if cnt == 0:
+                return False  # Dead end!
+            if cnt < best_count:
+                best_count = cnt
+                best_slot = i
+                best_cands = cands
+                if cnt == 1:
+                    break
+
+        if best_slot == -1 or best_cands is None:
+            return True  # All slots filled!
+
+        slot = self.slots[best_slot]
+        length = slot["len"]
+        word_table = self.words_by_len[length]
+
+        # Sort candidates: lower index = common word first (already shuffled within tier)
+        # Cap branching on wide-open slots for speed
+        sorted_cands = sorted(best_cands)
+        if len(sorted_cands) > 80:
+            sorted_cands = sorted_cands[:80]
+
+        for w_idx in sorted_cands:
+            word = word_table[w_idx]
+            if word in used_words:
+                continue
+
+            # Place word & track cells we modified
+            modified = []
+            for (r, c), ch in zip(slot["cells"], word):
+                if grid[r][c] == "":
+                    grid[r][c] = ch
+                    modified.append((r, c))
+
+            # Forward-check immediate crossings
+            ok = True
+            for pi, other_j, pj in self.crossings[best_slot]:
+                if assigned[other_j] is None:
+                    if not self.get_candidates(other_j, grid):
+                        ok = False
+                        break
+
+            if ok:
+                assigned[best_slot] = word
+                used_words.add(word)
+                if self._backtrack(grid, assigned, used_words):
+                    return True
+                assigned[best_slot] = None
+                used_words.remove(word)
+
+            # Undo placement
+            for r, c in modified:
+                grid[r][c] = ""
+
+            if self.timed_out:
+                return False
+
+        return False
+
+
+def generate_clues_with_gemini(answers, theme_title, existing_clues, api_key):
+    """Batch-generate witty editorial clues for all non-theme answers."""
+    needed = [a for a in answers if a not in existing_clues]
+    clues = dict(existing_clues)
+
+    # Process in batches of 40 so responses stay fast and reliable
+    batch_size = 40
+    for i in range(0, len(needed), batch_size):
+        batch = needed[i : i + batch_size]
+        prompt = f"""You are a crossword editor for Crossword Duo working on a 15x15 puzzle titled "{theme_title}".
+Write concise, clever, accurate crossword clues (max 9 words each) for these {len(batch)} answers:
+{json.dumps(batch)}
+
+RULES:
+1. NEVER include the answer word or its root in the clue.
+2. Match part of speech and tense (plural answers get plural clues, past tense gets past tense).
+3. Return ONLY a valid JSON object mapping each UPPERCASE answer to its clue string.
+"""
+        try:
+            res = gemini_json_request(prompt, api_key, timeout=45)
+            for k, v in res.items():
+                clues[k.upper()] = v
+        except Exception as e:
+            print(f"[WARN] Gemini clue batch {i // batch_size + 1} failed: {e}", file=sys.stderr)
+    return clues
+
+
+def build_standard_puzzle(target_date_str=None, template_name=None, update_manifest=False, max_attempts=5):
+    repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+    all_by_len, common_by_len = load_wordlist(repo_root)
+    templates = load_templates(repo_root)
+
+    if template_name:
+        matching = [t for t in templates if t["name"].lower() == template_name.lower()]
+        tmpl = matching[0] if matching else random.choice(templates)
+    else:
+        # Prefer templates with clean 13- or 15-letter theme slots
+        themed_tmpls = [t for t in templates if t["name"] in ("Fruit Loops", "What a show!", "Ohio")]
+        tmpl = random.choice(themed_tmpls) if themed_tmpls else random.choice(templates)
+
+    black_cells = tmpl["black_cells"]
+    slots = extract_slots(black_cells)
+    theme_slot_indices = [i for i, s in enumerate(slots) if s["dir"] == "across" and s["len"] >= 13]
+    theme_lengths = [slots[i]["len"] for i in theme_slot_indices]
+
+    print(f"[1/4] Selected template '{tmpl['name']}' ({len(slots)} slots, theme slots: {theme_lengths})")
+
+    api_key = os.environ.get("GEMINI_API_KEY")
+    theme_data = None
+    if theme_slot_indices:
+        if api_key:
+            print(f"[2/4] Asking Gemini for a theme matching lengths {theme_lengths}...")
+            theme_data = generate_theme_with_gemini(theme_lengths, api_key)
+        if not theme_data and tuple(theme_lengths) in FALLBACK_THEMES:
+            # Pick a fallback theme whose entries match exact lengths
+            for cand in FALLBACK_THEMES[tuple(theme_lengths)]:
+                if all(len(e) == l for e, l in zip(cand["entries"], theme_lengths)):
+                    theme_data = cand
+                    break
+
+    seed_assignments = {}
+    theme_title = "Crossword Duo Standard"
+    theme_clues = {}
+
+    if theme_data:
+        theme_title = theme_data["title"]
+        theme_clues = theme_data.get("clues", {})
+        for idx, entry in zip(theme_slot_indices, theme_data["entries"]):
+            seed_assignments[idx] = entry
+        print(f"      Theme: '{theme_title}' -> {theme_data['entries']}")
+    else:
+        print("[2/4] Running themeless 15x15 generation...")
+
+    # Stage 3: CSP Solve (with retries, falling back to themeless if seed words are too constrained)
+    print("[3/4] Running 15x15 CSP solver (MRV + forward checking)...")
+    solution = None
+    t0 = time.time()
+    for attempt in range(1, max_attempts + 1):
+        seeds = seed_assignments if attempt <= 3 else {}
+        if attempt == 4 and seed_assignments:
+            print("      Seed entries too constrained; retrying themeless...")
+            theme_title = "Weekend Themeless"
+            theme_clues = {}
+        solver = CrosswordCSPSolver(slots, all_by_len, common_by_len, seed_assignments=seeds, time_limit=10.0)
+        res = solver.solve()
+        elapsed = time.time() - t0
+        if res is not None:
+            solution = res
+            print(f"      Solved on attempt {attempt} in {elapsed:.2f}s ({solver.nodes} nodes)!")
+            break
+        print(f"      Attempt {attempt} timed out / backtracked ({solver.nodes} nodes), retrying...")
+
+    if solution is None:
+        raise RuntimeError("Failed to fill 15x15 grid within attempt budget.")
+
+    grid, assigned = solution
+
+    # Fill black cells with '.' for JSON grid representation
+    bset = set((r, c) for r, c in black_cells)
+    final_grid = [
+        ["." if (r, c) in bset else grid[r][c] for c in range(15)]
+        for r in range(15)
+    ]
+
+    # Stage 4: Clues
+    all_answers = [assigned[i] for i in range(len(slots))]
+    if api_key:
+        print(f"[4/4] Generating clues with Gemini for {len(all_answers)} words...")
+        clue_map = generate_clues_with_gemini(all_answers, theme_title, theme_clues, api_key)
+    else:
+        print(f"[4/4] No GEMINI_API_KEY set; using fallback clues for {len(all_answers)} words.")
+        clue_map = dict(theme_clues) if isinstance(theme_clues, dict) else {}
+
+    across_clues = []
+    down_clues = []
+    for i, s in enumerate(slots):
+        ans = assigned[i]
+        text = clue_map.get(ans) or f"Clue for {ans.lower()} ({s['len']} letters)"
+        if ans.lower() in text.lower() and ans not in theme_clues:
+            text = f"Crossword entry ({s['len']} letters)"
+        entry = {
+            "num": s["num"],
+            "text": text,
+            "row": s["row"],
+            "col": s["col"],
+            "len": s["len"],
+            "dir": s["dir"],
+            "answer": ans,
+        }
+        if s["dir"] == "across":
+            across_clues.append(entry)
+        else:
+            down_clues.append(entry)
+
+    now = datetime.datetime.now()
+    date_str = target_date_str or now.strftime("%Y-%m-%d")
+    puzzle_id = f"standard-{date_str}"
+
+    puzzle_json = {
+        "id": puzzle_id,
+        "title": theme_title,
+        "author": "Crossword Duo",
+        "date": date_str,
+        "type": "standard",
+        "difficulty": "Medium",
+        "rating": 4.8,
+        "size": {"rows": 15, "cols": 15},
+        "blackCells": black_cells,
+        "grid": final_grid,
+        "clues": {
+            "across": across_clues,
+            "down": down_clues,
+        },
+    }
+
+    out_dir = os.path.join(repo_root, "puzzles", "standard")
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, f"{puzzle_id}.json")
+    with open(out_path, "w") as f:
+        json.dump(puzzle_json, f, indent=2)
+    print(f"Saved 15x15 puzzle to {out_path}")
+
+    if update_manifest:
+        manifest_path = os.path.join(repo_root, "puzzles", "manifest.json")
+        manifest = []
+        if os.path.exists(manifest_path):
+            with open(manifest_path, "r") as f:
+                manifest = json.load(f)
+        manifest = [p for p in manifest if p.get("id") != puzzle_id]
+        manifest.append({
+            "id": puzzle_id,
+            "title": theme_title,
+            "author": "Crossword Duo",
+            "date": date_str,
+            "type": "standard",
+            "difficulty": "Medium",
+            "rating": 4.8,
+            "size": {"rows": 15, "cols": 15},
+            "path": f"puzzles/standard/{puzzle_id}.json",
+        })
+        with open(manifest_path, "w") as f:
+            json.dump(manifest, f, indent=2)
+        print(f"Updated {manifest_path}")
+
+    return puzzle_json
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Generate a 15x15 Crossword Duo puzzle")
+    parser.add_argument("--date", help="Target date YYYY-MM-DD", default=None)
+    parser.add_argument("--template", help="Template name (e.g. 'Fruit Loops', 'Ohio')", default=None)
+    parser.add_argument("--update-manifest", action="store_true", help="Register puzzle in puzzles/manifest.json")
+    args = parser.parse_args()
+    build_standard_puzzle(
+        target_date_str=args.date,
+        template_name=args.template,
+        update_manifest=args.update_manifest,
+    )

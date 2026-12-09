@@ -1,0 +1,42 @@
+name: Weekly 15x15 Standard Crossword Generator
+
+on:
+  schedule:
+    # Runs every Sunday at 05:00 UTC (Midnight EST)
+    - cron: '0 5 * * 0'
+  workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish-standard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate 15x15 Standard Puzzle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 generator/generate_standard_15x15.py --update-manifest
+
+      - name: Commit and Push New Standard Puzzle
+        run: |
+          git config --global user.name "Crossword Duo Bot"
+          git config --global user.email "bot@crossword-duo.local"
+          git add puzzles/standard/ puzzles/manifest.json
+          if git diff --staged --quiet; then
+            echo "No new standard puzzle generated."
+          else
+            git commit -m "Add automated 15x15 standard puzzle [skip ci]"
+            git push origin main
+          fi
