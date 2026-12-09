@@ -1,0 +1,1121 @@
+{
+  "id": "standard-2026-12-19",
+  "title": "Crossword Duo Standard",
+  "author": "Crossword Duo",
+  "date": "2026-12-19",
+  "type": "standard",
+  "difficulty": "Medium",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      14,
+      11
+    ]
+  ],
+  "grid": [
+    [
+      "D",
+      "O",
+      "X",
+      ".",
+      "E",
+      "S",
+      "T",
+      "E",
+      "S",
+      ".",
+      ".",
+      "M",
+      "R",
+      "I",
+      "S"
+    ],
+    [
+      "A",
+      "L",
+      "O",
+      ".",
+      "S",
+      "P",
+      "I",
+      "T",
+      "E",
+      ".",
+      "B",
+      "U",
+      "O",
+      "N",
+      "O"
+    ],
+    [
+      "T",
+      "A",
+      "U",
+      ".",
+      "P",
+      "E",
+      "K",
+      "O",
+      "E",
+      ".",
+      "A",
+      "R",
+      "T",
+      "O",
+      "O"
+    ],
+    [
+      "A",
+      "F",
+      "T",
+      "E",
+      "R",
+      "D",
+      "I",
+      "N",
+      "N",
+      "E",
+      "R",
+      "M",
+      "I",
+      "N",
+      "T"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "R",
+      "I",
+      "B",
+      "S",
+      ".",
+      ".",
+      "C",
+      "R",
+      "U",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "S",
+      "M",
+      "A",
+      "R",
+      "T",
+      "Y",
+      ".",
+      "O",
+      "B",
+      "O",
+      "E",
+      "R",
+      "E",
+      "E",
+      "D"
+    ],
+    [
+      "C",
+      "R",
+      "O",
+      "S",
+      "S",
+      ".",
+      "D",
+      "R",
+      "O",
+      "L",
+      "L",
+      ".",
+      "L",
+      "E",
+      "O"
+    ],
+    [
+      "O",
+      "R",
+      "D",
+      ".",
+      ".",
+      "F",
+      "A",
+      "R",
+      "S",
+      "I",
+      ".",
+      ".",
+      "A",
+      "V",
+      "E"
+    ],
+    [
+      "P",
+      "E",
+      "A",
+      ".",
+      "E",
+      "T",
+      "H",
+      "I",
+      "C",
+      ".",
+      "M",
+      "I",
+      "N",
+      "E",
+      "R"
+    ],
+    [
+      "E",
+      "D",
+      "I",
+      "T",
+      "E",
+      "D",
+      "I",
+      "N",
+      ".",
+      "B",
+      "I",
+      "N",
+      "D",
+      "E",
+      "R"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "A",
+      "L",
+      "I",
+      ".",
+      ".",
+      "Z",
+      "I",
+      "N",
+      "C",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "T",
+      "H",
+      "E",
+      "N",
+      "E",
+      "X",
+      "T",
+      "B",
+      "I",
+      "G",
+      "T",
+      "H",
+      "I",
+      "N",
+      "G"
+    ],
+    [
+      "R",
+      "A",
+      "N",
+      "D",
+      "R",
+      ".",
+      "H",
+      "O",
+      "P",
+      "E",
+      "S",
+      ".",
+      "P",
+      "E",
+      "R"
+    ],
+    [
+      "A",
+      "I",
+      "D",
+      "E",
+      "S",
+      ".",
+      "R",
+      "O",
+      "U",
+      "G",
+      "E",
+      ".",
+      "A",
+      "X",
+      "E"
+    ],
+    [
+      "P",
+      "R",
+      "O",
+      "M",
+      ".",
+      ".",
+      "U",
+      "N",
+      "P",
+      "O",
+      "T",
+      ".",
+      "S",
+      "T",
+      "Y"
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Publish someone's private info online maliciously",
+        "row": 0,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "DOX"
+      },
+      {
+        "num": 4,
+        "text": "Colorado park town or actor Rob",
+        "row": 0,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "ESTES"
+      },
+      {
+        "num": 9,
+        "text": "Soft-tissue body scans, for short",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "MRIS"
+      },
+      {
+        "num": 13,
+        "text": "Lululemon rival known for athleisure",
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "ALO"
+      },
+      {
+        "num": 14,
+        "text": "Petty malice behind a retaliatory house",
+        "row": 1,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "SPITE"
+      },
+      {
+        "num": 15,
+        "text": "Good, to Gucci?",
+        "row": 1,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "BUONO"
+      },
+      {
+        "num": 16,
+        "text": "Letter before upsilon",
+        "row": 2,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "TAU"
+      },
+      {
+        "num": 17,
+        "text": "Orange ___ (black tea grade)",
+        "row": 2,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "PEKOE"
+      },
+      {
+        "num": 18,
+        "text": "Threepio's beeping buddy, in scripts",
+        "row": 2,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ARTOO"
+      },
+      {
+        "num": 19,
+        "text": "Complimentary Andes treat left with the check",
+        "row": 3,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "AFTERDINNERMINT"
+      },
+      {
+        "num": 22,
+        "text": "Barbecue rack staples, or good-natured teases",
+        "row": 4,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "RIBS"
+      },
+      {
+        "num": 23,
+        "text": "Grand ___ (top French wine designation)",
+        "row": 4,
+        "col": 9,
+        "len": 3,
+        "dir": "across",
+        "answer": "CRU"
+      },
+      {
+        "num": 24,
+        "text": "Wisecracking know-it-all",
+        "row": 5,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "SMARTY"
+      },
+      {
+        "num": 27,
+        "text": "Double strip of cane for a woodwind",
+        "row": 5,
+        "col": 7,
+        "len": 8,
+        "dir": "across",
+        "answer": "OBOEREED"
+      },
+      {
+        "num": 32,
+        "text": "Peevish, or what paths might do",
+        "row": 6,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "CROSS"
+      },
+      {
+        "num": 33,
+        "text": "Dryly amusing in an offbeat way",
+        "row": 6,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "DROLL"
+      },
+      {
+        "num": 34,
+        "text": "Sign symbolized by the king of the jungle",
+        "row": 6,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "LEO"
+      },
+      {
+        "num": 35,
+        "text": "O'Hare, on luggage tags",
+        "row": 7,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "ORD"
+      },
+      {
+        "num": 36,
+        "text": "Language that gave us \"bazaar\" and \"caravan\"",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "FARSI"
+      },
+      {
+        "num": 37,
+        "text": "Fifth in NYC, e.g.",
+        "row": 7,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "AVE"
+      },
+      {
+        "num": 38,
+        "text": "Mattress nuisance for a storybook princess",
+        "row": 8,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "PEA"
+      },
+      {
+        "num": 39,
+        "text": "Work ___ (professional drive)",
+        "row": 8,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "ETHIC"
+      },
+      {
+        "num": 40,
+        "text": "Underground excavator, or a Minecraft player",
+        "row": 8,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "MINER"
+      },
+      {
+        "num": 42,
+        "text": "Added during post-production",
+        "row": 9,
+        "col": 0,
+        "len": 8,
+        "dir": "across",
+        "answer": "EDITEDIN"
+      },
+      {
+        "num": 44,
+        "text": "Trapper Keeper, for one",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "BINDER"
+      },
+      {
+        "num": 45,
+        "text": "Emmy winner Wong of \"Beef\"",
+        "row": 10,
+        "col": 3,
+        "len": 3,
+        "dir": "across",
+        "answer": "ALI"
+      },
+      {
+        "num": 46,
+        "text": "Mineral found in oysters and sunscreen",
+        "row": 10,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "ZINC"
+      },
+      {
+        "num": 47,
+        "text": "Much-hyped cultural phenomenon",
+        "row": 11,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "THENEXTBIGTHING"
+      },
+      {
+        "num": 55,
+        "text": "Vacation goal, for short",
+        "row": 12,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "RANDR"
+      },
+      {
+        "num": 56,
+        "text": "High aspirations",
+        "row": 12,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "HOPES"
+      },
+      {
+        "num": 57,
+        "text": "\"As ___ my last email...\"",
+        "row": 12,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "PER"
+      },
+      {
+        "num": 58,
+        "text": "Capitol Hill assistants",
+        "row": 13,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "AIDES"
+      },
+      {
+        "num": 59,
+        "text": "Baton ___, Louisiana",
+        "row": 13,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "ROUGE"
+      },
+      {
+        "num": 60,
+        "text": "Body spray notorious in locker rooms",
+        "row": 13,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "AXE"
+      },
+      {
+        "num": 61,
+        "text": "Dance with corsages and limos",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "PROM"
+      },
+      {
+        "num": 62,
+        "text": "Remove from soil to replant",
+        "row": 14,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "UNPOT"
+      },
+      {
+        "num": 63,
+        "text": "Messy bedroom, jokingly",
+        "row": 14,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "STY"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Mobile plan allowance, or Picard's android pal",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "DATA"
+      },
+      {
+        "num": 2,
+        "text": "Snowman who loves warm hugs",
+        "row": 0,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "OLAF"
+      },
+      {
+        "num": 3,
+        "text": "Strike through with a pen",
+        "row": 0,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "XOUT"
+      },
+      {
+        "num": 4,
+        "text": "Lively minds or quick-witted folks",
+        "row": 0,
+        "col": 4,
+        "len": 7,
+        "dir": "down",
+        "answer": "ESPRITS"
+      },
+      {
+        "num": 5,
+        "text": "Flew past in a flash",
+        "row": 0,
+        "col": 5,
+        "len": 6,
+        "dir": "down",
+        "answer": "SPEDBY"
+      },
+      {
+        "num": 6,
+        "text": "Polynesian carvings or beach bar torches",
+        "row": 0,
+        "col": 6,
+        "len": 5,
+        "dir": "down",
+        "answer": "TIKIS"
+      },
+      {
+        "num": 7,
+        "text": "Prince Harry's posh alma mater",
+        "row": 0,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "ETON"
+      },
+      {
+        "num": 8,
+        "text": "Acknowledged, as a DM, or noticed",
+        "row": 0,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "SEEN"
+      },
+      {
+        "num": 9,
+        "text": "Soft whisper or heart anomaly",
+        "row": 0,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "MURMUR"
+      },
+      {
+        "num": 10,
+        "text": "Unleavened flatbread paired with curry",
+        "row": 0,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "ROTI"
+      },
+      {
+        "num": 11,
+        "text": "Privy to, like a secret plan",
+        "row": 0,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "INON"
+      },
+      {
+        "num": 12,
+        "text": "Chimney sweep's powdery grime",
+        "row": 0,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "SOOT"
+      },
+      {
+        "num": 15,
+        "text": "Cask for bourbon, or roll along quickly",
+        "row": 1,
+        "col": 10,
+        "len": 6,
+        "dir": "down",
+        "answer": "BARREL"
+      },
+      {
+        "num": 20,
+        "text": "Makes a blunder",
+        "row": 3,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "ERRS"
+      },
+      {
+        "num": 21,
+        "text": "Gut bacterium behind romaine lettuce recalls",
+        "row": 3,
+        "col": 9,
+        "len": 5,
+        "dir": "down",
+        "answer": "ECOLI"
+      },
+      {
+        "num": 24,
+        "text": "Breadth of a project, or examine closely",
+        "row": 5,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "SCOPE"
+      },
+      {
+        "num": 25,
+        "text": "Baseball-headed mascot for Cincinnati",
+        "row": 5,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "MRRED"
+      },
+      {
+        "num": 26,
+        "text": "Traditional flowing Vietnamese tunic",
+        "row": 5,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "AODAI"
+      },
+      {
+        "num": 27,
+        "text": "Longtime Utah senator Hatch",
+        "row": 5,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "ORRIN"
+      },
+      {
+        "num": 28,
+        "text": "Cinnamon-colored pear variety",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "BOSC"
+      },
+      {
+        "num": 29,
+        "text": "Spiral-horned African antelope",
+        "row": 5,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "ELAND"
+      },
+      {
+        "num": 30,
+        "text": "Pok\u00e9mon that evolves into eight different forms",
+        "row": 5,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "EEVEE"
+      },
+      {
+        "num": 31,
+        "text": "Red Sox Hall of Famer Bobby",
+        "row": 5,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "DOERR"
+      },
+      {
+        "num": 33,
+        "text": "South Asian yogurt served with parathas",
+        "row": 6,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "DAHI"
+      },
+      {
+        "num": 36,
+        "text": "New Jersey military post, for short",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "down",
+        "answer": "FTDIX"
+      },
+      {
+        "num": 39,
+        "text": "Fishers chasing snakelike catches",
+        "row": 8,
+        "col": 4,
+        "len": 6,
+        "dir": "down",
+        "answer": "EELERS"
+      },
+      {
+        "num": 40,
+        "text": "Uncirculated coin package for collectors",
+        "row": 8,
+        "col": 10,
+        "len": 7,
+        "dir": "down",
+        "answer": "MINTSET"
+      },
+      {
+        "num": 41,
+        "text": "Creep forward, with \"along\"",
+        "row": 8,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "INCH"
+      },
+      {
+        "num": 43,
+        "text": "Bicycle made for two",
+        "row": 9,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "TANDEM"
+      },
+      {
+        "num": 44,
+        "text": "Trait of someone who's full of themselves",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "down",
+        "answer": "BIGEGO"
+      },
+      {
+        "num": 46,
+        "text": "Fasten, as a hoodie",
+        "row": 10,
+        "col": 8,
+        "len": 5,
+        "dir": "down",
+        "answer": "ZIPUP"
+      },
+      {
+        "num": 47,
+        "text": "Admiral Ackbar's famous realization",
+        "row": 11,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "TRAP"
+      },
+      {
+        "num": 48,
+        "text": "Rapunzel's defining feature",
+        "row": 11,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "HAIR"
+      },
+      {
+        "num": 49,
+        "text": "Prefix with skeleton or thermic",
+        "row": 11,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "ENDO"
+      },
+      {
+        "num": 50,
+        "text": "Fast-food drive-___",
+        "row": 11,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "THRU"
+      },
+      {
+        "num": 51,
+        "text": "Stroke of great fortune",
+        "row": 11,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "BOON"
+      },
+      {
+        "num": 52,
+        "text": "Hoppy pours at a craft brewery",
+        "row": 11,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "IPAS"
+      },
+      {
+        "num": 53,
+        "text": "\"Thank U, ___\" (Ariana Grande anthem)",
+        "row": 11,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "NEXT"
+      },
+      {
+        "num": 54,
+        "text": "Doctor Meredith on a long-running ABC medical drama",
+        "row": 11,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "GREY"
+      }
+    ]
+  }
+}
