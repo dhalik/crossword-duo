@@ -1,0 +1,146 @@
+{
+  "id": "mini-2026-12-12",
+  "title": "Saturday Mini",
+  "date": "2026-12-12",
+  "type": "mini",
+  "difficulty": "Easy",
+  "rating": 4.9,
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "A",
+      "R",
+      "C",
+      "."
+    ],
+    [
+      "C",
+      "L",
+      "A",
+      "R",
+      "A"
+    ],
+    [
+      "A",
+      "L",
+      "T",
+      "E",
+      "R"
+    ],
+    [
+      "R",
+      "A",
+      "I",
+      "S",
+      "E"
+    ],
+    [
+      ".",
+      "H",
+      "O",
+      "T",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "ARC",
+        "dir": "across",
+        "text": "Curved geometric path"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "CLARA",
+        "dir": "across",
+        "text": "Nutcracker heroine"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "ALTER",
+        "dir": "across",
+        "text": "Make minor adjustments to"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "RAISE",
+        "dir": "across",
+        "text": "Elevate or lift higher"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "HOT",
+        "dir": "across",
+        "text": "Opposite of freezing cold"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "CAR",
+        "dir": "down",
+        "text": "Highway vehicle"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "ALLAH",
+        "dir": "down",
+        "text": "Word related to allah"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "RATIO",
+        "dir": "down",
+        "text": "Mathematical proportion"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "CREST",
+        "dir": "down",
+        "text": "Peak of a mountain or wave"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ARE",
+        "dir": "down",
+        "text": "\"We ___ the champions!\""
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}

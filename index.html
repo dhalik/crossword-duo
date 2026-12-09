@@ -958,7 +958,8 @@
       .then(res => res.json())
       .then(list => {
         puzzleManifest = list;
-        const todayMini = list.find(p => p.type === 'mini');
+        const todayIso = new Date().toISOString().slice(0, 10);
+        const todayMini = list.find(p => p.type === 'mini' && p.date === todayIso) || list.find(p => p.type === 'mini');
         if (todayMini) {
           const titleEl = document.getElementById('hero-puzzle-title');
           if (titleEl) titleEl.textContent = todayMini.title;
@@ -976,7 +977,10 @@
     async function pickAndLoadPuzzle(puzzleIdOrType) {
       if (puzzleManifest.length > 0) {
         let choice = puzzleManifest.find(p => p.id === puzzleIdOrType);
-        if (!choice) {
+        if (!choice && puzzleIdOrType === 'mini') {
+          const todayIso = new Date().toISOString().slice(0, 10);
+          choice = puzzleManifest.find(p => p.type === 'mini' && p.date === todayIso) || puzzleManifest.find(p => p.type === 'mini');
+        } else if (!choice) {
           const matching = puzzleManifest.filter(p => p.type === puzzleIdOrType);
           choice = matching.length > 0 ? matching[0] : puzzleManifest[0];
         }

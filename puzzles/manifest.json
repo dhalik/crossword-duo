@@ -1,5 +1,19 @@
 [
   {
+    "id": "mini-2026-12-12",
+    "title": "Saturday Mini",
+    "date": "2026-12-12",
+    "type": "mini",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/mini-2026-12-12.json",
+    "author": "Crossword Duo"
+  },
+  {
     "id": "mini-holiday-cheer",
     "title": "Holiday Cheer",
     "date": "2026-12-11",
