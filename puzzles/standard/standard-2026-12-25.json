@@ -1,0 +1,1121 @@
+{
+  "id": "standard-2026-12-25",
+  "title": "Double Espresso",
+  "author": "Crossword Duo",
+  "date": "2026-12-25",
+  "type": "standard",
+  "difficulty": "Medium",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      14,
+      11
+    ]
+  ],
+  "grid": [
+    [
+      "A",
+      "T",
+      "T",
+      ".",
+      "B",
+      "F",
+      "L",
+      "A",
+      "T",
+      ".",
+      ".",
+      "W",
+      "E",
+      "S",
+      "T"
+    ],
+    [
+      "H",
+      "A",
+      "S",
+      ".",
+      "R",
+      "E",
+      "I",
+      "C",
+      "H",
+      ".",
+      "O",
+      "R",
+      "A",
+      "L",
+      "E"
+    ],
+    [
+      "E",
+      "R",
+      "A",
+      ".",
+      "A",
+      "N",
+      "N",
+      "E",
+      "E",
+      ".",
+      "C",
+      "A",
+      "R",
+      "O",
+      "M"
+    ],
+    [
+      "M",
+      "O",
+      "R",
+      "N",
+      "I",
+      "N",
+      "G",
+      "R",
+      "O",
+      "U",
+      "T",
+      "I",
+      "N",
+      "E",
+      "S"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "O",
+      "L",
+      "E",
+      "O",
+      ".",
+      ".",
+      "B",
+      "E",
+      "T",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "I",
+      "M",
+      "F",
+      "U",
+      "L",
+      "L",
+      ".",
+      "F",
+      "R",
+      "O",
+      "T",
+      "H",
+      "E",
+      "R",
+      "S"
+    ],
+    [
+      "C",
+      "A",
+      "U",
+      "S",
+      "E",
+      ".",
+      "S",
+      "E",
+      "A",
+      "L",
+      "S",
+      ".",
+      "N",
+      "A",
+      "T"
+    ],
+    [
+      "I",
+      "N",
+      "N",
+      ".",
+      ".",
+      "T",
+      "O",
+      "A",
+      "S",
+      "T",
+      ".",
+      ".",
+      "D",
+      "R",
+      "E"
+    ],
+    [
+      "N",
+      "O",
+      "G",
+      ".",
+      "O",
+      "H",
+      "A",
+      "R",
+      "A",
+      ".",
+      "A",
+      "M",
+      "E",
+      "E",
+      "N"
+    ],
+    [
+      "G",
+      "R",
+      "I",
+      "N",
+      "D",
+      "E",
+      "R",
+      "S",
+      ".",
+      "S",
+      "B",
+      "A",
+      "R",
+      "R",
+      "O"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "O",
+      "D",
+      "E",
+      ".",
+      ".",
+      "A",
+      "N",
+      "T",
+      "S",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "P",
+      "R",
+      "E",
+      "S",
+      "S",
+      "U",
+      "R",
+      "E",
+      "C",
+      "O",
+      "O",
+      "K",
+      "E",
+      "R",
+      "S"
+    ],
+    [
+      "L",
+      "I",
+      "T",
+      "H",
+      "O",
+      ".",
+      "O",
+      "R",
+      "T",
+      "O",
+      "N",
+      ".",
+      "X",
+      "E",
+      "M"
+    ],
+    [
+      "E",
+      "F",
+      "R",
+      "O",
+      "N",
+      ".",
+      "S",
+      "E",
+      "I",
+      "Z",
+      "E",
+      ".",
+      "E",
+      "L",
+      "O"
+    ],
+    [
+      "A",
+      "F",
+      "E",
+      "W",
+      ".",
+      ".",
+      "A",
+      "S",
+      "N",
+      "E",
+      "R",
+      ".",
+      "D",
+      "O",
+      "G"
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Telecom giant once known as \"Ma Bell\"",
+        "row": 0,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "ATT"
+      },
+      {
+        "num": 4,
+        "text": "Key with two flats",
+        "row": 0,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "BFLAT"
+      },
+      {
+        "num": 9,
+        "text": "Compass point toward sunset",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "WEST"
+      },
+      {
+        "num": 13,
+        "text": "Possesses or holds",
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "HAS"
+      },
+      {
+        "num": 14,
+        "text": "Steve who composed \"Music for 18 Musicians\"",
+        "row": 1,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "REICH"
+      },
+      {
+        "num": 15,
+        "text": "Papal vestment worn with a chasuble",
+        "row": 1,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ORALE"
+      },
+      {
+        "num": 16,
+        "text": "Taylor Swift stadium tour concept",
+        "row": 2,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "ERA"
+      },
+      {
+        "num": 17,
+        "text": "Year, in Lyon",
+        "row": 2,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "ANNEE"
+      },
+      {
+        "num": 18,
+        "text": "Billiard ball rebound",
+        "row": 2,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "CAROM"
+      },
+      {
+        "num": 19,
+        "text": "Early rituals that might kick off with a roast",
+        "row": 3,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "MORNINGROUTINES"
+      },
+      {
+        "num": 22,
+        "text": "Vintage butter alternative",
+        "row": 4,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "OLEO"
+      },
+      {
+        "num": 23,
+        "text": "\"Count me in!\"",
+        "row": 4,
+        "col": 9,
+        "len": 3,
+        "dir": "across",
+        "answer": "BET"
+      },
+      {
+        "num": 24,
+        "text": "\"No more dessert for me, thanks\"",
+        "row": 5,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "IMFULL"
+      },
+      {
+        "num": 27,
+        "text": "Handheld wands that foam up warm milk",
+        "row": 5,
+        "col": 7,
+        "len": 8,
+        "dir": "across",
+        "answer": "FROTHERS"
+      },
+      {
+        "num": 32,
+        "text": "Rallying point for an activist",
+        "row": 6,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "CAUSE"
+      },
+      {
+        "num": 33,
+        "text": "Envelopes' adhesive flaps",
+        "row": 6,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "SEALS"
+      },
+      {
+        "num": 34,
+        "text": "D.C. ballplayer, familiarly",
+        "row": 6,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "NAT"
+      },
+      {
+        "num": 35,
+        "text": "Quaint overnight stop",
+        "row": 7,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "INN"
+      },
+      {
+        "num": 36,
+        "text": "Breakfast order, or a drink before 'cheers!'",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "TOAST"
+      },
+      {
+        "num": 37,
+        "text": "Doctor who discovered Eminem and 50 Cent",
+        "row": 7,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "DRE"
+      },
+      {
+        "num": 38,
+        "text": "Spiced holiday cup topped with nutmeg",
+        "row": 8,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "NOG"
+      },
+      {
+        "num": 39,
+        "text": "Catherine who played Moira Rose",
+        "row": 8,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "OHARA"
+      },
+      {
+        "num": 40,
+        "text": "Aml who starred in \"Sense8\"",
+        "row": 8,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "AMEEN"
+      },
+      {
+        "num": 42,
+        "text": "Hardworking hustle-culture types, or deli subs",
+        "row": 9,
+        "col": 0,
+        "len": 8,
+        "dir": "across",
+        "answer": "GRINDERS"
+      },
+      {
+        "num": 44,
+        "text": "Mall food court pizza chain",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "SBARRO"
+      },
+      {
+        "num": 45,
+        "text": "Keats poem addressed to a Grecian urn",
+        "row": 10,
+        "col": 3,
+        "len": 3,
+        "dir": "across",
+        "answer": "ODE"
+      },
+      {
+        "num": 46,
+        "text": "Tiny picnic crashers in a line",
+        "row": 10,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "ANTS"
+      },
+      {
+        "num": 47,
+        "text": "Kitchen pots that thrive under intense heat",
+        "row": 11,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "PRESSURECOOKERS"
+      },
+      {
+        "num": 55,
+        "text": "Vintage print made from stone, briefly",
+        "row": 12,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "LITHO"
+      },
+      {
+        "num": 56,
+        "text": "WWE star Randy known for the RKO",
+        "row": 12,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "ORTON"
+      },
+      {
+        "num": 57,
+        "text": "Nonbinary pronoun paired with \"xyr\"",
+        "row": 12,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "XEM"
+      },
+      {
+        "num": 58,
+        "text": "\"High School Musical\" heartthrob Zac",
+        "row": 13,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "EFRON"
+      },
+      {
+        "num": 59,
+        "text": "Take by force, like the day",
+        "row": 13,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "SEIZE"
+      },
+      {
+        "num": 60,
+        "text": "\"Mr. Blue Sky\" rock band, familiarly",
+        "row": 13,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "ELO"
+      },
+      {
+        "num": 61,
+        "text": "More than none, but not many",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "AFEW"
+      },
+      {
+        "num": 62,
+        "text": "Ed who voiced Carl in \"Up\"",
+        "row": 14,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "ASNER"
+      },
+      {
+        "num": 63,
+        "text": "Barking pet that chases its tail",
+        "row": 14,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "DOG"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "\"Excuse me!\"",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "AHEM"
+      },
+      {
+        "num": 2,
+        "text": "Purple bubble tea flavor",
+        "row": 0,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "TARO"
+      },
+      {
+        "num": 3,
+        "text": "Nicholas II, for one",
+        "row": 0,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "TSAR"
+      },
+      {
+        "num": 4,
+        "text": "Reading system with raised dots",
+        "row": 0,
+        "col": 4,
+        "len": 7,
+        "dir": "down",
+        "answer": "BRAILLE"
+      },
+      {
+        "num": 5,
+        "text": "Licorice-flavored herb in Italian sausage",
+        "row": 0,
+        "col": 5,
+        "len": 6,
+        "dir": "down",
+        "answer": "FENNEL"
+      },
+      {
+        "num": 6,
+        "text": "Insider jargon",
+        "row": 0,
+        "col": 6,
+        "len": 5,
+        "dir": "down",
+        "answer": "LINGO"
+      },
+      {
+        "num": 7,
+        "text": "Predator laptop maker",
+        "row": 0,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "ACER"
+      },
+      {
+        "num": 8,
+        "text": "Actor James of \"The White Lotus\"",
+        "row": 0,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "THEO"
+      },
+      {
+        "num": 9,
+        "text": "Spectral apparition",
+        "row": 0,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "WRAITH"
+      },
+      {
+        "num": 10,
+        "text": "Pull down a salary",
+        "row": 0,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "EARN"
+      },
+      {
+        "num": 11,
+        "text": "Plum used in tart gin",
+        "row": 0,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "SLOE"
+      },
+      {
+        "num": 12,
+        "text": "Thames estuary sounds, phonetically",
+        "row": 0,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "TEMS"
+      },
+      {
+        "num": 15,
+        "text": "Groups of eight musicians",
+        "row": 1,
+        "col": 10,
+        "len": 6,
+        "dir": "down",
+        "answer": "OCTETS"
+      },
+      {
+        "num": 20,
+        "text": "\"We,\" across the Channel",
+        "row": 3,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "NOUS"
+      },
+      {
+        "num": 21,
+        "text": "Horseshoe-shaped hardware fastener",
+        "row": 3,
+        "col": 9,
+        "len": 5,
+        "dir": "down",
+        "answer": "UBOLT"
+      },
+      {
+        "num": 24,
+        "text": "Sweet cupcake crown",
+        "row": 5,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "ICING"
+      },
+      {
+        "num": 25,
+        "text": "Wayne family estate, for one",
+        "row": 5,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "MANOR"
+      },
+      {
+        "num": 26,
+        "text": "Mushrooms, molds, and yeasts",
+        "row": 5,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "FUNGI"
+      },
+      {
+        "num": 27,
+        "text": "Phobias and dreads",
+        "row": 5,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "FEARS"
+      },
+      {
+        "num": 28,
+        "text": "Tabula ___ (blank slate)",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "RASA"
+      },
+      {
+        "num": 29,
+        "text": "Sci-fi kid Wiggin of sci-fi fame",
+        "row": 5,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "ENDER"
+      },
+      {
+        "num": 30,
+        "text": "More hard to come by",
+        "row": 5,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "RARER"
+      },
+      {
+        "num": 31,
+        "text": "Court reporter, for short",
+        "row": 5,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "STENO"
+      },
+      {
+        "num": 33,
+        "text": "Glide high like a hawk",
+        "row": 6,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "SOAR"
+      },
+      {
+        "num": 36,
+        "text": "Brussels-based 27-nation bloc, briefly",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "down",
+        "answer": "THEEU"
+      },
+      {
+        "num": 39,
+        "text": "Likeliest to win, at the racetrack",
+        "row": 8,
+        "col": 4,
+        "len": 6,
+        "dir": "down",
+        "answer": "ODDSON"
+      },
+      {
+        "num": 40,
+        "text": "Fitness gadget promising a six-pack",
+        "row": 8,
+        "col": 10,
+        "len": 7,
+        "dir": "down",
+        "answer": "ABTONER"
+      },
+      {
+        "num": 41,
+        "text": "Jim Carrey's green-faced disguise",
+        "row": 8,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "MASK"
+      },
+      {
+        "num": 43,
+        "text": "Dinner reservation flake",
+        "row": 9,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "NOSHOW"
+      },
+      {
+        "num": 44,
+        "text": "Hit nine more minutes in bed",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "down",
+        "answer": "SNOOZE"
+      },
+      {
+        "num": 46,
+        "text": "Protein found in muscle fibers",
+        "row": 10,
+        "col": 8,
+        "len": 5,
+        "dir": "down",
+        "answer": "ACTIN"
+      },
+      {
+        "num": 47,
+        "text": "\"Guilty\" or \"not guilty\", in court",
+        "row": 11,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "PLEA"
+      },
+      {
+        "num": 48,
+        "text": "Memorable guitar hook",
+        "row": 11,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "RIFF"
+      },
+      {
+        "num": 49,
+        "text": "Basic French verb meaning \"to be\"",
+        "row": 11,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "ETRE"
+      },
+      {
+        "num": 50,
+        "text": "Civil rights icon Parks",
+        "row": 11,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "ROSA"
+      },
+      {
+        "num": 51,
+        "text": "\"___ T\u00fa\" (1973 Eurovision hit)",
+        "row": 11,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "ERES"
+      },
+      {
+        "num": 52,
+        "text": "Scratched out on a ballot",
+        "row": 11,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "EXED"
+      },
+      {
+        "num": 53,
+        "text": "Corporate move, for short",
+        "row": 11,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "RELO"
+      },
+      {
+        "num": 54,
+        "text": "Gritty urban haze over Los Angeles",
+        "row": 11,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "SMOG"
+      }
+    ]
+  }
+}

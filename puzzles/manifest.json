@@ -180,5 +180,18 @@
       "cols": 15
     },
     "path": "puzzles/standard/standard-2026-12-24.json"
+  },
+  {
+    "id": "standard-2026-12-25",
+    "title": "Double Espresso",
+    "author": "Crossword Duo",
+    "date": "2026-12-25",
+    "type": "standard",
+    "difficulty": "Medium",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/standard-2026-12-25.json"
   }
 ]
