@@ -130,71 +130,6 @@
     "path": "puzzles/standard/what-a-show.json"
   },
   {
-    "id": "standard-2026-12-13",
-    "title": "Lucky Thirteen",
-    "author": "Crossword Duo",
-    "date": "2026-12-13",
-    "type": "standard",
-    "difficulty": "Medium",
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-2026-12-13.json"
-  },
-  {
-    "id": "standard-2026-12-14",
-    "title": "Crossword Duo Standard",
-    "author": "Crossword Duo",
-    "date": "2026-12-14",
-    "type": "standard",
-    "difficulty": "Medium",
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-2026-12-14.json"
-  },
-  {
-    "id": "standard-2026-12-15",
-    "title": "Double Feature",
-    "author": "Crossword Duo",
-    "date": "2026-12-15",
-    "type": "standard",
-    "difficulty": "Medium",
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-2026-12-15.json"
-  },
-  {
-    "id": "standard-2026-12-17",
-    "title": "Lucky Thirteen",
-    "author": "Crossword Duo",
-    "date": "2026-12-17",
-    "type": "standard",
-    "difficulty": "Medium",
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-2026-12-17.json"
-  },
-  {
-    "id": "standard-2026-12-18",
-    "title": "Lucky Thirteen",
-    "author": "Crossword Duo",
-    "date": "2026-12-18",
-    "type": "standard",
-    "difficulty": "Medium",
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-2026-12-18.json"
-  },
-  {
     "id": "standard-2026-12-19",
     "title": "Crossword Duo Standard",
     "author": "Crossword Duo",
@@ -232,19 +167,6 @@
       "cols": 15
     },
     "path": "puzzles/standard/standard-2026-12-20.json"
-  },
-  {
-    "id": "standard-2026-12-22",
-    "title": "Double Feature",
-    "author": "Crossword Duo",
-    "date": "2026-12-22",
-    "type": "standard",
-    "difficulty": "Medium",
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-2026-12-22.json"
   },
   {
     "id": "standard-2026-12-23",
