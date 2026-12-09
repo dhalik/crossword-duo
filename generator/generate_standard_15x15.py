@@ -157,6 +157,7 @@ Propose a fresh, clever 15x15 crossword theme with {len(slot_lengths)} cohesive 
 Draw from pop culture, movies, music, TV, modern idioms, food, or clever wordplay/puns!
 The theme entries MUST have these exact letter counts (spaces and punctuation removed, A-Z only): [{lengths_desc}].
 Prefer lively multi-word phrases with normal English letters (avoid Q, X, Z, J where possible so crossings fill cleanly).
+CRITICAL: NEVER pad a word or phrase with extra dummy letters (like a trailing X, Z, or Q) to hit the letter count. Every entry must be a 100% real, natural English word or phrase — if a phrase is 14 letters, pick a different real 15-letter phrase instead!
 
 Return ONLY valid JSON in this exact format:
 {{
@@ -171,6 +172,11 @@ Return ONLY valid JSON in this exact format:
     try:
         res = gemini_json_request(prompt, api_key, timeout=25)
         entries = [re.sub(r"[^A-Z]", "", e.upper()) for e in res.get("entries", [])]
+        # Reject any bogus trailing X/Q/Z padding (e.g. FIFTYFIFTYODDSX)
+        has_padding = any(len(e) >= 8 and e.endswith(("X", "Q")) and not e.endswith(("BOX", "FOX", "TAX", "MAX", "SIX", "MIX", "FIX", "WAX", "HEX", "VEX", "PIX", "TUX", "LUX", "SOX", "LOX", "REMIX", "MATRIX", "NETFLIX", "PHOENIX", "COMPLEX", "CLIMAX", "PARADOX", "SANDBOX", "JUKEBOX", "TOOLBOX", "MAILBOX", "CHATBOX", "BEATBOX")) for e in entries)
+        if has_padding:
+            print(f"[WARN] Rejected padded Gemini theme entries: {entries}", file=sys.stderr)
+            return None
         if len(entries) == len(slot_lengths) and all(len(e) == l for e, l in zip(entries, slot_lengths)):
             clues = {}
             for k, v in res.get("clues", {}).items():
@@ -461,17 +467,14 @@ def build_standard_puzzle(target_date_str=None, template_name=None, update_manif
     # Sort seed indices by length descending so fallback keeps the biggest marquee theme entries
     longest_seed_keys = sorted(seed_assignments.keys(), key=lambda i: -slots[i]["len"])
     for attempt in range(1, max_attempts + 1):
-        if attempt <= 2:
+        if attempt <= 3:
             seeds = seed_assignments
-            t_lim = 8.0
-        elif attempt <= 4 and len(longest_seed_keys) > 2:
-            seeds = {k: seed_assignments[k] for k in longest_seed_keys[:2]}
-            t_lim = 12.0
-            if attempt == 3:
-                print(f"      Relaxing to top 2 marquee theme entries: {list(seeds.values())}...")
-        elif attempt <= 5:
-            seeds = {k: seed_assignments[k] for k in longest_seed_keys[:2]} if longest_seed_keys else {}
             t_lim = 15.0
+        elif attempt <= 5 and len(longest_seed_keys) > 2:
+            seeds = {k: seed_assignments[k] for k in longest_seed_keys[:2]}
+            t_lim = 15.0
+            if attempt == 4:
+                print(f"      Relaxing to top 2 marquee theme entries: {list(seeds.values())}...")
         else:
             seeds = {}
             t_lim = 15.0
