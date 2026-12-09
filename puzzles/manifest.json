@@ -10,7 +10,8 @@
       "rows": 5,
       "cols": 5
     },
-    "path": "puzzles/minis/across-the-pond.json"
+    "path": "puzzles/minis/across-the-pond.json",
+    "author": "Crossword Duo"
   },
   {
     "id": "mini-2026-12-08",
@@ -23,12 +24,13 @@
       "rows": 5,
       "cols": 5
     },
-    "path": "puzzles/minis/flower-power.json"
+    "path": "puzzles/minis/flower-power.json",
+    "author": "Crossword Duo"
   },
   {
     "id": "escape-claws",
     "title": "Escape Claws",
-    "author": "Richard Strong Bowen\n",
+    "author": "Richard Strong Bowen",
     "type": "standard",
     "difficulty": "Medium",
     "rating": 4.8,

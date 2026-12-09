@@ -541,7 +541,8 @@
         <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: #60a5fa; font-weight: 700;" id="hero-date-label">Today's Mini</span>
         <span style="font-size: 0.75rem; color: var(--text-muted);">5x5</span>
       </div>
-      <h2 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;" id="hero-puzzle-title">Daily Mini</h2>
+      <h2 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 4px;" id="hero-puzzle-title">Daily Mini</h2>
+      <div style="font-size: 0.75rem; color: #60a5fa; margin-bottom: 12px; font-weight: 500;" id="hero-puzzle-author">Constructed by Crossword Duo</div>
       <p style="margin-bottom: 20px; font-size: 0.9rem; color: #94a3b8;">A quick, fresh 5x5 bite to start your day. Play solo or pass crosses with a partner.</p>
       
       <button id="btn-play-today" class="btn btn-primary" style="font-size: 1.05rem; padding: 14px; width: 100%; font-weight: 600;">Play Today's Puzzle</button>
@@ -906,10 +907,11 @@
         card.className = `archive-item-card ${isCompleted ? 'completed' : ''}`;
         
         let metaDateOrAuthor = '';
+        const authorName = (p.author && p.author.trim()) ? p.author.trim() : 'Crossword Duo';
         if (p.date) {
-          metaDateOrAuthor = `<span style="color: #60a5fa;">📅 ${p.date}</span>`;
-        } else if (p.author) {
-          metaDateOrAuthor = `<span>by ${p.author.trim()}</span>`;
+          metaDateOrAuthor = `<span style="color: #60a5fa;">📅 ${p.date}</span> · <span>by ${authorName}</span>`;
+        } else {
+          metaDateOrAuthor = `<span>by ${authorName}</span>`;
         }
 
         const sizeLabel = p.size ? `${p.size.rows}×${p.size.cols}` : (p.type === 'mini' ? '5×5' : '15×15');
@@ -994,7 +996,10 @@
     function normalizePuzzle(p) {
       if (!p) return;
       
-      // Auto-extract blackCells from grid array if not present
+      // Default constructed author attribution
+      if (!p.author || !p.author.trim()) {
+        p.author = 'Crossword Duo';
+      }
       if (!p.blackCells && p.grid) {
         p.blackCells = [];
         for (let r = 0; r < p.size.rows; r++) {
@@ -1822,11 +1827,12 @@
     // Copy Result for Friends (Wordle style)
     function generateShareText() {
       const puzTitle = (puzzle && puzzle.title) ? puzzle.title : "Crossword Duo";
+      const author = (puzzle && puzzle.author) ? puzzle.author.trim() : "Crossword Duo";
       const mode = (userRole === 'all') ? "Solo" : "Co-op Duo";
       const timeStr = formatTime(totalSolveSeconds);
       const gameUrl = "https://dhalik.github.io/crossword-duo/";
       
-      return `Crossword Duo · ${puzTitle}\nMode: ${mode} · Time: ${timeStr}\n🟩🟩🟩🟩🟩\nPlay here: ${gameUrl}`;
+      return `Crossword Duo · ${puzTitle}\nBy: ${author} · Mode: ${mode} · Time: ${timeStr}\n🟩🟩🟩🟩🟩\nPlay here: ${gameUrl}`;
     }
 
     const btnShare = document.getElementById('btn-share-result');

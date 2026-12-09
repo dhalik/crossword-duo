@@ -112,7 +112,12 @@ def generate_mini_puzzle(max_seconds=15):
                                 puzzle = {
                                     'title': 'Daily Duo Mini',
                                     'size': {'rows': 5, 'cols': 5},
-                                    'common_ratio': f'{common_count}/10',
+                                    'title': 'Daily Mini',
+                                'author': 'Crossword Duo',
+                                'type': 'mini',
+                                'difficulty': 'Easy',
+                                'rating': 4.8,
+                                'common_ratio': f'{common_count}/10',
                                     'grid': ["".join(r) for r in grid],
                                     'across': [
                                         {'num': 1, 'row': 0, 'col': 1, 'len': 4, 'answer': w_r0},
