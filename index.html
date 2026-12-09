@@ -506,6 +506,15 @@
     </div>
   </div>
 
+  <!-- Incomplete / Error Toast Modal -->
+  <div id="error-modal" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.8); z-index: 100; justify-content: center; align-items: center; padding: 20px;">
+    <div class="win-box" style="border-color: #f59e0b;">
+      <h2 style="margin: 0 0 10px 0; color: #f59e0b;">Almost There!</h2>
+      <p style="color: var(--text);">The puzzle is completely filled, but at least one letter isn't quite right. Review your crosses!</p>
+      <button class="btn btn-primary" onclick="document.getElementById('error-modal').style.display='none'">Keep Trying</button>
+    </div>
+  </div>
+
   <script>
     /* --- SAMPLE 5x5 MINI CROSSWORD DATA --- */
     // A clean, lively 5x5 mini to test the mechanics
@@ -1012,14 +1021,14 @@
       else if (userRole === 'down') cluesToDisplay = puzzle.clues.down;
       else cluesToDisplay = [...puzzle.clues.across, ...puzzle.clues.down];
 
-      let solvedCount = 0;
+      let filledCount = 0;
 
       cluesToDisplay.forEach(clue => {
-        const isSolved = checkWordSolved(clue);
-        if (isSolved) solvedCount++;
+        const isFilled = checkWordFilled(clue);
+        if (isFilled) filledCount++;
 
         const item = document.createElement('div');
-        item.className = `clue-item ${isSolved ? 'completed' : ''}`;
+        item.className = `clue-item ${isFilled ? 'completed' : ''}`;
         item.id = `clue-${clue.dir}-${clue.num}`;
         item.innerHTML = `
           <span class="clue-num">${clue.num}${clue.dir[0].toUpperCase()}</span>
@@ -1033,7 +1042,19 @@
         clueListEl.appendChild(item);
       });
 
-      clueProgressEl.textContent = `${solvedCount}/${cluesToDisplay.length} solved`;
+      clueProgressEl.textContent = `${filledCount}/${cluesToDisplay.length} filled`;
+    }
+
+    // Returns true if every square in the clue has a letter (regardless of correct/wrong)
+    function checkWordFilled(clue) {
+      for (let i = 0; i < clue.len; i++) {
+        const r = clue.dir === 'across' ? clue.row : clue.row + i;
+        const c = clue.dir === 'across' ? clue.col + i : clue.col;
+        if (!currentLetters[r][c] || currentLetters[r][c].trim() === '') {
+          return false;
+        }
+      }
+      return true;
     }
 
     function checkWordSolved(clue) {
@@ -1202,20 +1223,49 @@
 
     /* --- VICTORY CHECK --- */
     function checkVictoryCondition() {
+      // 1. Check if the entire board is filled out first
+      let allFilled = true;
+      for (let r = 0; r < puzzle.size.rows; r++) {
+        for (let c = 0; c < puzzle.size.cols; c++) {
+          if (!isBlackCell(r, c) && (!currentLetters[r][c] || currentLetters[r][c].trim() === '')) {
+            allFilled = false;
+            break;
+          }
+        }
+        if (!allFilled) break;
+      }
+
+      if (!allFilled) return false;
+
+      // 2. The board is 100% full. Now check correctness:
+      let allCorrect = true;
       for (let clue of puzzle.clues.across) {
-        if (!checkWordSolved(clue)) return false;
+        if (!checkWordSolved(clue)) {
+          allCorrect = false;
+          break;
+        }
       }
-      for (let clue of puzzle.clues.down) {
-        if (!checkWordSolved(clue)) return false;
+      if (allCorrect) {
+        for (let clue of puzzle.clues.down) {
+          if (!checkWordSolved(clue)) {
+            allCorrect = false;
+            break;
+          }
+        }
       }
 
-      // Broadcast victory if connected
-      if (conn && conn.open) {
-        conn.send({ type: 'VICTORY' });
+      if (allCorrect) {
+        // Broadcast victory if connected
+        if (conn && conn.open) {
+          conn.send({ type: 'VICTORY' });
+        }
+        showVictoryScreen();
+        return true;
+      } else {
+        // Board is completely filled, but has mistakes!
+        document.getElementById('error-modal').style.display = 'flex';
+        return false;
       }
-
-      showVictoryScreen();
-      return true;
     }
 
     function showVictoryScreen() {
