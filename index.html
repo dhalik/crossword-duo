@@ -377,6 +377,17 @@
       font-size: 0.85rem;
     }
 
+    /* In-game floating bar for finished puzzle review */
+    #finished-review-bar {
+      display: none;
+      background: #1e293b;
+      border-bottom: 1px solid #334155;
+      padding: 10px 16px;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+    }
+
     /* Victory Modal */
     #win-modal {
       display: none;
@@ -390,14 +401,37 @@
     }
     .win-box {
       background: var(--card-bg);
-      border: 2px solid var(--accent);
+      border: 1px solid #3b82f6;
       border-radius: 16px;
-      padding: 28px;
+      padding: 28px 24px;
       text-align: center;
-      max-width: 360px;
+      max-width: 380px;
       width: 100%;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
     }
-    .win-box h1 { margin: 0 0 10px 0; color: var(--accent); }
+    .win-box h1 { margin: 0 0 10px 0; color: #f8fafc; font-size: 1.6rem; }
+    .stat-badge {
+      display: inline-flex;
+      flex-direction: column;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 10px 16px;
+      margin: 12px 0 16px 0;
+    }
+    .stat-badge .stat-val {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: #60a5fa;
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-badge .stat-lbl {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
   </style>
 </head>
 <body>
@@ -464,6 +498,11 @@
 
   <!-- GAME VIEW -->
   <div id="game-view">
+    <div id="finished-review-bar">
+      <span style="color: #60a5fa; font-weight: 600;">Finished Puzzle Review</span>
+      <button id="btn-back-to-win" class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.8rem;">Summary Screen</button>
+    </div>
+
     <div class="role-banner">
       <div>Playing: <span id="partner-status">Connected</span></div>
       <div style="display:flex; align-items:center; gap: 8px;">
@@ -540,10 +579,34 @@
   <!-- Win Modal -->
   <div id="win-modal">
     <div class="win-box">
-      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: #60a5fa; font-weight: 700; margin-bottom: 8px;">Completed</div>
-      <h1 style="margin: 0 0 12px 0; font-size: 1.8rem; font-weight: 700;">Puzzle Solved</h1>
-      <p style="color: #94a3b8; font-size: 0.95rem; margin-bottom: 24px;">Clean finish. Every cross is verified.</p>
-      <button id="btn-win-restart" class="btn btn-primary" onclick="location.reload()" style="padding: 12px 24px;">Return to Menu</button>
+      <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: #60a5fa; font-weight: 700; margin-bottom: 4px;">Completed</div>
+      <h1 id="win-title" style="margin: 0 0 6px 0; font-size: 1.6rem; font-weight: 700;">Puzzle Solved</h1>
+      
+      <!-- Solve Time Badge -->
+      <div class="stat-badge">
+        <span id="win-time-val" class="stat-val">0:00</span>
+        <span class="stat-lbl">Time to Solve</span>
+      </div>
+
+      <p id="win-desc" style="color: #94a3b8; font-size: 0.85rem; margin-bottom: 20px;">Clean finish. Every cross is verified.</p>
+      
+      <!-- Primary Action: Share / Copy Result -->
+      <button id="btn-share-result" class="btn btn-primary" style="width: 100%; padding: 12px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        <span>Copy Result for Friends</span>
+      </button>
+
+      <div style="display: flex; gap: 8px; margin-bottom: 14px;">
+        <!-- View Finished Puzzle -->
+        <button id="btn-view-finished" class="btn btn-secondary" style="flex: 1; padding: 10px 8px; font-size: 0.85rem;">View Board</button>
+        <!-- Return to Menu -->
+        <button id="btn-win-restart" class="btn btn-secondary" onclick="location.reload()" style="flex: 1; padding: 10px 8px; font-size: 0.85rem;">New Puzzle</button>
+      </div>
+
+      <!-- Wordle-like Game Link preview -->
+      <div style="background: #0b0f19; border: 1px solid #1e293b; border-radius: 8px; padding: 10px 12px; text-align: left; font-size: 0.8rem; color: #94a3b8;">
+        <div style="color: #60a5fa; font-weight: 600; margin-bottom: 2px;">Crossword Duo</div>
+        <div style="word-break: break-all; color: #64748b; font-size: 0.75rem;">https://dhalik.github.io/crossword-duo/</div>
+      </div>
     </div>
   </div>
 
@@ -685,6 +748,10 @@
     let puzzleManifest = [];
     let userRole = 'all'; // 'across', 'down', or 'all'
     let currentLetters = [];
+    let startTime = null;
+    let timerInterval = null;
+    let totalSolveSeconds = 0;
+    let isPuzzleSolved = false;
     let selectedCell = { r: 0, c: 0 };
     let activeDirection = 'across'; // 'across' or 'down'
 
@@ -961,8 +1028,22 @@
     /* --- GAME LAUNCH & UI SETUP --- */
     function launchGame(role) {
       userRole = role;
+      isPuzzleSolved = false;
       lobbyView.style.display = 'none';
       gameView.style.display = 'flex';
+      
+      // Start solve timer
+      startTime = Date.now();
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        if (!isPuzzleSolved && startTime) {
+          totalSolveSeconds = Math.floor((Date.now() - startTime) / 1000);
+        }
+      }, 500);
+
+      // Reset review bar
+      const reviewBar = document.getElementById('finished-review-bar');
+      if (reviewBar) reviewBar.style.display = 'none';
       
       // Update top status badge to show active game mode
       if (role === 'all') {
@@ -1473,13 +1554,91 @@
       }
     }
 
+    function formatTime(totalSec) {
+      const mins = Math.floor(totalSec / 60);
+      const secs = totalSec % 60;
+      return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+    }
+
     function showVictoryScreen() {
+      isPuzzleSolved = true;
+      if (timerInterval) clearInterval(timerInterval);
+      if (startTime) {
+        totalSolveSeconds = Math.max(1, Math.floor((Date.now() - startTime) / 1000));
+      }
+
+      const formatted = formatTime(totalSolveSeconds);
+      const timeValEl = document.getElementById('win-time-val');
+      if (timeValEl) timeValEl.textContent = formatted;
+
+      const puzTitle = (puzzle && puzzle.title) ? puzzle.title : "Today's Puzzle";
+      const winTitle = document.getElementById('win-title');
+      if (winTitle) winTitle.textContent = puzTitle;
+
       confetti({
         particleCount: 120,
         spread: 80,
         origin: { y: 0.6 }
       });
       document.getElementById('win-modal').style.display = 'flex';
+    }
+
+    // Copy Result for Friends (Wordle style)
+    function generateShareText() {
+      const puzTitle = (puzzle && puzzle.title) ? puzzle.title : "Crossword Duo";
+      const mode = (userRole === 'all') ? "Solo" : "Co-op Duo";
+      const timeStr = formatTime(totalSolveSeconds);
+      const gameUrl = "https://dhalik.github.io/crossword-duo/";
+      
+      return `Crossword Duo · ${puzTitle}\nMode: ${mode} · Time: ${timeStr}\n🟩🟩🟩🟩🟩\nPlay here: ${gameUrl}`;
+    }
+
+    const btnShare = document.getElementById('btn-share-result');
+    if (btnShare) {
+      btnShare.onclick = async () => {
+        const text = generateShareText();
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+          }
+          const original = btnShare.innerHTML;
+          btnShare.innerHTML = `<span>Copied to Clipboard!</span>`;
+          btnShare.style.background = '#16a34a';
+          setTimeout(() => {
+            btnShare.innerHTML = original;
+            btnShare.style.background = '';
+          }, 2500);
+        } catch (e) {
+          alert('Share text:\n\n' + text);
+        }
+      };
+    }
+
+    // View Finished Puzzle (hides modal and exposes completed board)
+    const btnViewFinished = document.getElementById('btn-view-finished');
+    if (btnViewFinished) {
+      btnViewFinished.onclick = () => {
+        document.getElementById('win-modal').style.display = 'none';
+        const reviewBar = document.getElementById('finished-review-bar');
+        if (reviewBar) reviewBar.style.display = 'flex';
+      };
+    }
+
+    // Back to Completed Summary Screen
+    const btnBackToWin = document.getElementById('btn-back-to-win');
+    if (btnBackToWin) {
+      btnBackToWin.onclick = () => {
+        const reviewBar = document.getElementById('finished-review-bar');
+        if (reviewBar) reviewBar.style.display = 'none';
+        document.getElementById('win-modal').style.display = 'flex';
+      };
     }
   </script>
 </body>
