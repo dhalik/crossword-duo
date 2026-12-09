@@ -1,0 +1,1124 @@
+{
+  "id": "standard-2026-12-13",
+  "title": "Lucky Thirteen",
+  "author": "Crossword Duo",
+  "date": "2026-12-13",
+  "type": "standard",
+  "difficulty": "Medium",
+  "rating": 4.8,
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      10
+    ]
+  ],
+  "grid": [
+    [
+      "S",
+      "O",
+      "U",
+      "P",
+      ".",
+      "G",
+      "A",
+      "R",
+      "D",
+      "A",
+      ".",
+      "W",
+      "H",
+      "I",
+      "D"
+    ],
+    [
+      "H",
+      "U",
+      "N",
+      "H",
+      ".",
+      "E",
+      "P",
+      "E",
+      "E",
+      "S",
+      ".",
+      "H",
+      "O",
+      "N",
+      "E"
+    ],
+    [
+      "E",
+      "D",
+      "D",
+      "O",
+      ".",
+      "N",
+      "E",
+      "S",
+      "T",
+      "S",
+      ".",
+      "O",
+      "V",
+      "A",
+      "L"
+    ],
+    [
+      ".",
+      ".",
+      "E",
+      "N",
+      "T",
+      "E",
+      "R",
+      "T",
+      "A",
+      "I",
+      "N",
+      "M",
+      "E",
+      "N",
+      "T"
+    ],
+    [
+      "S",
+      "T",
+      "R",
+      "E",
+      "E",
+      "T",
+      ".",
+      "S",
+      "I",
+      "Z",
+      "Y",
+      ".",
+      "L",
+      "E",
+      "A"
+    ],
+    [
+      "C",
+      "O",
+      "W",
+      "S",
+      "L",
+      "I",
+      "P",
+      ".",
+      "L",
+      "E",
+      "A",
+      "K",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "H",
+      "I",
+      "E",
+      ".",
+      ".",
+      "C",
+      "D",
+      "C",
+      ".",
+      "S",
+      "L",
+      "O",
+      "P",
+      "E",
+      "D"
+    ],
+    [
+      "A",
+      "L",
+      "A",
+      "N",
+      "S",
+      ".",
+      "F",
+      "U",
+      "R",
+      ".",
+      "A",
+      "I",
+      "O",
+      "L",
+      "I"
+    ],
+    [
+      "V",
+      "E",
+      "R",
+      "S",
+      "U",
+      "S",
+      ".",
+      "T",
+      "I",
+      "T",
+      ".",
+      ".",
+      "S",
+      "A",
+      "D"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "A",
+      "L",
+      "E",
+      "F",
+      ".",
+      "A",
+      "R",
+      "N",
+      "A",
+      "T",
+      "T",
+      "O"
+    ],
+    [
+      "B",
+      "E",
+      "S",
+      ".",
+      "F",
+      "R",
+      "O",
+      "E",
+      ".",
+      "I",
+      "B",
+      "I",
+      "S",
+      "E",
+      "S"
+    ],
+    [
+      "E",
+      "X",
+      "T",
+      "R",
+      "A",
+      "O",
+      "R",
+      "D",
+      "I",
+      "N",
+      "A",
+      "R",
+      "Y",
+      ".",
+      "."
+    ],
+    [
+      "L",
+      "I",
+      "E",
+      "U",
+      ".",
+      "S",
+      "E",
+      "G",
+      "N",
+      "I",
+      ".",
+      "E",
+      "N",
+      "Y",
+      "A"
+    ],
+    [
+      "I",
+      "S",
+      "L",
+      "E",
+      ".",
+      "A",
+      "G",
+      "E",
+      "N",
+      "T",
+      ".",
+      "S",
+      "C",
+      "U",
+      "D"
+    ],
+    [
+      "E",
+      "T",
+      "A",
+      "S",
+      ".",
+      "L",
+      "O",
+      "S",
+      "S",
+      "Y",
+      ".",
+      "T",
+      "S",
+      "K",
+      "S"
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Campbell's canvas for Warhol",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "SOUP"
+      },
+      {
+        "num": 5,
+        "text": "Irish police force, informally",
+        "row": 0,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "GARDA"
+      },
+      {
+        "num": 10,
+        "text": "Rapid darting movement, in Scots",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "WHID"
+      },
+      {
+        "num": 14,
+        "text": "'Is that so?!' skeptical grunt",
+        "row": 1,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "HUNH"
+      },
+      {
+        "num": 15,
+        "text": "Blunt-tipped weapons for Olympic fencers",
+        "row": 1,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "EPEES"
+      },
+      {
+        "num": 16,
+        "text": "Sharpen, as a blade or talent",
+        "row": 1,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "HONE"
+      },
+      {
+        "num": 17,
+        "text": "Edible root akin to taro",
+        "row": 2,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "EDDO"
+      },
+      {
+        "num": 18,
+        "text": "Arboreal nurseries made of twigs",
+        "row": 2,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "NESTS"
+      },
+      {
+        "num": 19,
+        "text": "Shape of a racetrack or egg",
+        "row": 2,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "OVAL"
+      },
+      {
+        "num": 20,
+        "text": "Movies, music, and theater, collectively",
+        "row": 3,
+        "col": 2,
+        "len": 13,
+        "dir": "across",
+        "answer": "ENTERTAINMENT"
+      },
+      {
+        "num": 23,
+        "text": "Sesame or Wall follower",
+        "row": 4,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "STREET"
+      },
+      {
+        "num": 25,
+        "text": "Viscous and thick, like paste",
+        "row": 4,
+        "col": 7,
+        "len": 4,
+        "dir": "across",
+        "answer": "SIZY"
+      },
+      {
+        "num": 26,
+        "text": "Peaceful grassy meadow",
+        "row": 4,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "LEA"
+      },
+      {
+        "num": 27,
+        "text": "Yellow-flowered European primrose",
+        "row": 5,
+        "col": 0,
+        "len": 7,
+        "dir": "across",
+        "answer": "COWSLIP"
+      },
+      {
+        "num": 29,
+        "text": "Unauthorized spill to the press",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "LEAK"
+      },
+      {
+        "num": 31,
+        "text": "Hurry up, to Shakespeare",
+        "row": 6,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "HIE"
+      },
+      {
+        "num": 32,
+        "text": "Federal health agency based in Atlanta",
+        "row": 6,
+        "col": 5,
+        "len": 3,
+        "dir": "across",
+        "answer": "CDC"
+      },
+      {
+        "num": 34,
+        "text": "Tilted, like a skateboard ramp",
+        "row": 6,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "SLOPED"
+      },
+      {
+        "num": 38,
+        "text": "Actors Rickman, Ruck, and Alda, for three",
+        "row": 7,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "ALANS"
+      },
+      {
+        "num": 41,
+        "text": "What makes Chewbacca so cuddly",
+        "row": 7,
+        "col": 6,
+        "len": 3,
+        "dir": "across",
+        "answer": "FUR"
+      },
+      {
+        "num": 43,
+        "text": "Garlicky dip for french fries",
+        "row": 7,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "AIOLI"
+      },
+      {
+        "num": 44,
+        "text": "Godzilla ___ Kong",
+        "row": 8,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "VERSUS"
+      },
+      {
+        "num": 46,
+        "text": "Half a classic retaliation phrase",
+        "row": 8,
+        "col": 7,
+        "len": 3,
+        "dir": "across",
+        "answer": "TIT"
+      },
+      {
+        "num": 48,
+        "text": "Feeling blue, like a Pixar emotion",
+        "row": 8,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "SAD"
+      },
+      {
+        "num": 49,
+        "text": "First letter of the Hebrew alphabet",
+        "row": 9,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "ALEF"
+      },
+      {
+        "num": 51,
+        "text": "Yellow-red food coloring, variant spelling",
+        "row": 9,
+        "col": 8,
+        "len": 7,
+        "dir": "across",
+        "answer": "ARNATTO"
+      },
+      {
+        "num": 54,
+        "text": "Ancient Egyptian protector god of households",
+        "row": 10,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "BES"
+      },
+      {
+        "num": 57,
+        "text": "Cleaving tool used for shingles",
+        "row": 10,
+        "col": 4,
+        "len": 4,
+        "dir": "across",
+        "answer": "FROE"
+      },
+      {
+        "num": 59,
+        "text": "Long-billed waders venerated in ancient Egypt",
+        "row": 10,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "IBISES"
+      },
+      {
+        "num": 60,
+        "text": "Far beyond the usual",
+        "row": 11,
+        "col": 0,
+        "len": 13,
+        "dir": "across",
+        "answer": "EXTRAORDINARY"
+      },
+      {
+        "num": 63,
+        "text": "Place or stead, preceded by \"in\"",
+        "row": 12,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "LIEU"
+      },
+      {
+        "num": 64,
+        "text": "Musical repeat markers",
+        "row": 12,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "SEGNI"
+      },
+      {
+        "num": 65,
+        "text": "Irish singer behind \"Orinoco Flow\"",
+        "row": 12,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "ENYA"
+      },
+      {
+        "num": 68,
+        "text": "Gilligan's tropical spot",
+        "row": 13,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ISLE"
+      },
+      {
+        "num": 69,
+        "text": "James Bond or Jerry Maguire",
+        "row": 13,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "AGENT"
+      },
+      {
+        "num": 70,
+        "text": "Fast-moving cloud or Gulf War missile",
+        "row": 13,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "SCUD"
+      },
+      {
+        "num": 71,
+        "text": "Airport monitor projections, briefly",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "ETAS"
+      },
+      {
+        "num": 72,
+        "text": "Like MP3 compression that discards data",
+        "row": 14,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "LOSSY"
+      },
+      {
+        "num": 73,
+        "text": "Disapproving clicking sounds",
+        "row": 14,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "TSKS"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Pronoun paired with 'her' on LinkedIn",
+        "row": 0,
+        "col": 0,
+        "len": 3,
+        "dir": "down",
+        "answer": "SHE"
+      },
+      {
+        "num": 2,
+        "text": "Pear-shaped string instrument of the Middle East",
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "dir": "down",
+        "answer": "OUD"
+      },
+      {
+        "num": 3,
+        "text": "Base layer beneath blue jeans",
+        "row": 0,
+        "col": 2,
+        "len": 9,
+        "dir": "down",
+        "answer": "UNDERWEAR"
+      },
+      {
+        "num": 4,
+        "text": "Reaches via FaceTime, say",
+        "row": 0,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "PHONES"
+      },
+      {
+        "num": 5,
+        "text": "Like traits carried by DNA",
+        "row": 0,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "GENETIC"
+      },
+      {
+        "num": 6,
+        "text": "Copycat or impressionist",
+        "row": 0,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "APER"
+      },
+      {
+        "num": 7,
+        "text": "Kicks back on the couch",
+        "row": 0,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "RESTS"
+      },
+      {
+        "num": 8,
+        "text": "Give a car a thorough cleaning",
+        "row": 0,
+        "col": 8,
+        "len": 6,
+        "dir": "down",
+        "answer": "DETAIL"
+      },
+      {
+        "num": 9,
+        "text": "Periodic court sessions of historical England",
+        "row": 0,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "ASSIZES"
+      },
+      {
+        "num": 10,
+        "text": "'For ___ the Bell Tolls'",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "WHOM"
+      },
+      {
+        "num": 11,
+        "text": "Cramped, dilapidated dwelling",
+        "row": 0,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "HOVEL"
+      },
+      {
+        "num": 12,
+        "text": "Utterly silly and devoid of sense",
+        "row": 0,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "INANE"
+      },
+      {
+        "num": 13,
+        "text": "River mouth deposit shaped like a triangle",
+        "row": 0,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "DELTA"
+      },
+      {
+        "num": 21,
+        "text": "___ Aviv (coastal Israeli city)",
+        "row": 3,
+        "col": 4,
+        "len": 3,
+        "dir": "down",
+        "answer": "TEL"
+      },
+      {
+        "num": 22,
+        "text": "Spiral-horned African antelope",
+        "row": 3,
+        "col": 10,
+        "len": 5,
+        "dir": "down",
+        "answer": "NYALA"
+      },
+      {
+        "num": 23,
+        "text": "Traditional Ashkenazi sorrel soup",
+        "row": 4,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "SCHAV"
+      },
+      {
+        "num": 24,
+        "text": "Pastoral French fabric pattern",
+        "row": 4,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "TOILE"
+      },
+      {
+        "num": 28,
+        "text": "Common Adobe document format",
+        "row": 5,
+        "col": 6,
+        "len": 3,
+        "dir": "down",
+        "answer": "PDF"
+      },
+      {
+        "num": 30,
+        "text": "Colorful fish in a Japanese pond",
+        "row": 5,
+        "col": 11,
+        "len": 3,
+        "dir": "down",
+        "answer": "KOI"
+      },
+      {
+        "num": 33,
+        "text": "Director's shout before 'That's a wrap!'",
+        "row": 6,
+        "col": 7,
+        "len": 3,
+        "dir": "down",
+        "answer": "CUT"
+      },
+      {
+        "num": 35,
+        "text": "Dubs audio after filming wraps",
+        "row": 6,
+        "col": 12,
+        "len": 9,
+        "dir": "down",
+        "answer": "POSTSYNCS"
+      },
+      {
+        "num": 36,
+        "text": "Fill with unbridled joy",
+        "row": 6,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "ELATE"
+      },
+      {
+        "num": 37,
+        "text": "Playful capers or mischievous antics",
+        "row": 6,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "DIDOS"
+      },
+      {
+        "num": 39,
+        "text": "Agency with ears everywhere, briefly",
+        "row": 7,
+        "col": 3,
+        "len": 3,
+        "dir": "down",
+        "answer": "NSA"
+      },
+      {
+        "num": 40,
+        "text": "Early class of antibacterial drugs",
+        "row": 7,
+        "col": 4,
+        "len": 5,
+        "dir": "down",
+        "answer": "SULFA"
+      },
+      {
+        "num": 42,
+        "text": "Drowned river valley formed by rising seas",
+        "row": 7,
+        "col": 8,
+        "len": 3,
+        "dir": "down",
+        "answer": "RIA"
+      },
+      {
+        "num": 45,
+        "text": "Relating to thin bodily membranes",
+        "row": 8,
+        "col": 5,
+        "len": 7,
+        "dir": "down",
+        "answer": "SEROSAL"
+      },
+      {
+        "num": 47,
+        "text": "Carrie-Anne Moss's hacker in \"The Matrix\"",
+        "row": 8,
+        "col": 9,
+        "len": 7,
+        "dir": "down",
+        "answer": "TRINITY"
+      },
+      {
+        "num": 50,
+        "text": "Pass on, alternative spelling",
+        "row": 9,
+        "col": 6,
+        "len": 6,
+        "dir": "down",
+        "answer": "FOREGO"
+      },
+      {
+        "num": 52,
+        "text": "LeBron's league",
+        "row": 9,
+        "col": 10,
+        "len": 3,
+        "dir": "down",
+        "answer": "NBA"
+      },
+      {
+        "num": 53,
+        "text": "Vents, in Shakespearean phrasing",
+        "row": 9,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "AIREST"
+      },
+      {
+        "num": 54,
+        "text": "Give a false impression of",
+        "row": 10,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "BELIE"
+      },
+      {
+        "num": 55,
+        "text": "Be real, unlike unicorns",
+        "row": 10,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "EXIST"
+      },
+      {
+        "num": 56,
+        "text": "Ancient inscribed stone slab",
+        "row": 10,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "STELA"
+      },
+      {
+        "num": 58,
+        "text": "Advantages, or parts of a coin",
+        "row": 10,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "EDGES"
+      },
+      {
+        "num": 61,
+        "text": "Deeply regrets, like a bad haircut",
+        "row": 11,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "RUES"
+      },
+      {
+        "num": 62,
+        "text": "Cozy stops for weary road-trippers",
+        "row": 11,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "INNS"
+      },
+      {
+        "num": 66,
+        "text": "Hearty guffaw, slangily",
+        "row": 12,
+        "col": 13,
+        "len": 3,
+        "dir": "down",
+        "answer": "YUK"
+      },
+      {
+        "num": 67,
+        "text": "Pop-up annoyances on free websites",
+        "row": 12,
+        "col": 14,
+        "len": 3,
+        "dir": "down",
+        "answer": "ADS"
+      }
+    ]
+  }
+}
