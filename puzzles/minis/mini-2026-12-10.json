@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-10",
+  "title": "Thursday Mini",
+  "date": "2026-12-10",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "A",
+      "I",
+      "L",
+      "."
+    ],
+    [
+      "A",
+      "S",
+      "N",
+      "A",
+      "P"
+    ],
+    [
+      "C",
+      "I",
+      "N",
+      "C",
+      "H"
+    ],
+    [
+      "T",
+      "A",
+      "I",
+      "K",
+      "O"
+    ],
+    [
+      ".",
+      "M",
+      "E",
+      "S",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "AIL",
+        "dir": "across",
+        "text": "Feel under the weather"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "ASNAP",
+        "dir": "across",
+        "text": "Piece of cake, idiomatically"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "CINCH",
+        "dir": "across",
+        "text": "Total breeze"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "TAIKO",
+        "dir": "across",
+        "text": "Traditional Japanese drumming style"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "MES",
+        "dir": "across",
+        "text": "Mayo or marzo, in Mexico"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "ACT",
+        "dir": "down",
+        "text": "Division of a Broadway show"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "ASIAM",
+        "dir": "down",
+        "text": "Hit 2007 Alicia Keys album"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "INNIE",
+        "dir": "down",
+        "text": "Severed worker on \"Severance\""
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "LACKS",
+        "dir": "down",
+        "text": "Comes up short on"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "PHO",
+        "dir": "down",
+        "text": "Aromatic Vietnamese noodle soup"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
