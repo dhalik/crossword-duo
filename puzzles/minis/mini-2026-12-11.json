@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-11",
+  "title": "Friday Mini",
+  "date": "2026-12-11",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "L",
+      "O",
+      "P",
+      "."
+    ],
+    [
+      "C",
+      "O",
+      "V",
+      "E",
+      "R"
+    ],
+    [
+      "H",
+      "A",
+      "I",
+      "R",
+      "Y"
+    ],
+    [
+      "I",
+      "N",
+      "N",
+      "I",
+      "E"
+    ],
+    [
+      ".",
+      "S",
+      "E",
+      "L",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "LOP",
+        "dir": "across",
+        "text": "Chop off cleanly"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "COVER",
+        "dir": "across",
+        "text": "Weezer's take on \"Africa\", for one"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "HAIRY",
+        "dir": "across",
+        "text": "Like Chewbacca, or a dicey situation"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "INNIE",
+        "dir": "across",
+        "text": "Workplace persona on TV's \"Severance\""
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "SEL",
+        "dir": "across",
+        "text": "Salt, on a French menu"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "CHI",
+        "dir": "down",
+        "text": "Greek letter resembling an X"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "LOANS",
+        "dir": "down",
+        "text": "Bank advances that accrue interest"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "OVINE",
+        "dir": "down",
+        "text": "Like sheep or rams"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "PERIL",
+        "dir": "down",
+        "text": "Serious and immediate danger"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "RYE",
+        "dir": "down",
+        "text": "Grain in a classic Salinger title"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
