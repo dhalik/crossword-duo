@@ -1,5 +1,18 @@
 [
   {
+    "id": "mini-2026-12-12",
+    "title": "Saturday Mini",
+    "date": "2026-12-12",
+    "type": "mini",
+    "difficulty": "Easy",
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/mini-2026-12-12.json",
+    "author": "Crossword Duo"
+  },
+  {
     "id": "mini-2026-12-11",
     "title": "Friday Mini",
     "date": "2026-12-11",
@@ -36,19 +49,6 @@
       "cols": 5
     },
     "path": "puzzles/minis/mini-2026-12-09.json",
-    "author": "Crossword Duo"
-  },
-  {
-    "id": "mini-2026-12-12",
-    "title": "Saturday Mini",
-    "date": "2026-12-12",
-    "type": "mini",
-    "difficulty": "Easy",
-    "size": {
-      "rows": 5,
-      "cols": 5
-    },
-    "path": "puzzles/minis/mini-2026-12-12.json",
     "author": "Crossword Duo"
   },
   {
