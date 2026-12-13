@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-13",
+  "title": "Sunday Mini",
+  "date": "2026-12-13",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "E",
+      "R",
+      "A",
+      "."
+    ],
+    [
+      "A",
+      "M",
+      "U",
+      "S",
+      "E"
+    ],
+    [
+      "L",
+      "A",
+      "M",
+      "P",
+      "S"
+    ],
+    [
+      "T",
+      "I",
+      "B",
+      "I",
+      "A"
+    ],
+    [
+      ".",
+      "L",
+      "A",
+      "C",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "ERA",
+        "dir": "across",
+        "text": "Taylor Swift's tour theme"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "AMUSE",
+        "dir": "across",
+        "text": "Tickle someone's funny bone"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "LAMPS",
+        "dir": "across",
+        "text": "Fixtures with shades and bulbs"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "TIBIA",
+        "dir": "across",
+        "text": "Bone right next to the fibula"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "LAC",
+        "dir": "across",
+        "text": "Fond du ___, Wisconsin"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "ALT",
+        "dir": "down",
+        "text": "Key next to the spacebar"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "EMAIL",
+        "dir": "down",
+        "text": "Letters that arrive in an inbox"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "RUMBA",
+        "dir": "down",
+        "text": "Cuban dance on \"Dancing with the Stars\""
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "ASPIC",
+        "dir": "down",
+        "text": "Savory gelatin dish from vintage cookbooks"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ESA",
+        "dir": "down",
+        "text": "NASA's counterpart across the Atlantic"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
