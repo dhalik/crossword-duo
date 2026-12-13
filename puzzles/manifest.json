@@ -245,5 +245,18 @@
       "cols": 15
     },
     "path": "puzzles/standard/standard-2026-12-26.json"
+  },
+  {
+    "id": "standard-2026-12-13",
+    "title": "Middle Management",
+    "author": "Crossword Duo",
+    "date": "2026-12-13",
+    "type": "standard",
+    "difficulty": "Medium",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/standard-2026-12-13.json"
   }
 ]

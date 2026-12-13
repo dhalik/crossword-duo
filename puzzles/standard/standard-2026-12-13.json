@@ -1,0 +1,1121 @@
+{
+  "id": "standard-2026-12-13",
+  "title": "Middle Management",
+  "author": "Crossword Duo",
+  "date": "2026-12-13",
+  "type": "standard",
+  "difficulty": "Medium",
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "blackCells": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      14,
+      11
+    ]
+  ],
+  "grid": [
+    [
+      "W",
+      "O",
+      "W",
+      ".",
+      "I",
+      "S",
+      "A",
+      "A",
+      "C",
+      ".",
+      ".",
+      "I",
+      "N",
+      "C",
+      "A"
+    ],
+    [
+      "O",
+      "D",
+      "A",
+      ".",
+      "N",
+      "U",
+      "B",
+      "I",
+      "A",
+      ".",
+      "O",
+      "N",
+      "E",
+      "O",
+      "N"
+    ],
+    [
+      "M",
+      "O",
+      "N",
+      ".",
+      "A",
+      "L",
+      "E",
+      "R",
+      "T",
+      ".",
+      "N",
+      "A",
+      "N",
+      "D",
+      "I"
+    ],
+    [
+      "B",
+      "R",
+      "E",
+      "A",
+      "K",
+      "F",
+      "A",
+      "S",
+      "T",
+      "C",
+      "E",
+      "R",
+      "E",
+      "A",
+      "L"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "U",
+      "N",
+      "U",
+      "M",
+      ".",
+      ".",
+      "R",
+      "O",
+      "O",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "T",
+      "E",
+      "R",
+      "R",
+      "O",
+      "R",
+      ".",
+      "M",
+      "O",
+      "O",
+      "N",
+      "W",
+      "A",
+      "L",
+      "K"
+    ],
+    [
+      "S",
+      "Q",
+      "U",
+      "A",
+      "T",
+      ".",
+      "R",
+      "I",
+      "N",
+      "S",
+      "E",
+      ".",
+      "L",
+      "I",
+      "I"
+    ],
+    [
+      "A",
+      "U",
+      "S",
+      ".",
+      ".",
+      "Y",
+      "A",
+      "X",
+      "I",
+      "S",
+      ".",
+      ".",
+      "L",
+      "E",
+      "O"
+    ],
+    [
+      "R",
+      "A",
+      "S",
+      ".",
+      "T",
+      "O",
+      "W",
+      "I",
+      "T",
+      ".",
+      "F",
+      "L",
+      "A",
+      "T",
+      "S"
+    ],
+    [
+      "S",
+      "L",
+      "O",
+      "W",
+      "B",
+      "U",
+      "R",
+      "N",
+      ".",
+      "Y",
+      "E",
+      "A",
+      "H",
+      "O",
+      "K"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "A",
+      "I",
+      "D",
+      ".",
+      ".",
+      "R",
+      "O",
+      "T",
+      "S",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      "C",
+      "O",
+      "N",
+      "T",
+      "R",
+      "O",
+      "L",
+      "L",
+      "E",
+      "D",
+      "C",
+      "H",
+      "A",
+      "O",
+      "S"
+    ],
+    [
+      "T",
+      "H",
+      "A",
+      "T",
+      "D",
+      ".",
+      "O",
+      "O",
+      "R",
+      "A",
+      "H",
+      ".",
+      "X",
+      "I",
+      "I"
+    ],
+    [
+      "R",
+      "I",
+      "A",
+      "L",
+      "S",
+      ".",
+      "I",
+      "N",
+      "A",
+      "W",
+      "E",
+      ".",
+      "E",
+      "L",
+      "K"
+    ],
+    [
+      "L",
+      "O",
+      "N",
+      "E",
+      ".",
+      ".",
+      "S",
+      "I",
+      "N",
+      "G",
+      "S",
+      ".",
+      "L",
+      "Y",
+      "E"
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "text": "Reaction to a jaw-dropping plot twist",
+        "row": 0,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "WOW"
+      },
+      {
+        "num": 4,
+        "text": "Mizrahi of fashion or Newton of apples",
+        "row": 0,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "ISAAC"
+      },
+      {
+        "num": 9,
+        "text": "Machu Picchu builder",
+        "row": 0,
+        "col": 11,
+        "len": 4,
+        "dir": "across",
+        "answer": "INCA"
+      },
+      {
+        "num": 13,
+        "text": "Harem room in an Ottoman palace",
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "ODA"
+      },
+      {
+        "num": 14,
+        "text": "Ancient Nile kingdom south of Egypt",
+        "row": 1,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "NUBIA"
+      },
+      {
+        "num": 15,
+        "text": "Base situation for a two-run homer",
+        "row": 1,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "ONEON"
+      },
+      {
+        "num": 16,
+        "text": "First square on a work calendar: Abbr.",
+        "row": 2,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "MON"
+      },
+      {
+        "num": 17,
+        "text": "Push notification on your lock screen",
+        "row": 2,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "ALERT"
+      },
+      {
+        "num": 18,
+        "text": "Sacred bull ridden by Shiva",
+        "row": 2,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "NANDI"
+      },
+      {
+        "num": 19,
+        "text": "Morning bowl full of crunchy flakes",
+        "row": 3,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "BREAKFASTCEREAL"
+      },
+      {
+        "num": 22,
+        "text": "Part of a motto on pocket change",
+        "row": 4,
+        "col": 3,
+        "len": 4,
+        "dir": "across",
+        "answer": "UNUM"
+      },
+      {
+        "num": 23,
+        "text": "Hundred Acre Wood pouch passenger",
+        "row": 4,
+        "col": 9,
+        "len": 3,
+        "dir": "across",
+        "answer": "ROO"
+      },
+      {
+        "num": 24,
+        "text": "Emotion brought on by an unexpected jump scare",
+        "row": 5,
+        "col": 0,
+        "len": 6,
+        "dir": "across",
+        "answer": "TERROR"
+      },
+      {
+        "num": 27,
+        "text": "Michael Jackson's iconic backward glide",
+        "row": 5,
+        "col": 7,
+        "len": 8,
+        "dir": "across",
+        "answer": "MOONWALK"
+      },
+      {
+        "num": 32,
+        "text": "Thigh-burning exercise or absolute zip",
+        "row": 6,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "SQUAT"
+      },
+      {
+        "num": 33,
+        "text": "Salon sink cycle",
+        "row": 6,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "RINSE"
+      },
+      {
+        "num": 34,
+        "text": "Super Bowl where the Eagles beat Brady",
+        "row": 6,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "LII"
+      },
+      {
+        "num": 35,
+        "text": "Down Under country code",
+        "row": 7,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "AUS"
+      },
+      {
+        "num": 36,
+        "text": "The upright sort in algebra class?",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "across",
+        "answer": "YAXIS"
+      },
+      {
+        "num": 37,
+        "text": "Sign of a midsummer baby",
+        "row": 7,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "LEO"
+      },
+      {
+        "num": 38,
+        "text": "Dorm monitors, for short",
+        "row": 8,
+        "col": 0,
+        "len": 3,
+        "dir": "across",
+        "answer": "RAS"
+      },
+      {
+        "num": 39,
+        "text": "Namely, in legal speak",
+        "row": 8,
+        "col": 4,
+        "len": 5,
+        "dir": "across",
+        "answer": "TOWIT"
+      },
+      {
+        "num": 40,
+        "text": "Heels' comfy alternatives",
+        "row": 8,
+        "col": 10,
+        "len": 5,
+        "dir": "across",
+        "answer": "FLATS"
+      },
+      {
+        "num": 42,
+        "text": "Story with gradually building tension",
+        "row": 9,
+        "col": 0,
+        "len": 8,
+        "dir": "across",
+        "answer": "SLOWBURN"
+      },
+      {
+        "num": 44,
+        "text": "\"Whatever you say, buddy\"",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "across",
+        "answer": "YEAHOK"
+      },
+      {
+        "num": 45,
+        "text": "Lend a hand to",
+        "row": 10,
+        "col": 3,
+        "len": 3,
+        "dir": "across",
+        "answer": "AID"
+      },
+      {
+        "num": 46,
+        "text": "Goes bad in the crisper",
+        "row": 10,
+        "col": 8,
+        "len": 4,
+        "dir": "across",
+        "answer": "ROTS"
+      },
+      {
+        "num": 47,
+        "text": "Wild situation handled with hidden order",
+        "row": 11,
+        "col": 0,
+        "len": 15,
+        "dir": "across",
+        "answer": "CONTROLLEDCHAOS"
+      },
+      {
+        "num": 55,
+        "text": "\"___ be the day!\"",
+        "row": 12,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "THATD"
+      },
+      {
+        "num": 56,
+        "text": "Marines' battle cry",
+        "row": 12,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "OORAH"
+      },
+      {
+        "num": 57,
+        "text": "High noon on a grandfather clock",
+        "row": 12,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "XII"
+      },
+      {
+        "num": 58,
+        "text": "Money spent in Tehran",
+        "row": 13,
+        "col": 0,
+        "len": 5,
+        "dir": "across",
+        "answer": "RIALS"
+      },
+      {
+        "num": 59,
+        "text": "Totally blown away",
+        "row": 13,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "INAWE"
+      },
+      {
+        "num": 60,
+        "text": "Antlered Yellowstone native",
+        "row": 13,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "ELK"
+      },
+      {
+        "num": 61,
+        "text": "Single and unaccompanied",
+        "row": 14,
+        "col": 0,
+        "len": 4,
+        "dir": "across",
+        "answer": "LONE"
+      },
+      {
+        "num": 62,
+        "text": "Spills the beans to the feds",
+        "row": 14,
+        "col": 6,
+        "len": 5,
+        "dir": "across",
+        "answer": "SINGS"
+      },
+      {
+        "num": 63,
+        "text": "Caustic stuff used in soapmaking",
+        "row": 14,
+        "col": 12,
+        "len": 3,
+        "dir": "across",
+        "answer": "LYE"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "text": "Original room and board?",
+        "row": 0,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "WOMB"
+      },
+      {
+        "num": 2,
+        "text": "Gym bag aura, usually",
+        "row": 0,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "ODOR"
+      },
+      {
+        "num": 3,
+        "text": "Lose steam, as the moon",
+        "row": 0,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "WANE"
+      },
+      {
+        "num": 4,
+        "text": "Tangled up or terribly stressed",
+        "row": 0,
+        "col": 4,
+        "len": 7,
+        "dir": "down",
+        "answer": "INAKNOT"
+      },
+      {
+        "num": 5,
+        "text": "Volcanic stinker on the periodic table",
+        "row": 0,
+        "col": 5,
+        "len": 6,
+        "dir": "down",
+        "answer": "SULFUR"
+      },
+      {
+        "num": 6,
+        "text": "Directly alongside a ship",
+        "row": 0,
+        "col": 6,
+        "len": 5,
+        "dir": "down",
+        "answer": "ABEAM"
+      },
+      {
+        "num": 7,
+        "text": "Broadcasts, as a reality TV reunion",
+        "row": 0,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "AIRS"
+      },
+      {
+        "num": 8,
+        "text": "Suffragist Carrie Chapman ___",
+        "row": 0,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "CATT"
+      },
+      {
+        "num": 9,
+        "text": "Consecutively, like strike three and four",
+        "row": 0,
+        "col": 11,
+        "len": 6,
+        "dir": "down",
+        "answer": "INAROW"
+      },
+      {
+        "num": 10,
+        "text": "Goose on Hawaiian crosswalk signs",
+        "row": 0,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "NENE"
+      },
+      {
+        "num": 11,
+        "text": "Best Picture winner named for a musical finale",
+        "row": 0,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "CODA"
+      },
+      {
+        "num": 12,
+        "text": "Indigo shrub used for dyeing",
+        "row": 0,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "ANIL"
+      },
+      {
+        "num": 15,
+        "text": "Emergency digits down under, flipped?",
+        "row": 1,
+        "col": 10,
+        "len": 6,
+        "dir": "down",
+        "answer": "ONEONE"
+      },
+      {
+        "num": 20,
+        "text": "Vibe that might be read or farmed",
+        "row": 3,
+        "col": 3,
+        "len": 4,
+        "dir": "down",
+        "answer": "AURA"
+      },
+      {
+        "num": 21,
+        "text": "Word before fit, stitch, or puzzle",
+        "row": 3,
+        "col": 9,
+        "len": 5,
+        "dir": "down",
+        "answer": "CROSS"
+      },
+      {
+        "num": 24,
+        "text": "Pre-Bolshevik despots",
+        "row": 5,
+        "col": 0,
+        "len": 5,
+        "dir": "down",
+        "answer": "TSARS"
+      },
+      {
+        "num": 25,
+        "text": "Like halves of a split bill",
+        "row": 5,
+        "col": 1,
+        "len": 5,
+        "dir": "down",
+        "answer": "EQUAL"
+      },
+      {
+        "num": 26,
+        "text": "Avengers: Endgame director brothers",
+        "row": 5,
+        "col": 2,
+        "len": 5,
+        "dir": "down",
+        "answer": "RUSSO"
+      },
+      {
+        "num": 27,
+        "text": "Cold Stone fudge or cookie dough bit",
+        "row": 5,
+        "col": 7,
+        "len": 5,
+        "dir": "down",
+        "answer": "MIXIN"
+      },
+      {
+        "num": 28,
+        "text": "\"Consider that errand handled!\"",
+        "row": 5,
+        "col": 8,
+        "len": 4,
+        "dir": "down",
+        "answer": "ONIT"
+      },
+      {
+        "num": 29,
+        "text": "Name invoked in Arabic prayers",
+        "row": 5,
+        "col": 12,
+        "len": 5,
+        "dir": "down",
+        "answer": "ALLAH"
+      },
+      {
+        "num": 30,
+        "text": "Deceive, as a partner",
+        "row": 5,
+        "col": 13,
+        "len": 5,
+        "dir": "down",
+        "answer": "LIETO"
+      },
+      {
+        "num": 31,
+        "text": "Mall booth selling questionable sunglasses",
+        "row": 5,
+        "col": 14,
+        "len": 5,
+        "dir": "down",
+        "answer": "KIOSK"
+      },
+      {
+        "num": 33,
+        "text": "\"I love you\" in 2000s scene slang",
+        "row": 6,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "RAWR"
+      },
+      {
+        "num": 36,
+        "text": "\"That makes one of us!\"",
+        "row": 7,
+        "col": 5,
+        "len": 5,
+        "dir": "down",
+        "answer": "YOUDO"
+      },
+      {
+        "num": 39,
+        "text": "Classic Ford convertibles, familiarly",
+        "row": 8,
+        "col": 4,
+        "len": 6,
+        "dir": "down",
+        "answer": "TBIRDS"
+      },
+      {
+        "num": 40,
+        "text": "Plays a retriever's favorite game",
+        "row": 8,
+        "col": 10,
+        "len": 7,
+        "dir": "down",
+        "answer": "FETCHES"
+      },
+      {
+        "num": 41,
+        "text": "Mascara target",
+        "row": 8,
+        "col": 11,
+        "len": 4,
+        "dir": "down",
+        "answer": "LASH"
+      },
+      {
+        "num": 43,
+        "text": "Turkey's fleshy neck piece",
+        "row": 9,
+        "col": 3,
+        "len": 6,
+        "dir": "down",
+        "answer": "WATTLE"
+      },
+      {
+        "num": 44,
+        "text": "Xzibit meme starter",
+        "row": 9,
+        "col": 9,
+        "len": 6,
+        "dir": "down",
+        "answer": "YODAWG"
+      },
+      {
+        "num": 46,
+        "text": "Aired again during summer hiatus",
+        "row": 10,
+        "col": 8,
+        "len": 5,
+        "dir": "down",
+        "answer": "RERAN"
+      },
+      {
+        "num": 47,
+        "text": "Key next to Alt, usually",
+        "row": 11,
+        "col": 0,
+        "len": 4,
+        "dir": "down",
+        "answer": "CTRL"
+      },
+      {
+        "num": 48,
+        "text": "State with a burgee-shaped flag",
+        "row": 11,
+        "col": 1,
+        "len": 4,
+        "dir": "down",
+        "answer": "OHIO"
+      },
+      {
+        "num": 49,
+        "text": "Bread cooked in a tandoor",
+        "row": 11,
+        "col": 2,
+        "len": 4,
+        "dir": "down",
+        "answer": "NAAN"
+      },
+      {
+        "num": 50,
+        "text": "Lane who covers the Man of Steel",
+        "row": 11,
+        "col": 6,
+        "len": 4,
+        "dir": "down",
+        "answer": "LOIS"
+      },
+      {
+        "num": 51,
+        "text": "Anderson of \"WKRP in Cincinnati\"",
+        "row": 11,
+        "col": 7,
+        "len": 4,
+        "dir": "down",
+        "answer": "LONI"
+      },
+      {
+        "num": 52,
+        "text": "Beverly Hills cop Foley",
+        "row": 11,
+        "col": 12,
+        "len": 4,
+        "dir": "down",
+        "answer": "AXEL"
+      },
+      {
+        "num": 53,
+        "text": "Like greasy pizza or slick con artists",
+        "row": 11,
+        "col": 13,
+        "len": 4,
+        "dir": "down",
+        "answer": "OILY"
+      },
+      {
+        "num": 54,
+        "text": "\"Fooled ya!\" in 90s slang",
+        "row": 11,
+        "col": 14,
+        "len": 4,
+        "dir": "down",
+        "answer": "SIKE"
+      }
+    ]
+  }
+}
