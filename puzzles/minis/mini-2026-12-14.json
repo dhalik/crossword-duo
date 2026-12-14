@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-14",
+  "title": "Monday Mini",
+  "date": "2026-12-14",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "U",
+      "N",
+      "A",
+      "."
+    ],
+    [
+      "A",
+      "S",
+      "O",
+      "N",
+      "E"
+    ],
+    [
+      "V",
+      "E",
+      "I",
+      "N",
+      "S"
+    ],
+    [
+      "O",
+      "R",
+      "C",
+      "A",
+      "S"
+    ],
+    [
+      ".",
+      "S",
+      "E",
+      "L",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "UNA",
+        "dir": "across",
+        "text": "A feminine article in Andalusia"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "ASONE",
+        "dir": "across",
+        "text": "How synchronized swimmers move"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "VEINS",
+        "dir": "across",
+        "text": "Pathways back to the heart"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "ORCAS",
+        "dir": "across",
+        "text": "Free Willy and his predatory kin"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "SEL",
+        "dir": "across",
+        "text": "Salt, at a Parisian bistro"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "AVO",
+        "dir": "down",
+        "text": "Trendy toast topper, for short"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "USERS",
+        "dir": "down",
+        "text": "Folks scrolling through social feeds"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "NOICE",
+        "dir": "down",
+        "text": "Jake Peralta's slangy \"cool!\""
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "ANNAL",
+        "dir": "down",
+        "text": "Yearly historical record"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ESS",
+        "dir": "down",
+        "text": "Double curve on a racetrack"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
