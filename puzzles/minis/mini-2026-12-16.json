@@ -11,37 +11,37 @@
   "grid": [
     [
       ".",
-      "F",
+      "A",
       "R",
-      "O",
+      "K",
       "."
     ],
     [
-      "S",
-      "L",
+      "A",
+      "D",
       "I",
-      "N",
-      "G"
+      "O",
+      "S"
     ],
     [
-      "P",
-      "U",
-      "P",
+      "F",
+      "F",
+      "L",
       "A",
-      "E"
+      "T"
     ],
     [
-      "A",
       "T",
       "E",
-      "I",
-      "T"
+      "E",
+      "N",
+      "Y"
     ],
     [
       ".",
       "E",
-      "R",
-      "R",
+      "S",
+      "S",
       "."
     ]
   ],
@@ -52,45 +52,45 @@
         "row": 0,
         "col": 1,
         "len": 3,
-        "answer": "FRO",
+        "answer": "ARK",
         "dir": "across",
-        "text": "Word related to fro"
+        "text": "\"Raiders of the Lost ___\""
       },
       {
         "num": 4,
         "row": 1,
         "col": 0,
         "len": 5,
-        "answer": "SLING",
+        "answer": "ADIOS",
         "dir": "across",
-        "text": "Weapon that took down Goliath"
+        "text": "Farewell heard in Guadalajara"
       },
       {
         "num": 5,
         "row": 2,
         "col": 0,
         "len": 5,
-        "answer": "PUPAE",
+        "answer": "FFLAT",
         "dir": "across",
-        "text": "Transitional stages inside cocoons"
+        "text": "Musical pitch identical to E"
       },
       {
         "num": 6,
         "row": 3,
         "col": 0,
         "len": 5,
-        "answer": "ATEIT",
+        "answer": "TEENY",
         "dir": "across",
-        "text": "Wiped out on a skateboard"
+        "text": "Bitty's rhyming partner"
       },
       {
         "num": 7,
         "row": 4,
         "col": 1,
         "len": 3,
-        "answer": "ERR",
+        "answer": "ESS",
         "dir": "across",
-        "text": "Make a human slip-up"
+        "text": "Superman's chest symbol, phonetically"
       }
     ],
     "down": [
@@ -99,45 +99,45 @@
         "row": 1,
         "col": 0,
         "len": 3,
-        "answer": "SPA",
+        "answer": "AFT",
         "dir": "down",
-        "text": "Place for a cucumber eye treatment"
+        "text": "Toward the stern of a ship"
       },
       {
         "num": 2,
         "row": 0,
         "col": 1,
         "len": 5,
-        "answer": "FLUTE",
+        "answer": "ADFEE",
         "dir": "down",
-        "text": "Lizzo's signature woodwind instrument"
+        "text": "Charge for a Super Bowl commercial"
       },
       {
         "num": 3,
         "row": 0,
         "col": 2,
         "len": 5,
-        "answer": "RIPER",
+        "answer": "RILES",
         "dir": "down",
-        "text": "More ready to eat, like bananas"
+        "text": "Gets under someone's skin"
       },
       {
         "num": 4,
         "row": 0,
         "col": 3,
         "len": 5,
-        "answer": "ONAIR",
+        "answer": "KOANS",
         "dir": "down",
-        "text": "Glowing sign outside a live studio"
+        "text": "Zen riddles like one hand clapping"
       },
       {
         "num": 5,
         "row": 1,
         "col": 4,
         "len": 3,
-        "answer": "GET",
+        "answer": "STY",
         "dir": "down",
-        "text": "Comprehend, in casual slang"
+        "text": "Messy teenager's room, metaphorically"
       }
     ]
   },
