@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-16",
+  "title": "Wednesday Mini",
+  "date": "2026-12-16",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "F",
+      "R",
+      "O",
+      "."
+    ],
+    [
+      "S",
+      "L",
+      "I",
+      "N",
+      "G"
+    ],
+    [
+      "P",
+      "U",
+      "P",
+      "A",
+      "E"
+    ],
+    [
+      "A",
+      "T",
+      "E",
+      "I",
+      "T"
+    ],
+    [
+      ".",
+      "E",
+      "R",
+      "R",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "FRO",
+        "dir": "across",
+        "text": "Word related to fro"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "SLING",
+        "dir": "across",
+        "text": "Weapon that took down Goliath"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "PUPAE",
+        "dir": "across",
+        "text": "Transitional stages inside cocoons"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "ATEIT",
+        "dir": "across",
+        "text": "Wiped out on a skateboard"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ERR",
+        "dir": "across",
+        "text": "Make a human slip-up"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "SPA",
+        "dir": "down",
+        "text": "Place for a cucumber eye treatment"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "FLUTE",
+        "dir": "down",
+        "text": "Lizzo's signature woodwind instrument"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "RIPER",
+        "dir": "down",
+        "text": "More ready to eat, like bananas"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "ONAIR",
+        "dir": "down",
+        "text": "Glowing sign outside a live studio"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "GET",
+        "dir": "down",
+        "text": "Comprehend, in casual slang"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
