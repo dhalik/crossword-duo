@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-17",
+  "title": "Thursday Mini",
+  "date": "2026-12-17",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "P",
+      "E",
+      "N",
+      "."
+    ],
+    [
+      "R",
+      "I",
+      "L",
+      "E",
+      "D"
+    ],
+    [
+      "U",
+      "N",
+      "B",
+      "A",
+      "R"
+    ],
+    [
+      "B",
+      "O",
+      "O",
+      "T",
+      "Y"
+    ],
+    [
+      ".",
+      "T",
+      "W",
+      "O",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "PEN",
+        "dir": "across",
+        "text": "Tool mightier than the sword, famously"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "RILED",
+        "dir": "across",
+        "text": "Worked up into a lather"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "UNBAR",
+        "dir": "across",
+        "text": "Remove the latch from"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "BOOTY",
+        "dir": "across",
+        "text": "Pirate's prized plunder"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "TWO",
+        "dir": "across",
+        "text": "Company, but not quite a crowd"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "RUB",
+        "dir": "down",
+        "text": "Hamlet's snag, or barbecue seasoning"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "PINOT",
+        "dir": "down",
+        "text": "Grape variety followed by Noir or Grigio"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "ELBOW",
+        "dir": "down",
+        "text": "Macaroni shape or arm joint"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "NEATO",
+        "dir": "down",
+        "text": "Retro cry of \"Cool beans!\""
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "DRY",
+        "dir": "down",
+        "text": "Like deadpan humor or extra-crisp martinis"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
