@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-19",
+  "title": "Saturday Mini",
+  "date": "2026-12-19",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "P",
+      "I",
+      "C",
+      "."
+    ],
+    [
+      "A",
+      "I",
+      "D",
+      "E",
+      "D"
+    ],
+    [
+      "B",
+      "E",
+      "L",
+      "L",
+      "Y"
+    ],
+    [
+      "S",
+      "T",
+      "I",
+      "L",
+      "E"
+    ],
+    [
+      ".",
+      "A",
+      "S",
+      "S",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "PIC",
+        "dir": "across",
+        "text": "Snap on Instagram, for short"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "AIDED",
+        "dir": "across",
+        "text": "Lent a hand to"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "BELLY",
+        "dir": "across",
+        "text": "Type of laugh or flop"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "STILE",
+        "dir": "across",
+        "text": "Steps for crossing a fence"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ASS",
+        "dir": "across",
+        "text": "Stubborn beast of burden"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "ABS",
+        "dir": "down",
+        "text": "Six-pack you don't keep in the fridge"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "PIETA",
+        "dir": "down",
+        "text": "Famous Michelangelo sculpture in St. Peter's"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "IDLIS",
+        "dir": "down",
+        "text": "Steamed South Indian rice cakes"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "CELLS",
+        "dir": "down",
+        "text": "Spreadsheet boxes or jail rooms"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "DYE",
+        "dir": "down",
+        "text": "Color used on Easter eggs"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
