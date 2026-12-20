@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-20",
+  "title": "Sunday Mini",
+  "date": "2026-12-20",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "N",
+      "I",
+      "T",
+      "."
+    ],
+    [
+      "D",
+      "A",
+      "M",
+      "E",
+      "S"
+    ],
+    [
+      "A",
+      "G",
+      "A",
+      "P",
+      "E"
+    ],
+    [
+      "P",
+      "A",
+      "G",
+      "E",
+      "R"
+    ],
+    [
+      ".",
+      "T",
+      "E",
+      "E",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "NIT",
+        "dir": "across",
+        "text": "Thing to pick with someone?"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "DAMES",
+        "dir": "across",
+        "text": "Titles for Maggie Smith and Judi Dench"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "AGAPE",
+        "dir": "across",
+        "text": "Mouth wide open in total shock"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "PAGER",
+        "dir": "across",
+        "text": "'90s gadget that beeped"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "TEE",
+        "dir": "across",
+        "text": "Little peg on a golf course"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "DAP",
+        "dir": "down",
+        "text": "Friendly fist bump greeting"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "NAGAT",
+        "dir": "down",
+        "text": "Pester relentlessly"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "IMAGE",
+        "dir": "down",
+        "text": "Public persona or photo"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "TEPEE",
+        "dir": "down",
+        "text": "Cone-shaped Plains dwelling"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "SER",
+        "dir": "down",
+        "text": "Knightly title in \"Game of Thrones\""
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
