@@ -260,19 +260,6 @@
     "path": "puzzles/standard/standard-2026-12-21.json"
   },
   {
-    "id": "standard-2026-12-20",
-    "title": "Crossword Duo Standard",
-    "author": "Crossword Duo",
-    "date": "2026-12-20",
-    "type": "standard",
-    "difficulty": "Medium",
-    "size": {
-      "rows": 15,
-      "cols": 15
-    },
-    "path": "puzzles/standard/standard-2026-12-20.json"
-  },
-  {
     "id": "standard-2026-12-23",
     "title": "Playing With Fire",
     "author": "Crossword Duo",
@@ -336,5 +323,18 @@
       "cols": 15
     },
     "path": "puzzles/standard/standard-2026-12-13.json"
+  },
+  {
+    "id": "standard-2026-12-20",
+    "title": "Flavor Drop",
+    "author": "Crossword Duo",
+    "date": "2026-12-20",
+    "type": "standard",
+    "difficulty": "Medium",
+    "size": {
+      "rows": 15,
+      "cols": 15
+    },
+    "path": "puzzles/standard/standard-2026-12-20.json"
   }
 ]
