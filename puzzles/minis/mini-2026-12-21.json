@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-21",
+  "title": "Monday Mini",
+  "date": "2026-12-21",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "B",
+      "A",
+      "E",
+      "."
+    ],
+    [
+      "S",
+      "L",
+      "U",
+      "M",
+      "S"
+    ],
+    [
+      "P",
+      "A",
+      "T",
+      "I",
+      "O"
+    ],
+    [
+      "A",
+      "D",
+      "O",
+      "R",
+      "N"
+    ],
+    [
+      ".",
+      "E",
+      "S",
+      "S",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "BAE",
+        "dir": "across",
+        "text": "Sweetheart, in modern text slang"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "SLUMS",
+        "dir": "across",
+        "text": "Impoverished and overcrowded city districts"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "PATIO",
+        "dir": "across",
+        "text": "Backyard spot for outdoor dining"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "ADORN",
+        "dir": "across",
+        "text": "Deck out with fine decorations"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ESS",
+        "dir": "across",
+        "text": "Superman's chest symbol, phonetically"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "SPA",
+        "dir": "down",
+        "text": "Relaxing retreat with hot stone massages"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "BLADE",
+        "dir": "down",
+        "text": "Wesley Snipes' daywalking vampire hunter"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "AUTOS",
+        "dir": "down",
+        "text": "Vehicles parked on a dealership lot"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "EMIRS",
+        "dir": "down",
+        "text": "Rulers across the Persian Gulf"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "SON",
+        "dir": "down",
+        "text": "Boy in a family"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
