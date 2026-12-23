@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-23",
+  "title": "Wednesday Mini",
+  "date": "2026-12-23",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "S",
+      "O",
+      "D",
+      "."
+    ],
+    [
+      "I",
+      "N",
+      "P",
+      "U",
+      "T"
+    ],
+    [
+      "N",
+      "A",
+      "T",
+      "C",
+      "H"
+    ],
+    [
+      "K",
+      "I",
+      "T",
+      "T",
+      "Y"
+    ],
+    [
+      ".",
+      "L",
+      "O",
+      "S",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "SOD",
+        "dir": "across",
+        "text": "Roll of instant lawn"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "INPUT",
+        "dir": "across",
+        "text": "Data fed into a computer"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "NATCH",
+        "dir": "across",
+        "text": "\"Obviously!\", slangily"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "KITTY",
+        "dir": "across",
+        "text": "Sanrio's \"Hello\" icon"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "LOS",
+        "dir": "across",
+        "text": "Word related to los"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "INK",
+        "dir": "down",
+        "text": "Tattoo parlor supply"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "SNAIL",
+        "dir": "down",
+        "text": "Gary on \"SpongeBob SquarePants\", for one"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "OPTTO",
+        "dir": "down",
+        "text": "Make the choice to"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "DUCTS",
+        "dir": "down",
+        "text": "Tear producers or HVAC passages"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "THY",
+        "dir": "down",
+        "text": "\"Love ___ neighbor\""
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
