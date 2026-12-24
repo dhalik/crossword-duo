@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-24",
+  "title": "Thursday Mini",
+  "date": "2026-12-24",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "E",
+      "S",
+      "A",
+      "."
+    ],
+    [
+      "I",
+      "C",
+      "A",
+      "M",
+      "E"
+    ],
+    [
+      "R",
+      "A",
+      "M",
+      "P",
+      "S"
+    ],
+    [
+      "E",
+      "S",
+      "S",
+      "E",
+      "S"
+    ],
+    [
+      ".",
+      "H",
+      "A",
+      "D",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "ESA",
+        "dir": "across",
+        "text": "NASA's European counterpart"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "ICAME",
+        "dir": "across",
+        "text": "Start of a legendary Caesar boast"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "RAMPS",
+        "dir": "across",
+        "text": "Skate park launch pads"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "ESSES",
+        "dir": "across",
+        "text": "Winding curves on mountain roads"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "HAD",
+        "dir": "across",
+        "text": "Tricked by a clever con"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "IRE",
+        "dir": "down",
+        "text": "Furious, steam-out-the-ears anger"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "ECASH",
+        "dir": "down",
+        "text": "Early online currency pioneer"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "SAMSA",
+        "dir": "down",
+        "text": "Kafka's bug-turned protagonist Gregor"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "AMPED",
+        "dir": "down",
+        "text": "Totally pumped and energized"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ESS",
+        "dir": "down",
+        "text": "Curvy, snake-shaped consonant"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
