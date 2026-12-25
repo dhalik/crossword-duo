@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-25",
+  "title": "Friday Mini",
+  "date": "2026-12-25",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "M",
+      "A",
+      "A",
+      "."
+    ],
+    [
+      "S",
+      "O",
+      "R",
+      "T",
+      "A"
+    ],
+    [
+      "K",
+      "N",
+      "E",
+      "E",
+      "S"
+    ],
+    [
+      "I",
+      "T",
+      "S",
+      "U",
+      "S"
+    ],
+    [
+      ".",
+      "H",
+      "O",
+      "P",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "MAA",
+        "dir": "across",
+        "text": "Billy goat's bleat"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "SORTA",
+        "dir": "across",
+        "text": "\"Kind of,\" casually"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "KNEES",
+        "dir": "across",
+        "text": "Joints targeted during squats"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "ITSUS",
+        "dir": "across",
+        "text": "\"Open the door, ___!\""
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "HOP",
+        "dir": "across",
+        "text": "Quick bunny bounce"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "SKI",
+        "dir": "down",
+        "text": "Hit the slopes in Aspen"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "MONTH",
+        "dir": "down",
+        "text": "Single flip of a wall calendar"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "ARESO",
+        "dir": "down",
+        "text": "Playground retort to \"Am not!\""
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "ATEUP",
+        "dir": "down",
+        "text": "Devoured every last bite of"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ASS",
+        "dir": "down",
+        "text": "Stubborn beast of burden"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
