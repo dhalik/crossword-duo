@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-26",
+  "title": "Saturday Mini",
+  "date": "2026-12-26",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "N",
+      "I",
+      "B",
+      "."
+    ],
+    [
+      "P",
+      "A",
+      "S",
+      "E",
+      "O"
+    ],
+    [
+      "S",
+      "C",
+      "O",
+      "L",
+      "D"
+    ],
+    [
+      "I",
+      "R",
+      "U",
+      "L",
+      "E"
+    ],
+    [
+      ".",
+      "E",
+      "T",
+      "E",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "NIB",
+        "dir": "across",
+        "text": "Business end of a calligraphy pen"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "PASEO",
+        "dir": "across",
+        "text": "Leisurely Spanish stroll"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "SCOLD",
+        "dir": "across",
+        "text": "Chew out for bad behavior"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "IRULE",
+        "dir": "across",
+        "text": "Cocky cry after crushing a video game"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ETE",
+        "dir": "across",
+        "text": "Season of the Tour de France"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "PSI",
+        "dir": "down",
+        "text": "Greek letter right before omega"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "NACRE",
+        "dir": "down",
+        "text": "Iridescent lining of an oyster shell"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "ISOUT",
+        "dir": "down",
+        "text": "Has officially hit theaters or streaming"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "BELLE",
+        "dir": "down",
+        "text": "Disney princess with a passion for books"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ODE",
+        "dir": "down",
+        "text": "Keats poem honoring a Grecian Urn"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
