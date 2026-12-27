@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-27",
+  "title": "Sunday Mini",
+  "date": "2026-12-27",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "A",
+      "J",
+      "I",
+      "."
+    ],
+    [
+      "A",
+      "S",
+      "O",
+      "N",
+      "E"
+    ],
+    [
+      "T",
+      "A",
+      "K",
+      "E",
+      "S"
+    ],
+    [
+      "E",
+      "N",
+      "E",
+      "R",
+      "O"
+    ],
+    [
+      ".",
+      "A",
+      "R",
+      "T",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "AJI",
+        "dir": "across",
+        "text": "Spicy Peruvian chili pepper"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "ASONE",
+        "dir": "across",
+        "text": "Moving in total unison"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "TAKES",
+        "dir": "across",
+        "text": "Director's attempts on a movie set"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "ENERO",
+        "dir": "across",
+        "text": "First month on a Madrid calendar"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ART",
+        "dir": "across",
+        "text": "Word related to art"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "ATE",
+        "dir": "down",
+        "text": "Left no crumbs, in modern slang"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "ASANA",
+        "dir": "down",
+        "text": "Downward-Facing Dog, for one"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "JOKER",
+        "dir": "down",
+        "text": "Batman's grinning Gotham nemesis"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "INERT",
+        "dir": "down",
+        "text": "Chemically unreactive, like neon"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ESO",
+        "dir": "down",
+        "text": "That, to a Spanish speaker"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
