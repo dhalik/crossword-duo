@@ -1,5 +1,18 @@
 [
   {
+    "id": "mini-2026-12-28",
+    "title": "Monday Mini",
+    "date": "2026-12-28",
+    "type": "mini",
+    "difficulty": "Easy",
+    "size": {
+      "rows": 5,
+      "cols": 5
+    },
+    "path": "puzzles/minis/mini-2026-12-28.json",
+    "author": "Crossword Duo"
+  },
+  {
     "id": "mini-2026-12-27",
     "title": "Sunday Mini",
     "date": "2026-12-27",

@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-28",
+  "title": "Monday Mini",
+  "date": "2026-12-28",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "E",
+      "S",
+      "S",
+      "."
+    ],
+    [
+      "A",
+      "T",
+      "L",
+      "A",
+      "S"
+    ],
+    [
+      "S",
+      "H",
+      "I",
+      "F",
+      "T"
+    ],
+    [
+      "H",
+      "O",
+      "M",
+      "E",
+      "Y"
+    ],
+    [
+      ".",
+      "S",
+      "E",
+      "R",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "ESS",
+        "dir": "across",
+        "text": "Double-curved letter"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "ATLAS",
+        "dir": "across",
+        "text": "Book full of borders and boundaries"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "SHIFT",
+        "dir": "across",
+        "text": "Key pressed to capitalize"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "HOMEY",
+        "dir": "across",
+        "text": "Warm, cozy, and comfortable"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "SER",
+        "dir": "across",
+        "text": "To be, in Barcelona"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "ASH",
+        "dir": "down",
+        "text": "Ketchum who caught 'em all"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "ETHOS",
+        "dir": "down",
+        "text": "Guiding spirit of a community"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "SLIME",
+        "dir": "down",
+        "text": "Iconic green gunk on Nickelodeon"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "SAFER",
+        "dir": "down",
+        "text": "Posing far fewer risks"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "STY",
+        "dir": "down",
+        "text": "Muddy home for oinkers"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
