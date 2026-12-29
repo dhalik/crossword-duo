@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-29",
+  "title": "Tuesday Mini",
+  "date": "2026-12-29",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "T",
+      "H",
+      "E",
+      "."
+    ],
+    [
+      "A",
+      "R",
+      "O",
+      "M",
+      "A"
+    ],
+    [
+      "W",
+      "I",
+      "S",
+      "P",
+      "Y"
+    ],
+    [
+      "L",
+      "A",
+      "T",
+      "T",
+      "E"
+    ],
+    [
+      ".",
+      "D",
+      "A",
+      "Y",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "THE",
+        "dir": "across",
+        "text": "Article Ohio State insists on capitalizing"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "AROMA",
+        "dir": "across",
+        "text": "Enticing scent wafting from the bakery"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "WISPY",
+        "dir": "across",
+        "text": "Delicate and thin, like cirrus clouds"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "LATTE",
+        "dir": "across",
+        "text": "Drink canvas for steamed milk art"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "DAY",
+        "dir": "across",
+        "text": "Charlie of 'It's Always Sunny'"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "AWL",
+        "dir": "down",
+        "text": "Pointy tool for piercing leather"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "TRIAD",
+        "dir": "down",
+        "text": "Three-note chord or crime syndicate"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "HOSTA",
+        "dir": "down",
+        "text": "Shade-loving garden plant with broad leaves"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "EMPTY",
+        "dir": "down",
+        "text": "Running on fumes, or completely drained"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "AYE",
+        "dir": "down",
+        "text": "Pirate's enthusiastic affirmative"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
