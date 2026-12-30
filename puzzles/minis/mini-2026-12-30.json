@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-30",
+  "title": "Wednesday Mini",
+  "date": "2026-12-30",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "U",
+      "M",
+      "S",
+      "."
+    ],
+    [
+      "P",
+      "L",
+      "O",
+      "P",
+      "S"
+    ],
+    [
+      "S",
+      "T",
+      "R",
+      "I",
+      "P"
+    ],
+    [
+      "I",
+      "R",
+      "O",
+      "N",
+      "Y"
+    ],
+    [
+      ".",
+      "A",
+      "N",
+      "Y",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "UMS",
+        "dir": "across",
+        "text": "Hesitant speech fillers"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "PLOPS",
+        "dir": "across",
+        "text": "Sounds before \"fizz, fizz\" in an ad"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "STRIP",
+        "dir": "across",
+        "text": "Vegas stretch known for glittering casinos"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "IRONY",
+        "dir": "across",
+        "text": "Alanis Morissette hit full of coincidences"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ANY",
+        "dir": "across",
+        "text": "Journey's \"___ Way You Want It\""
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "PSI",
+        "dir": "down",
+        "text": "Trident-shaped Greek letter"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "ULTRA",
+        "dir": "down",
+        "text": "Low-carb Michelob variety"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "MORON",
+        "dir": "down",
+        "text": "Total nincompoop"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "SPINY",
+        "dir": "down",
+        "text": "Prickly, like a hedgehog or urchin"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "SPY",
+        "dir": "down",
+        "text": "James Bond's day job"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
