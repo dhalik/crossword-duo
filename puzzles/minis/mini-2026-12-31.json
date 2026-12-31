@@ -1,0 +1,145 @@
+{
+  "id": "mini-2026-12-31",
+  "title": "Thursday Mini",
+  "date": "2026-12-31",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "G",
+      "E",
+      "E",
+      "."
+    ],
+    [
+      "B",
+      "R",
+      "A",
+      "C",
+      "E"
+    ],
+    [
+      "B",
+      "A",
+      "T",
+      "O",
+      "N"
+    ],
+    [
+      "S",
+      "C",
+      "A",
+      "L",
+      "D"
+    ],
+    [
+      ".",
+      "E",
+      "T",
+      "E",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "GEE",
+        "dir": "across",
+        "text": "Word before whiz or willikers"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "BRACE",
+        "dir": "across",
+        "text": "Prepare for impact"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "BATON",
+        "dir": "across",
+        "text": "Item passed in a track relay"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "SCALD",
+        "dir": "across",
+        "text": "Burn with boiling liquid"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ETE",
+        "dir": "across",
+        "text": "Summer along the Seine"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "BBS",
+        "dir": "down",
+        "text": "Pellets for a Red Ryder gun"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "GRACE",
+        "dir": "down",
+        "text": "Will's sitcom bestie"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "EATAT",
+        "dir": "down",
+        "text": "Bother persistently"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "ECOLE",
+        "dir": "down",
+        "text": "School, to a Parisian student"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "END",
+        "dir": "down",
+        "text": "Last word of classic movies"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
