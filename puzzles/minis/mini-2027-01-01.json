@@ -1,0 +1,145 @@
+{
+  "id": "mini-2027-01-01",
+  "title": "Friday Mini",
+  "date": "2027-01-01",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "D",
+      "O",
+      "E",
+      "."
+    ],
+    [
+      "A",
+      "R",
+      "O",
+      "M",
+      "A"
+    ],
+    [
+      "M",
+      "A",
+      "Z",
+      "E",
+      "S"
+    ],
+    [
+      "O",
+      "M",
+      "E",
+      "N",
+      "S"
+    ],
+    [
+      ".",
+      "A",
+      "D",
+      "D",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "DOE",
+        "dir": "across",
+        "text": "Bambi's mother, for one"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "AROMA",
+        "dir": "across",
+        "text": "Enticing smell from a fresh bakery"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "MAZES",
+        "dir": "across",
+        "text": "Labyrinths with tricky dead ends"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "OMENS",
+        "dir": "across",
+        "text": "Foreboding signs for the superstitious"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "ADD",
+        "dir": "across",
+        "text": "Put two and two together?"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "AMO",
+        "dir": "down",
+        "text": "Latin 101 love word"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "DRAMA",
+        "dir": "down",
+        "text": "Genre for 'Succession' or 'The Crown'"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "OOZED",
+        "dir": "down",
+        "text": "Leaked out slowly, like slime"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "EMEND",
+        "dir": "down",
+        "text": "Fix typos or errors in text"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "ASS",
+        "dir": "down",
+        "text": "Stubborn beast of burden"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
