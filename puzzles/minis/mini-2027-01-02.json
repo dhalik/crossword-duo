@@ -1,0 +1,145 @@
+{
+  "id": "mini-2027-01-02",
+  "title": "Saturday Mini",
+  "date": "2027-01-02",
+  "type": "mini",
+  "difficulty": "Easy",
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      ".",
+      "A",
+      "M",
+      "P",
+      "."
+    ],
+    [
+      "L",
+      "I",
+      "E",
+      "O",
+      "N"
+    ],
+    [
+      "O",
+      "L",
+      "D",
+      "I",
+      "E"
+    ],
+    [
+      "B",
+      "E",
+      "A",
+      "S",
+      "T"
+    ],
+    [
+      ".",
+      "D",
+      "Y",
+      "E",
+      "."
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "row": 0,
+        "col": 1,
+        "len": 3,
+        "answer": "AMP",
+        "dir": "across",
+        "text": "Rock concert sound booster"
+      },
+      {
+        "num": 4,
+        "row": 1,
+        "col": 0,
+        "len": 5,
+        "answer": "LIEON",
+        "dir": "across",
+        "text": "Recline upon, as a couch"
+      },
+      {
+        "num": 5,
+        "row": 2,
+        "col": 0,
+        "len": 5,
+        "answer": "OLDIE",
+        "dir": "across",
+        "text": "Golden song from decades past"
+      },
+      {
+        "num": 6,
+        "row": 3,
+        "col": 0,
+        "len": 5,
+        "answer": "BEAST",
+        "dir": "across",
+        "text": "Beauty's ballroom dance partner"
+      },
+      {
+        "num": 7,
+        "row": 4,
+        "col": 1,
+        "len": 3,
+        "answer": "DYE",
+        "dir": "across",
+        "text": "Give hair a vibrant new shade"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 0,
+        "len": 3,
+        "answer": "LOB",
+        "dir": "down",
+        "text": "High-arching tennis shot"
+      },
+      {
+        "num": 2,
+        "row": 0,
+        "col": 1,
+        "len": 5,
+        "answer": "AILED",
+        "dir": "down",
+        "text": "Felt under the weather"
+      },
+      {
+        "num": 3,
+        "row": 0,
+        "col": 2,
+        "len": 5,
+        "answer": "MEDAY",
+        "dir": "down",
+        "text": "Time set aside for self-care"
+      },
+      {
+        "num": 4,
+        "row": 0,
+        "col": 3,
+        "len": 5,
+        "answer": "POISE",
+        "dir": "down",
+        "text": "Cool composure under pressure"
+      },
+      {
+        "num": 5,
+        "row": 1,
+        "col": 4,
+        "len": 3,
+        "answer": "NET",
+        "dir": "down",
+        "text": "Court divider in tennis"
+      }
+    ]
+  },
+  "author": "Crossword Duo"
+}
